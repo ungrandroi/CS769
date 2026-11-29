@@ -10,6 +10,8 @@ Graph conversion optimization is frozen as of 2026-11-20. The final Qwen/Muse va
 
 - [G9 Evidence Graph integration](docs/g9-memory.md): full-evidence graph replacement, offline example and tests; [118-condition GPT-4.1 comparison](experiments/bfcl_identity/reports/g9-event-matched118-results.md).
 
+- [GPT-5.1 vehicle graph-edit preparation](experiments/bfcl_identity/gpt51_vehicle_graph_v1/README.md): complete 100-trajectory length screening and frozen steps 1–3 evidence for 20 paired training families; five paired families remain held out.
+
 - [Experiment index](experiments/bfcl_identity/README.md): main results, historical baselines, development evidence, and exact record locations.
 - [Combined 417-prefix results](experiments/bfcl_identity/combined_work1000/README.md): seven paired methods, source-study strata, input metrics, and links to original runs.
 - [Filesystem optimization results](experiments/bfcl_identity/lossless_encoding_v1/RESULTS.md): completed and independently audited.
@@ -40,6 +42,7 @@ The graph methods use compact serialization. “Compact” means a more concise 
 | Working-history representation study | Convert once when native working input exceeds 1,000 tokens; select explanations on development histories | Completed precursor in `work1000_research/`; establishes the original-format controls for the next study |
 | Lossless encoding optimization | Share Identity history; convert once when native working input exceeds 1,000 tokens, excluding fixed system/tool overhead | **Completed and independently audited.** Of 156 Identity repetitions, 120 trigger conversion. Paired successes: Identity **51/120**, optimized State **51/120**, Event **51/120**, Dedup **49/120**. [Results and limitations](experiments/bfcl_identity/lossless_encoding_v1/RESULTS.md) |
 | Mixed-tool expansion | Freeze selected encodings; compare original and optimized formats over the same adapted semantic graphs | **Completed and independently audited.** 37 additional families, 148 conditions, 444 Identity repetitions, 297 triggered prefixes. Identity **120/297**; original → optimized: State **119 → 117**, Event **120 → 125**, Dedup **117 → 101**. [Audit and subgroup results](experiments/bfcl_identity/mixed_tool_expansion/independent_audit/final.md) |
+| GPT-5.1 vehicle graph-edit preparation | Screen 50 vehicle families in Base and Long Context forms; freeze a paired 20/5 split; run Identity and construct three unedited graphs | **Steps 1–3 complete and independently checked.** 100 screening trajectories, 120 training Identity repetitions, 40 boundaries, 120 unedited graphs, and 120 rendered requests. Held-out families and steps 4–7 remain unrun. [Evidence and limitations](experiments/bfcl_identity/gpt51_vehicle_graph_v1/README.md) |
 
 The early baseline and deduplication continuation have one run per task condition. The newer lossless study uses repeated seeds and exact payload restoration, without pruning, semantic merging or summarization. Its optimized per-request inputs remain larger than Identity; equal aggregate successes do not prove equivalent ability. Graph construction and serialization are implemented; a learned compressor and risk model are not yet implemented.
 
@@ -57,6 +60,7 @@ Only 81 of the expansion's 297 converted prefixes actually contain non-filesyste
 - `experiments/bfcl_identity/history1000_eval/`: prepared checkpoints for the pure 1,000-token history threshold.
 - `experiments/bfcl_identity/lossless_encoding_v1/`: completed repeated-seed encoding study, frozen candidates, request-level reports and independent audit.
 - `experiments/bfcl_identity/mixed_tool_expansion/`: completed mixed-tool evaluation, semantic adapters, frozen records and independent final audit.
+- `experiments/bfcl_identity/gpt51_vehicle_graph_v1/`: GPT-5.1 vehicle length screening, frozen paired split, complete steps 1–3 records, and independent integrity audit.
 - `experiments/bfcl_identity/reports/`: historical-baseline reports using the current method names; newer studies keep their own `reports/` directories.
 - `visualization/`: user-maintained memory replay interface, including source files and a standalone `index.html`.
 

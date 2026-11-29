@@ -40,3 +40,8 @@ vendor/qwen-tokenizer-631109b34/lib/
 /experiments/bfcl_identity/mixed_tool_expansion/independent_audit/*-native-samples.json
 /experiments/bfcl_identity/work1000_research/tasks/
 /experiments/bfcl_identity/work1000_research/runtime/qwen-server-resume.log
+
+# GPT-5.1 vehicle experiment: publish frozen evidence, never local credentials/runtime.
+/experiments/bfcl_identity/gpt51_vehicle_graph_v1/secrets/
+/experiments/bfcl_identity/gpt51_vehicle_graph_v1/venv/
+/experiments/bfcl_identity/gpt51_vehicle_graph_v1/runs/

@@ -24,6 +24,21 @@ than 1,000 tokens, at a complete call/return boundary. One conversion replaces
 the history, then new interactions are appended until completion. Untriggered
 records are retained but are not graph-conversion evidence.
 
+## GPT-5.1 vehicle graph-edit preparation
+
+[The vehicle-control preparation study](gpt51_vehicle_graph_v1/README.md) screens
+all 50 vehicle families in both Base and Long Context forms, freezes the 25
+longest Long Context families, and assigns 20 paired families to training and
+five to held-out final validation with seed `20261128`. For the 40 training use
+cases, protocol steps 1–3 are complete: 120 full-history Identity trajectories,
+40 independently replayed compaction boundaries, and 120 unedited graph plus
+rendered-request pairs. The held-out cases have not been run.
+
+This study uses the OpenAI Responses API with requested model `gpt-5.1`; fresh
+calls report snapshot `gpt-5.1-2025-11-13`. It does not yet contain graph edits,
+continuation rewards, risk-model training, or held-out evaluation, so it should
+not be cited as evidence that compression preserves task performance.
+
 ## Muse cross-model replication
 
 *In progress: this study is still running, so `muse_transfer_v1/` and its `muse_*` scripts are kept local and not yet committed to the repository.*

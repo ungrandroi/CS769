@@ -1,0 +1,91 @@
+{
+  "api_style": "responses",
+  "bfcl_commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "entry_id": "multi_turn_base_84",
+  "experiment_name": "gpt51_vehicle_graph_v1",
+  "generated_at": "2026-11-29T00:18:38.252264+00:00",
+  "model": "gpt-5.1",
+  "scenario_id": 84,
+  "schema_version": 1,
+  "source_entry_sha256": "c21d34872e72c5b5b6826cae6e6ac213e5571518c6cf147fc788da66aaea03d9",
+  "split": "training",
+  "status": "complete_steps_1_3",
+  "step_1_identity": {
+    "bfcl_official_pass_count": 3,
+    "identity_scores_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/identity_scores.json.gz",
+    "identity_scores_sha256": "b373f13a452e52d0b1f1f0d6ec2682627b2317e5c0fd63fcfa8e25161e73dadc",
+    "repetitions": 3,
+    "selected_reference_repetition": 0,
+    "status": "complete"
+  },
+  "step_2_compaction_point": {
+    "boundary_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/boundary.json.gz",
+    "boundary_artifact_sha256": "f1855b596a34d83a4df6858a629e097f48f953df688639e19b5e4d43406eddf6",
+    "boundary_parallel_batch_size": 1,
+    "eligible": true,
+    "environment_replay_verified": true,
+    "explicit_system_content_tokens": 0,
+    "method": "before_request_containing_third_last_tool_call",
+    "original_conversation_history_json_tokens": 968,
+    "original_tool_history_json_tokens": 968,
+    "pre_boundary_tool_call_count": 7,
+    "provider_input_tokens": 2474,
+    "reason": null,
+    "request_index": 5,
+    "source_tool_history_sha256": "4a1b8841c4ad30831af6cf5848a22247aa3440c1d36f8122c7537c75faeda69d",
+    "third_last_tool_call_ordinal": 8,
+    "tool_schema_json_tokens": 4110,
+    "total_reference_tool_calls": 10,
+    "visible_task_count": 1
+  },
+  "step_3_unedited_graphs": {
+    "graphs": {
+      "event": {
+        "edge_count": 18,
+        "graph_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/graphs/event_unedited.json.gz",
+        "graph_artifact_sha256": "acc1643b3cff76c1558161eac81fe690f47be568a55524c95939dad1f99b9abf",
+        "graph_json_tokens": 1570,
+        "graph_type": "Event Graph",
+        "local_full_rendered_request_json_tokens": 7176,
+        "node_count": 19,
+        "payload_text_tokens": 2591,
+        "rendered_request_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/rendered_requests/event_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "048683038fd76bc31c32306d662992a07081f93f4286621d2b87a9b26d327d6f",
+        "source_tool_call_count": 7,
+        "source_tool_history_sha256": "4a1b8841c4ad30831af6cf5848a22247aa3440c1d36f8122c7537c75faeda69d"
+      },
+      "evidence": {
+        "edge_count": 21,
+        "graph_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/graphs/evidence_unedited.json.gz",
+        "graph_artifact_sha256": "92f31177d389d17ebdee254276be5e75a8c4bf91954be7726d701ea002508bb5",
+        "graph_json_tokens": 1641,
+        "graph_type": "Evidence Graph",
+        "local_full_rendered_request_json_tokens": 7192,
+        "node_count": 15,
+        "payload_text_tokens": 2619,
+        "rendered_request_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/rendered_requests/evidence_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "21213c3b8e00c8f56cb905984e0df666de33f51cd4eba4ac6777d434aa871e8b",
+        "source_tool_call_count": 7,
+        "source_tool_history_sha256": "4a1b8841c4ad30831af6cf5848a22247aa3440c1d36f8122c7537c75faeda69d"
+      },
+      "state_transition": {
+        "edge_count": 7,
+        "graph_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/graphs/state_transition_unedited.json.gz",
+        "graph_artifact_sha256": "9ce19a6abc13fbfed7d647d5ce21794b3807117fa840a7fbc2160dc906b08189",
+        "graph_json_tokens": 2401,
+        "graph_type": "State-Transition Graph",
+        "local_full_rendered_request_json_tokens": 8458,
+        "node_count": 8,
+        "payload_text_tokens": 3770,
+        "rendered_request_artifact": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/steps_1_3/multi_turn_base_84/rendered_requests/state_transition_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "9db752159bbb80adc790e94e09279e7c873e64ad8d5f52d737cf5cf4c59bdfc7",
+        "source_tool_call_count": 7,
+        "source_tool_history_sha256": "4a1b8841c4ad30831af6cf5848a22247aa3440c1d36f8122c7537c75faeda69d"
+      }
+    },
+    "source_rule": "all three graphs converted from the exact same frozen tool history",
+    "source_tool_history_sha256": "4a1b8841c4ad30831af6cf5848a22247aa3440c1d36f8122c7537c75faeda69d",
+    "status": "complete"
+  },
+  "variant": "Base"
+}
