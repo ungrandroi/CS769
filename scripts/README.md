@@ -16,6 +16,26 @@ scripts/
   qwen_prompt_accounting.py Compatibility import used by visualization
 ```
 
+## Build graphs at a compaction point
+
+With `PYTHONPATH=scripts` in the BFCL environment, pass the saved Responses request's
+`input` to the builder. It uses the visible user requests and completed tool
+exchanges to produce three representations without running inference.
+
+```python
+from core.compaction_graphs import build_compaction_graphs
+from core.compact_graph_view import unpack_graph
+
+views = build_compaction_graphs(request["input"])
+for method, (graph, payload) in views.items():
+    assert unpack_graph(payload["graph"]) == graph
+```
+
+The keys are `state`, `event` and `evidence`. Each payload carries its current
+user request or a reference to its request node. The round trip restores the
+adapted node-and-edge graph. Keep the original tool definitions and system
+messages in the surrounding model request.
+
 ## Methods and protocols
 
 | Method | Core module | Historical ID |
