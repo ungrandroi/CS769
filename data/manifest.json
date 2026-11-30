@@ -1,0 +1,903 @@
+{
+  "format_version": 1,
+  "total_trajectories": 125,
+  "bfcl_trajectories": 75,
+  "appworld_trajectories": 50,
+  "trajectories": [
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_0d8a4ee_1_dev_gemini.json",
+      "bytes": 2037993,
+      "sha256": "890dbf418a9b81af7e1891f8faa63a2f333e946e2645327c869848b9f6362a1d"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_23cf851_1_dev_gemini.json",
+      "bytes": 1180709,
+      "sha256": "511bbe2a7863b6cd1f158fc0f9bf8da5d9f9b7d76ea7a0f973ce390a400c3d97"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_37a8675_1_dev_gemini.json",
+      "bytes": 2162597,
+      "sha256": "f04c40de631996f05a66115f11a49637373b1256e898d640da80cf4478d82b51"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_3ab5b8b_1_dev_gemini.json",
+      "bytes": 7454653,
+      "sha256": "7c6800bc34c22f3abed854d5d44e751637dbd748d9d61a11bd70c0b4285db212"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_4fab96f_1_dev_gemini.json",
+      "bytes": 3188721,
+      "sha256": "01ddfbb4ed8a9044c747213b18a31914ab2dd5e2c6d02410a22ec132a4138765"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_50e1ac9_1_dev_gemini.json",
+      "bytes": 10915024,
+      "sha256": "31ebda4306c25aab87db25f3c3f61322cb929039ee9418774f406363e1d4778f"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_6171bbc_1_dev_gemini.json",
+      "bytes": 9431964,
+      "sha256": "4b93ec833fff2a9bc40ef65f990ed1c07eaeabfcf1b16114f7a072d665b147f7"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_68ee2c9_1_dev_gemini.json",
+      "bytes": 13718732,
+      "sha256": "c1e75e512fbf475884f51ad4c5e79fe3215a8aeed770548365a102a97598bb12"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_6c2c621_1_dev_gemini.json",
+      "bytes": 10401246,
+      "sha256": "b5c27dda2b6cf507452ea5fe939f3577eafe60af61f4ba19d401b10dfa6d0058"
+    },
+    {
+      "file": "AppWorld/named_tools/gemini/AppWorld_fac291d_1_dev_gemini.json",
+      "bytes": 1312071,
+      "sha256": "3923012a094b4b44fe14ee3c4f6d15317a0b9064509e045109c91704f04ce439"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_0d8a4ee_1_dev_gpt51.json",
+      "bytes": 1595410,
+      "sha256": "304f91eafc8c54a4df5e9393436e5181dc2bed1b07821f3cd72a1483540225eb"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_37a8675_1_dev_gpt51.json",
+      "bytes": 1970842,
+      "sha256": "fa5397a20a56df7d4b432f73e3051090d91022830cc58c704dc93678901a85ba"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_396c5a2_1_dev_gpt51.json",
+      "bytes": 1094274,
+      "sha256": "22b06356232497a387e733d3d62abef92e21a17e29728b78c0ee5ce60727c3ab"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_3ab5b8b_1_dev_gpt51.json",
+      "bytes": 5720920,
+      "sha256": "462a27bfa1e57ab0da92a1eaaa4dc4df8af211f85e301c8409ba885f508b5de6"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_4fab96f_1_dev_gpt51.json",
+      "bytes": 2211739,
+      "sha256": "7c75d6283bd77639949e9fa7a6a6359e240b34e17b0ef50745cba0bc804db0ea"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_50e1ac9_1_dev_gpt51.json",
+      "bytes": 15465632,
+      "sha256": "0ba3b641b6664f25eb2f8a16ab622faa6e0dc5af812a9edc53eb0711c8235870"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_6171bbc_1_dev_gpt51.json",
+      "bytes": 10012899,
+      "sha256": "45045f796402bc311f7d29136882506f62a50b7e69d599fa24b53943b867598f"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_68ee2c9_1_dev_gpt51.json",
+      "bytes": 10952343,
+      "sha256": "3a525bc52bbc2f44a8e8bdf77bbbc8ce929315f83c8918a1584d19a4daac6286"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_6c2c621_1_dev_gpt51.json",
+      "bytes": 9148775,
+      "sha256": "71ea9f789a54fd30410993783a1caa15689a82c397e2f73c9767984d87208e80"
+    },
+    {
+      "file": "AppWorld/named_tools/gpt51/AppWorld_fac291d_1_dev_gpt51.json",
+      "bytes": 1488932,
+      "sha256": "8f48d92064d3c021cb3de764ea1d571533e5fd0b874f3646d822e814150b7072"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_0d8a4ee_1_dev_haiku55.json",
+      "bytes": 3257301,
+      "sha256": "5aeb433b3e70364247f6bca4ef62fa21b479ff50adc86cf60a8cc5db34bd9c4c"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_23cf851_1_dev_haiku55.json",
+      "bytes": 988487,
+      "sha256": "9e3afc9591432e90f849de02caab810bb52cf4bea62f8c959895b145e1e70614"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_37a8675_1_dev_haiku55.json",
+      "bytes": 2332039,
+      "sha256": "d25f48a7b8f860c7bf0b5fc961b4ae6d24c4787483a2e5fc51c5d9d3881e6b3c"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_396c5a2_1_dev_haiku55.json",
+      "bytes": 1477299,
+      "sha256": "b5044c23a9fed6fdad3eaf0369717c55aa143d53d75260ec7081a9066ff29987"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_3ab5b8b_1_dev_haiku55.json",
+      "bytes": 9713144,
+      "sha256": "41d8328e93895ecea460e92f74e0bfaf89e7812040c515bdb49cb20c6ac6ab4e"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_4fab96f_1_dev_haiku55.json",
+      "bytes": 4012197,
+      "sha256": "50104df7bd0858af283495295dcbf8ab5b39f00978edf1ab47d1928b61d5b812"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_6171bbc_1_dev_haiku55.json",
+      "bytes": 11107754,
+      "sha256": "81a5e081038c463f6adc698439dfc6156772c955e5433f022c42df466370c0cf"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_68ee2c9_1_dev_haiku55.json",
+      "bytes": 10917188,
+      "sha256": "a450bda2e30e8c964c94ed77c74a57af2e43f4a76ea1ac4708af1189cae4ee1b"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_6c2c621_1_dev_haiku55.json",
+      "bytes": 9151683,
+      "sha256": "e03cfd6b0714b6a4847d220fcccad808713d18fe0aa07c918f8d8e8c2f56e97e"
+    },
+    {
+      "file": "AppWorld/named_tools/haiku55/AppWorld_fac291d_1_dev_haiku55.json",
+      "bytes": 1698772,
+      "sha256": "37194b8309debd502319a48da3d66367707fb0420020688ff2b1e7578f7c33cc"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_0d8a4ee_1_dev_muse.json",
+      "bytes": 12705537,
+      "sha256": "94014789fc69f68279846aeec61a46985a14e85f7957f6c41a6dfd6b41b0b726"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_23cf851_1_dev_muse.json",
+      "bytes": 448568,
+      "sha256": "5acb85737afdc374d0bc0aa6797ad80ed9f37888b62fca297885fe7dc479fe90"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_37a8675_1_dev_muse.json",
+      "bytes": 1313009,
+      "sha256": "05fda007c0c6ddc7f5bd13f0f3855c300bda4de0c4bf096126f2ae209dcfe930"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_396c5a2_1_dev_muse.json",
+      "bytes": 655506,
+      "sha256": "bc4bfdfc8e20fca20d4ef8e3ab73d6bcb63211d6886a72b37f64dffdbcfbbcb4"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_3ab5b8b_1_dev_muse.json",
+      "bytes": 5147975,
+      "sha256": "731921036d1e5c95ac54d5f9c290f5398c9e27b5bcd26d35e71acc43073580b3"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_4fab96f_1_dev_muse.json",
+      "bytes": 2255796,
+      "sha256": "42aa9d1d3576fc4647c7a3ac94d1300bebf39771b9c216d911c1bc892a62a386"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_6171bbc_1_dev_muse.json",
+      "bytes": 5149911,
+      "sha256": "f8900f61e830004c92d448672a89d90464259f341a89f04d35b236b7df040c50"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_68ee2c9_1_dev_muse.json",
+      "bytes": 7797801,
+      "sha256": "3bc7aeaf2c56485781b184190d30a7356b152880d3485cb04f72499e5c2f5fa4"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_6c2c621_1_dev_muse.json",
+      "bytes": 5881762,
+      "sha256": "c03732824102a6e40b30b80bade0045406015736b6bc56e782f4588472abb7b9"
+    },
+    {
+      "file": "AppWorld/named_tools/muse/AppWorld_fac291d_1_dev_muse.json",
+      "bytes": 1096803,
+      "sha256": "3b85e7f5efc1aaf897fff4df90c2080872deaa1a57782a9d6f8717c9f84b5ac9"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_0d8a4ee_1_dev_qwen.json",
+      "bytes": 1348871,
+      "sha256": "cd4f3a96fb735b591fc0b311d1327cce703a05cc567bd2ad629c42cccb0490ba"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_23cf851_1_dev_qwen.json",
+      "bytes": 304551,
+      "sha256": "5277e39f7dadcac716c411513db59cd5dfcf9a7893827804bd9ccfe8d9f65487"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_37a8675_1_dev_qwen.json",
+      "bytes": 1122068,
+      "sha256": "c5f3ace8b66ae407da21ff21d123b16caba80e56a3f10d74c2315f3e86c1aa41"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_396c5a2_1_dev_qwen.json",
+      "bytes": 670989,
+      "sha256": "d37b73f6268245b7567ea6634684d9355aa38af76db125d6246f2e9bb93556a6"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_3ab5b8b_1_dev_qwen.json",
+      "bytes": 6285119,
+      "sha256": "772d9c89366d01a397ccec47a48d46908af5b3740a3cd2948d892aa53bdcbe79"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_4fab96f_1_dev_qwen.json",
+      "bytes": 1572951,
+      "sha256": "4b971c1c4196cf5a2f01fb09080ce4834687115f4bad26536688b1053f7eca51"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_6171bbc_1_dev_qwen.json",
+      "bytes": 2213875,
+      "sha256": "44e4c2417133bbb7e0ce15b6b3c838f79713fb355968e1e9440b68cc348963ac"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_68ee2c9_1_dev_qwen.json",
+      "bytes": 7846977,
+      "sha256": "61da2f4b686e6ff535b71ab000cbeb8dd92303a89c7b93f4ee77edfe3616efa8"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_6c2c621_1_dev_qwen.json",
+      "bytes": 5987913,
+      "sha256": "f490b78f4c5cda43b921d1eb3b208bbf710b5da9faa5ceb763aae0baff6c78c2"
+    },
+    {
+      "file": "AppWorld/named_tools/qwen/AppWorld_fac291d_1_dev_qwen.json",
+      "bytes": 887960,
+      "sha256": "2df7bdac4cfa15ac7767d44291aad0ecdd055fd437ab0d43e4cf83bf4327ba10"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_0_long_context_gemini.json",
+      "bytes": 1471268,
+      "sha256": "c268afc3be53a287f5ff6694392db87c20fc109e04556131bc00c41f9bce5fc8"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_13_long_context_gemini.json",
+      "bytes": 698680,
+      "sha256": "bdc4063acb2f7c7d2733599ce59c212c4fa8982b711b9fba97fa48f0e9080cd0"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_17_long_context_gemini.json",
+      "bytes": 1260373,
+      "sha256": "90d0a517a45a8eb88850d7977163bbbfd19cbda32d0891a56920b6041a42d7da"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_18_long_context_gemini.json",
+      "bytes": 2799660,
+      "sha256": "9ed6eae08f17839044df7e28611e7f809df6752ea1af639336cd015fe031a505"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_24_long_context_gemini.json",
+      "bytes": 1044990,
+      "sha256": "c5e91145a3cd6c2ac257132e21ba01c736f877364b4fb5df313a115b673f61b0"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_27_long_context_gemini.json",
+      "bytes": 975521,
+      "sha256": "d555fddef6b9f62cd6b4d96e918eca5cf342f02551f62fcfa572231de031dcf4"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_2_long_context_gemini.json",
+      "bytes": 1669812,
+      "sha256": "8fee98f8753d5878d525c9ce024bdb043065a22a7040bc8ab70d318890033829"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_35_long_context_gemini.json",
+      "bytes": 1229644,
+      "sha256": "932f85d56861304574bc3775d1ea7ef87dadf390289bdc201c669ab2fb21b02e"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_37_long_context_gemini.json",
+      "bytes": 3964228,
+      "sha256": "1948e5fc8fd83c050f7c5e0aa5bae61a3e13c24c6565142903d3e70ebd9dc525"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_43_long_context_gemini.json",
+      "bytes": 899533,
+      "sha256": "03eb06c6663c0b9658289b33d407c8169416d1e5953cc055a9e533229ee17e20"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_48_long_context_gemini.json",
+      "bytes": 979624,
+      "sha256": "338fed918200b96d32b9969984e1651b2bc362008d706f17f4ce32367df315a4"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_49_long_context_gemini.json",
+      "bytes": 1347868,
+      "sha256": "c5d77ac01688ec75a9c660ff135b90b4dade30a9c744292c56f9b743cf1a3d3a"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_4_long_context_gemini.json",
+      "bytes": 949371,
+      "sha256": "678923f105a28672f97f8c47c3cef73df152108141d2251ecdf83f7ab40f0a69"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_5_long_context_gemini.json",
+      "bytes": 1324749,
+      "sha256": "dbd01d7b9ea92c90d6ce43361fcb910f84bbfb7dd83f4d913c952ee81d0442c1"
+    },
+    {
+      "file": "BFCL/multi_turn/gemini/BFCL_8_long_context_gemini.json",
+      "bytes": 866405,
+      "sha256": "49033fe035c615e244835788e2be82f19a4d4c2b930ff58062ee53fc77ec7db7"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_0_long_context_gpt51.json",
+      "bytes": 2113483,
+      "sha256": "efbecef14b4f8dada730f5196bb5e22dc06cc5ae8a0e04b762ba4e1f0e5323dd"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_13_long_context_gpt51.json",
+      "bytes": 615692,
+      "sha256": "a7d07e8cc2874692a529007ea287fd66c8bcdbbb1bbd6862f8d6bc86428402b5"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_18_long_context_gpt51.json",
+      "bytes": 1262027,
+      "sha256": "07718285fa7ed88fcbafdeeb8bab0f4e2fe7fd8a98a695aac921251dbef92576"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_1_long_context_gpt51.json",
+      "bytes": 746233,
+      "sha256": "f1e2581cd6a1687200591301e94f30135ea9eeaf87af3f04fe6b18165fe5ea49"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_24_long_context_gpt51.json",
+      "bytes": 867070,
+      "sha256": "3964ee26ec27a15182268640e0505732830f1ddbb2d3e90c4e230fb39bcd24d6"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_2_long_context_gpt51.json",
+      "bytes": 1359346,
+      "sha256": "f2e1bca134aa9a25c054db6c11f913b55ce2b73c266551f24bf6011dbee06eec"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_31_long_context_gpt51.json",
+      "bytes": 1232019,
+      "sha256": "c5165bfe3b7bd7de6a461134e3948bcac4d1ecf1206a0a1e65fb7d513a05d3cb"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_33_long_context_gpt51.json",
+      "bytes": 829861,
+      "sha256": "0cc20ece447de4d3ea57dc87ce7a6d7b7621059efce9f0ced77c9bd19984fa64"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_35_long_context_gpt51.json",
+      "bytes": 1138309,
+      "sha256": "23606bf2f2cb6988dd9390a9a52487d95f51aee36e5e4a97a59bbb58a4db4c1a"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_36_long_context_gpt51.json",
+      "bytes": 1382685,
+      "sha256": "df47a3ae34423afefb888b824add59093d66c62b5ddec9f391d74817c4feda16"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_37_long_context_gpt51.json",
+      "bytes": 599960,
+      "sha256": "df08214a5a4bede0ed90bfb307e7f929047f25dc4e771a145d0ac4fe3b223d6e"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_43_long_context_gpt51.json",
+      "bytes": 800487,
+      "sha256": "a85b7987037ae7a24f15c5b69e78dd5c14963bbcbbaf8ccc379aa94c80dcd598"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_46_long_context_gpt51.json",
+      "bytes": 4099202,
+      "sha256": "7f0a853102b44d66ef27746f0c5b64b1f9a76ed0618331ea7c1f4c1d0c3b637a"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_8_long_context_gpt51.json",
+      "bytes": 980183,
+      "sha256": "09099442db7a1ed29a118356c523af4f143bd66e3ac9a184954fdd4cbd04e24d"
+    },
+    {
+      "file": "BFCL/multi_turn/gpt51/BFCL_9_long_context_gpt51.json",
+      "bytes": 676076,
+      "sha256": "51fcfff9ab2a5ef1ee1d4ff0be02e33ba5ce1138dbc9099e1ef1efe9489318cc"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_0_long_context_haiku55.json",
+      "bytes": 1535530,
+      "sha256": "21624452238a3baa4c7ac3f99d106db6183d23677cb0107af2a320ad411506ab"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_13_long_context_haiku55.json",
+      "bytes": 696850,
+      "sha256": "452c151c2d524919917f088c3b8bc502c1882fcc5169912f9123440e049bd05b"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_18_long_context_haiku55.json",
+      "bytes": 987916,
+      "sha256": "3021aed2b1c466acab5d9d8c9a5b3f9243b524c8fdd0c66861bc1dffa8671597"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_24_long_context_haiku55.json",
+      "bytes": 849184,
+      "sha256": "b2ced3dab460354eb0680982a652a41dc40637508049fc66059a33a18049118e"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_27_long_context_haiku55.json",
+      "bytes": 869599,
+      "sha256": "842ea3bf38868569391854288c0e5e73d52bdc1e20109179457748d2155120a0"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_2_long_context_haiku55.json",
+      "bytes": 1710030,
+      "sha256": "9ea03e6dd828fc0446c13a418322ef6c898cf8cd41cf113ae8b6eac79f6f5e19"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_33_long_context_haiku55.json",
+      "bytes": 812492,
+      "sha256": "f95ef1f9d6a46c9bf695e0fabce9fd269a577ae3e058e090deaaa40ad6bd88f0"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_35_long_context_haiku55.json",
+      "bytes": 1209438,
+      "sha256": "552c46b451a1543846717f223879345ea6c10e067c624d73352480206da18cf6"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_37_long_context_haiku55.json",
+      "bytes": 2464153,
+      "sha256": "3c1e2ae3aeb7f35a17d4b556f43ffe6c9e34f43be870bd2fc0551295b5bcf2bc"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_43_long_context_haiku55.json",
+      "bytes": 767381,
+      "sha256": "a92bf898a73a2944a0d747c387a12677d3f59f0a74d43e1bb4d5b88c0798585a"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_46_long_context_haiku55.json",
+      "bytes": 2866080,
+      "sha256": "892ff83e44f9b19773cc65a5f0a6997b1c9d4a7add6d9c58edad7ac6013b7e9c"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_49_long_context_haiku55.json",
+      "bytes": 1022056,
+      "sha256": "273b2522d02093dda3a30f2eb869e96b5a433f5e78581d7f5d26448cbacba804"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_5_long_context_haiku55.json",
+      "bytes": 1397290,
+      "sha256": "5b2d0ab73f547beb576f2885798350d022545058f22e929036b52c20c47ae58e"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_6_long_context_haiku55.json",
+      "bytes": 1074574,
+      "sha256": "53ee0494a64029ae1ebdfb0fb72ef1d3db0b7012524d994ef67e41d80bf17380"
+    },
+    {
+      "file": "BFCL/multi_turn/haiku55/BFCL_8_long_context_haiku55.json",
+      "bytes": 870552,
+      "sha256": "e06116e03422aa4eb6c415589e5f607aaa3959734af32fc18a7f30ebe244bb30"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_13_long_context_muse.json",
+      "bytes": 615953,
+      "sha256": "34403dd662238c8da821e86d8fa6e1281b402ff617fac6da468414ef87c54ad9"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_17_long_context_muse.json",
+      "bytes": 708508,
+      "sha256": "703f25f75557bf7bd9f37ce51b5f3910e3aba242aab9a310970cc8a4508ae1cf"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_1_long_context_muse.json",
+      "bytes": 591623,
+      "sha256": "4d507b839c6f0bd055fefccdb720cd54d1c8b86ee648a7040346053d87a09e61"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_27_long_context_muse.json",
+      "bytes": 552111,
+      "sha256": "fcae80c4d839143b7f32d5d2b2feb8d9be46a862ed2d2ce362d5ba4f1d90d5d2"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_2_base_muse.json",
+      "bytes": 1498063,
+      "sha256": "580bde0cd6b3306323c3c3c7e6aea5be55c29fc9116ff90b73fb67248848e8bc"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_2_long_context_muse.json",
+      "bytes": 2176332,
+      "sha256": "e373652b649ac341662e308ca6e7574f7f4c6d9483c992f1938241d636ecb8db"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_36_long_context_muse.json",
+      "bytes": 2088632,
+      "sha256": "08d34ec380f88323939aabae6502b7de5ce1aba2781e2781bab9e6a91868ef49"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_37_long_context_muse.json",
+      "bytes": 1527025,
+      "sha256": "a71446c1856966ee152db04e8223c3a4d393e66492998d87b31927f24e2f5b64"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_40_long_context_muse.json",
+      "bytes": 659897,
+      "sha256": "a45ece1295a5b5013939e0a18a5d6d36f5d5b6b11bc997caeaa5c4fd6c58289e"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_46_long_context_muse.json",
+      "bytes": 2070551,
+      "sha256": "c0b2b85e3b6d74d0b6fa7fa65abb785bc5739679fa2ad50fd3d14776552a2231"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_47_long_context_muse.json",
+      "bytes": 408751,
+      "sha256": "e00d7022b937901a30acd9d26db10bd230d3a211894063ad319352585e3b5c1e"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_5_long_context_muse.json",
+      "bytes": 931280,
+      "sha256": "e367acae15f4535d12d1ad43d84ee29721c564cb5706205d873eb2755731adff"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_6_long_context_muse.json",
+      "bytes": 601785,
+      "sha256": "c5b0c9c651fa7436cbc734fdca1b6fd663eab0cae4f2c368cdea6984acbbc8fe"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_7_long_context_muse.json",
+      "bytes": 830473,
+      "sha256": "983d8d0ca37320dbc041484dfd98c6e6c2e9cc4c316332da57ce49a8fa4b41b5"
+    },
+    {
+      "file": "BFCL/multi_turn/muse/BFCL_8_long_context_muse.json",
+      "bytes": 837278,
+      "sha256": "addd11d715422ff76e7e706110e24b883056af6bcee7b59e0eef800481944ef0"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_13_long_context_qwen.json",
+      "bytes": 467857,
+      "sha256": "f217babe7715879b85b71edb428312f55a1cda1c5b030f68ff4eaa58919870fa"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_15_long_context_qwen.json",
+      "bytes": 881434,
+      "sha256": "70aa996fa8ef43df96ef43f0dfb32705a0934368c5c1d46d83828fcb07e3cfae"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_17_long_context_qwen.json",
+      "bytes": 704727,
+      "sha256": "50fab16405067dce700b852126564f3fd2052b4edc9ab2cfa24ed5996034daf3"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_1_long_context_qwen.json",
+      "bytes": 612496,
+      "sha256": "d1bc82fdd297c9ceba2b8c11dddc374516806990f9b970f8200d2fd70623384e"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_27_long_context_qwen.json",
+      "bytes": 473544,
+      "sha256": "55ed927daacdf72844cbc9a3214c4243ae8e78626e7f3d3f8b21da6f3a856cfb"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_2_base_qwen.json",
+      "bytes": 2090631,
+      "sha256": "66f04e008bd81bc73a588028ccca94d02b5369b6035ebcb968b976213f2ca630"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_2_long_context_qwen.json",
+      "bytes": 2157257,
+      "sha256": "39104e30b5d29c0d1e11f71627d70601063924352e32046afcbb7c5fe3fa5888"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_37_long_context_qwen.json",
+      "bytes": 2746742,
+      "sha256": "3853e08bd46c3042c255b5472a13d4b48e64713014fd00eaa3069bdbd6bf84a9"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_46_long_context_qwen.json",
+      "bytes": 2727388,
+      "sha256": "e657668c26b326a38f17fa212b5a1c0193e7f535f8b822075822a33632ee8a56"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_47_long_context_qwen.json",
+      "bytes": 479589,
+      "sha256": "def17134d3203f9d510ad216c526ab4894b0cb1058f623a247bf6ea064d9cba0"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_49_long_context_qwen.json",
+      "bytes": 687341,
+      "sha256": "0896722f3f89dedafbf8554304f3830155a08e63c63a387cd23ccf8205c2d11c"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_5_long_context_qwen.json",
+      "bytes": 1027603,
+      "sha256": "b0e4d1bbf07e7701140e1ef069e8841c91e8360d5c0df43a907a32a9e4159397"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_6_long_context_qwen.json",
+      "bytes": 792674,
+      "sha256": "d8c4f8ae5ebcf14f988c323428be701428acb41f500063d4510b77aafd6f7bcc"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_7_long_context_qwen.json",
+      "bytes": 453853,
+      "sha256": "8ca064f74146b3be8fcc81b9b320e8d47c18907fe642bf1d2fdf0863e5017462"
+    },
+    {
+      "file": "BFCL/multi_turn/qwen/BFCL_8_long_context_qwen.json",
+      "bytes": 647283,
+      "sha256": "57e09a4efdfd46b6b48c12105d3d7b2ae269a170bdee1f491954e20b3a4d4a35"
+    }
+  ],
+  "appworld_version": "0.1.3.post1",
+  "appworld_bundle": {
+    "file": "AppWorld.bundle",
+    "bytes": 20939275,
+    "sha256": "c7e353497ad76872956d95ba0cafb133b4adc7600918c6526f4347c65db26f59",
+    "members": [
+      {
+        "file": "AppWorld/LICENSE",
+        "bytes": 276,
+        "sha256": "3786bdb398d95201c067c3b59a3943659a36783579f70ad0fab99f915b499609"
+      },
+      {
+        "file": "AppWorld/README_BEFORE_SHARING.md",
+        "bytes": 358,
+        "sha256": "07a8965d361da3aea3429fdd3f5ab4a62d8837bcaae6ad7d874bf14889c434ae"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_0d8a4ee_1_dev_gemini.json",
+        "bytes": 2037993,
+        "sha256": "890dbf418a9b81af7e1891f8faa63a2f333e946e2645327c869848b9f6362a1d"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_23cf851_1_dev_gemini.json",
+        "bytes": 1180709,
+        "sha256": "511bbe2a7863b6cd1f158fc0f9bf8da5d9f9b7d76ea7a0f973ce390a400c3d97"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_37a8675_1_dev_gemini.json",
+        "bytes": 2162597,
+        "sha256": "f04c40de631996f05a66115f11a49637373b1256e898d640da80cf4478d82b51"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_3ab5b8b_1_dev_gemini.json",
+        "bytes": 7454653,
+        "sha256": "7c6800bc34c22f3abed854d5d44e751637dbd748d9d61a11bd70c0b4285db212"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_4fab96f_1_dev_gemini.json",
+        "bytes": 3188721,
+        "sha256": "01ddfbb4ed8a9044c747213b18a31914ab2dd5e2c6d02410a22ec132a4138765"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_50e1ac9_1_dev_gemini.json",
+        "bytes": 10915024,
+        "sha256": "31ebda4306c25aab87db25f3c3f61322cb929039ee9418774f406363e1d4778f"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_6171bbc_1_dev_gemini.json",
+        "bytes": 9431964,
+        "sha256": "4b93ec833fff2a9bc40ef65f990ed1c07eaeabfcf1b16114f7a072d665b147f7"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_68ee2c9_1_dev_gemini.json",
+        "bytes": 13718732,
+        "sha256": "c1e75e512fbf475884f51ad4c5e79fe3215a8aeed770548365a102a97598bb12"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_6c2c621_1_dev_gemini.json",
+        "bytes": 10401246,
+        "sha256": "b5c27dda2b6cf507452ea5fe939f3577eafe60af61f4ba19d401b10dfa6d0058"
+      },
+      {
+        "file": "AppWorld/named_tools/gemini/AppWorld_fac291d_1_dev_gemini.json",
+        "bytes": 1312071,
+        "sha256": "3923012a094b4b44fe14ee3c4f6d15317a0b9064509e045109c91704f04ce439"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_0d8a4ee_1_dev_gpt51.json",
+        "bytes": 1595410,
+        "sha256": "304f91eafc8c54a4df5e9393436e5181dc2bed1b07821f3cd72a1483540225eb"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_37a8675_1_dev_gpt51.json",
+        "bytes": 1970842,
+        "sha256": "fa5397a20a56df7d4b432f73e3051090d91022830cc58c704dc93678901a85ba"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_396c5a2_1_dev_gpt51.json",
+        "bytes": 1094274,
+        "sha256": "22b06356232497a387e733d3d62abef92e21a17e29728b78c0ee5ce60727c3ab"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_3ab5b8b_1_dev_gpt51.json",
+        "bytes": 5720920,
+        "sha256": "462a27bfa1e57ab0da92a1eaaa4dc4df8af211f85e301c8409ba885f508b5de6"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_4fab96f_1_dev_gpt51.json",
+        "bytes": 2211739,
+        "sha256": "7c75d6283bd77639949e9fa7a6a6359e240b34e17b0ef50745cba0bc804db0ea"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_50e1ac9_1_dev_gpt51.json",
+        "bytes": 15465632,
+        "sha256": "0ba3b641b6664f25eb2f8a16ab622faa6e0dc5af812a9edc53eb0711c8235870"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_6171bbc_1_dev_gpt51.json",
+        "bytes": 10012899,
+        "sha256": "45045f796402bc311f7d29136882506f62a50b7e69d599fa24b53943b867598f"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_68ee2c9_1_dev_gpt51.json",
+        "bytes": 10952343,
+        "sha256": "3a525bc52bbc2f44a8e8bdf77bbbc8ce929315f83c8918a1584d19a4daac6286"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_6c2c621_1_dev_gpt51.json",
+        "bytes": 9148775,
+        "sha256": "71ea9f789a54fd30410993783a1caa15689a82c397e2f73c9767984d87208e80"
+      },
+      {
+        "file": "AppWorld/named_tools/gpt51/AppWorld_fac291d_1_dev_gpt51.json",
+        "bytes": 1488932,
+        "sha256": "8f48d92064d3c021cb3de764ea1d571533e5fd0b874f3646d822e814150b7072"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_0d8a4ee_1_dev_haiku55.json",
+        "bytes": 3257301,
+        "sha256": "5aeb433b3e70364247f6bca4ef62fa21b479ff50adc86cf60a8cc5db34bd9c4c"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_23cf851_1_dev_haiku55.json",
+        "bytes": 988487,
+        "sha256": "9e3afc9591432e90f849de02caab810bb52cf4bea62f8c959895b145e1e70614"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_37a8675_1_dev_haiku55.json",
+        "bytes": 2332039,
+        "sha256": "d25f48a7b8f860c7bf0b5fc961b4ae6d24c4787483a2e5fc51c5d9d3881e6b3c"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_396c5a2_1_dev_haiku55.json",
+        "bytes": 1477299,
+        "sha256": "b5044c23a9fed6fdad3eaf0369717c55aa143d53d75260ec7081a9066ff29987"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_3ab5b8b_1_dev_haiku55.json",
+        "bytes": 9713144,
+        "sha256": "41d8328e93895ecea460e92f74e0bfaf89e7812040c515bdb49cb20c6ac6ab4e"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_4fab96f_1_dev_haiku55.json",
+        "bytes": 4012197,
+        "sha256": "50104df7bd0858af283495295dcbf8ab5b39f00978edf1ab47d1928b61d5b812"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_6171bbc_1_dev_haiku55.json",
+        "bytes": 11107754,
+        "sha256": "81a5e081038c463f6adc698439dfc6156772c955e5433f022c42df466370c0cf"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_68ee2c9_1_dev_haiku55.json",
+        "bytes": 10917188,
+        "sha256": "a450bda2e30e8c964c94ed77c74a57af2e43f4a76ea1ac4708af1189cae4ee1b"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_6c2c621_1_dev_haiku55.json",
+        "bytes": 9151683,
+        "sha256": "e03cfd6b0714b6a4847d220fcccad808713d18fe0aa07c918f8d8e8c2f56e97e"
+      },
+      {
+        "file": "AppWorld/named_tools/haiku55/AppWorld_fac291d_1_dev_haiku55.json",
+        "bytes": 1698772,
+        "sha256": "37194b8309debd502319a48da3d66367707fb0420020688ff2b1e7578f7c33cc"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_0d8a4ee_1_dev_muse.json",
+        "bytes": 12705537,
+        "sha256": "94014789fc69f68279846aeec61a46985a14e85f7957f6c41a6dfd6b41b0b726"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_23cf851_1_dev_muse.json",
+        "bytes": 448568,
+        "sha256": "5acb85737afdc374d0bc0aa6797ad80ed9f37888b62fca297885fe7dc479fe90"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_37a8675_1_dev_muse.json",
+        "bytes": 1313009,
+        "sha256": "05fda007c0c6ddc7f5bd13f0f3855c300bda4de0c4bf096126f2ae209dcfe930"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_396c5a2_1_dev_muse.json",
+        "bytes": 655506,
+        "sha256": "bc4bfdfc8e20fca20d4ef8e3ab73d6bcb63211d6886a72b37f64dffdbcfbbcb4"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_3ab5b8b_1_dev_muse.json",
+        "bytes": 5147975,
+        "sha256": "731921036d1e5c95ac54d5f9c290f5398c9e27b5bcd26d35e71acc43073580b3"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_4fab96f_1_dev_muse.json",
+        "bytes": 2255796,
+        "sha256": "42aa9d1d3576fc4647c7a3ac94d1300bebf39771b9c216d911c1bc892a62a386"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_6171bbc_1_dev_muse.json",
+        "bytes": 5149911,
+        "sha256": "f8900f61e830004c92d448672a89d90464259f341a89f04d35b236b7df040c50"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_68ee2c9_1_dev_muse.json",
+        "bytes": 7797801,
+        "sha256": "3bc7aeaf2c56485781b184190d30a7356b152880d3485cb04f72499e5c2f5fa4"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_6c2c621_1_dev_muse.json",
+        "bytes": 5881762,
+        "sha256": "c03732824102a6e40b30b80bade0045406015736b6bc56e782f4588472abb7b9"
+      },
+      {
+        "file": "AppWorld/named_tools/muse/AppWorld_fac291d_1_dev_muse.json",
+        "bytes": 1096803,
+        "sha256": "3b85e7f5efc1aaf897fff4df90c2080872deaa1a57782a9d6f8717c9f84b5ac9"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_0d8a4ee_1_dev_qwen.json",
+        "bytes": 1348871,
+        "sha256": "cd4f3a96fb735b591fc0b311d1327cce703a05cc567bd2ad629c42cccb0490ba"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_23cf851_1_dev_qwen.json",
+        "bytes": 304551,
+        "sha256": "5277e39f7dadcac716c411513db59cd5dfcf9a7893827804bd9ccfe8d9f65487"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_37a8675_1_dev_qwen.json",
+        "bytes": 1122068,
+        "sha256": "c5f3ace8b66ae407da21ff21d123b16caba80e56a3f10d74c2315f3e86c1aa41"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_396c5a2_1_dev_qwen.json",
+        "bytes": 670989,
+        "sha256": "d37b73f6268245b7567ea6634684d9355aa38af76db125d6246f2e9bb93556a6"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_3ab5b8b_1_dev_qwen.json",
+        "bytes": 6285119,
+        "sha256": "772d9c89366d01a397ccec47a48d46908af5b3740a3cd2948d892aa53bdcbe79"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_4fab96f_1_dev_qwen.json",
+        "bytes": 1572951,
+        "sha256": "4b971c1c4196cf5a2f01fb09080ce4834687115f4bad26536688b1053f7eca51"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_6171bbc_1_dev_qwen.json",
+        "bytes": 2213875,
+        "sha256": "44e4c2417133bbb7e0ce15b6b3c838f79713fb355968e1e9440b68cc348963ac"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_68ee2c9_1_dev_qwen.json",
+        "bytes": 7846977,
+        "sha256": "61da2f4b686e6ff535b71ab000cbeb8dd92303a89c7b93f4ee77edfe3616efa8"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_6c2c621_1_dev_qwen.json",
+        "bytes": 5987913,
+        "sha256": "f490b78f4c5cda43b921d1eb3b208bbf710b5da9faa5ceb763aae0baff6c78c2"
+      },
+      {
+        "file": "AppWorld/named_tools/qwen/AppWorld_fac291d_1_dev_qwen.json",
+        "bytes": 887960,
+        "sha256": "2df7bdac4cfa15ac7767d44291aad0ecdd055fd437ab0d43e4cf83bf4327ba10"
+      }
+    ],
+    "format": "AppWorld official pack_bundle (ZIP, AES-256-CFB)",
+    "constants": "appworld.common.constants.PASSWORD and SALT"
+  }
+}

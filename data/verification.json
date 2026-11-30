@@ -1,0 +1,61 @@
+{
+  "verified_files": 125,
+  "all_runs": 867,
+  "additional_runs": 117,
+  "additional_model_task_groups": 39,
+  "additional_bfcl_scenarios": [
+    0,
+    3,
+    4,
+    9,
+    11,
+    18,
+    21,
+    24,
+    26,
+    29,
+    31,
+    33,
+    35,
+    38,
+    41,
+    43,
+    45,
+    48
+  ],
+  "selected_by_model": {
+    "AppWorld/gemini": 10,
+    "AppWorld/gpt51": 10,
+    "AppWorld/haiku55": 10,
+    "AppWorld/muse": 10,
+    "AppWorld/qwen": 10,
+    "BFCL/gemini": 15,
+    "BFCL/gpt51": 15,
+    "BFCL/haiku55": 15,
+    "BFCL/muse": 15,
+    "BFCL/qwen": 15
+  },
+  "boundary_counts": {
+    "AppWorld/penultimate_call": 48,
+    "AppWorld/last_call_fallback": 2,
+    "BFCL/penultimate_call": 69,
+    "BFCL/last_call_fallback": 6
+  },
+  "stop_counts": {
+    "AppWorld/task_completed": 44,
+    "AppWorld/step_limit": 6,
+    "BFCL/end_of_user_turns": 75
+  },
+  "cp_history_at_most_1000": 4,
+  "json_bytes": 339181447,
+  "checks": [
+    "source file SHA-256",
+    "exported records match sources",
+    "three repeats per selected case",
+    "eligibility and deterministic ranking",
+    "exact quotas and unique filenames",
+    "tokenizer remeasurement at compaction point",
+    "tool call-observation pairing",
+    "one or two original calls remaining"
+  ]
+}
