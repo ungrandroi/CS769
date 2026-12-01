@@ -7,8 +7,8 @@ unedited graphs and 480 rendered graph requests. No new GPT/OpenAI inference
 was made; the five held-out scenario families remain unused.
 
 This publication contains reports, tables, figures, source snapshots and
-checksums. **Complete trajectories, graph payloads and API logs remain local
-until a separate data destination is provided.** See [DATA.md](DATA.md).
+checksums. **Complete trajectories, graph payloads and API logs are now at
+[main/data/vehicle](https://github.com/ungrandroi/CS769/tree/main/data/vehicle).** See [DATA.md](DATA.md).
 
 ## Official Identity results
 
@@ -114,7 +114,7 @@ tool-trace replays including existing GPT, 120 offline GPT rescoring checks,
 credentials and budget. Seventeen implementation checks also passed.
 [original_run/audit.json](original_run/audit.json) is the superseded failed
 audit, retained for diagnosis. These conclusions were produced against the
-full local data, which is awaiting separate hosting.
+full local data, now published at the destination in [DATA.md](DATA.md).
 
 ## Tables, sources and verification
 
@@ -134,7 +134,7 @@ From the repository root, verify the reports with Python 3.10+ and no API calls:
 
 The standard-library verifier checks publication/source hashes and score,
 coverage, cost and plot-table consistency. It does not rerun BFCL or inference.
-After obtaining the separately hosted data in the layout described in DATA.md,
+After obtaining source_records/raw_export from the destination in DATA.md,
 add --data-root /path/to/data to verify its checksums. Frozen files preserve
 original-machine paths as provenance. Full simulation replay requires the
 original runtime and separately hosted data, not just summary tables.

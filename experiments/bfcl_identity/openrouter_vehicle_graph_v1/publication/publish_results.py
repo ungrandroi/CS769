@@ -98,19 +98,21 @@ def finalize():
         if relative == 'report.html':
             provenance['transformation'] = 'html_publication_data_availability_links'
         files[relative] = {'sha256': digest(path), 'bytes': path.stat().st_size, **provenance}
+    availability = json.loads((DESTINATION / 'data_manifest.json').read_text())
     manifest = {
         'schema_version': 1, 'files': files,
         'canonical_run': 'corrected_run',
         'publication_scope': 'reports_figures_tables_and_source_only',
-        'full_data_location_status': 'awaiting_user_data_destination',
+        'full_data_location_status': availability['status'],
+        'full_data_url': availability['remote_url'],
         'source_run_locations': {'corrected_run': str(CORRECTED), 'original_run': str(ORIGINAL),
                                  'gpt_baseline': str(REPOSITORY / 'experiments/bfcl_identity/gpt51_vehicle_graph_v1')},
         'notes': [
             'No model inference was performed while publishing.',
             'Frozen Python snapshots are copied byte for byte.',
-            'Full trajectory/graph/API data is local-only until a separate data destination is provided.',
+            'Full trajectory/graph/API data is hosted at the destination recorded in data_manifest.json.',
             'data_manifest.json inventories the separately retained data, including losslessly compressed JSONL.',
-            'HTML download links point to DATA.md where full data is not yet hosted.',
+            'HTML download links point to DATA.md for the full-data location.',
             'All 480 original and 480 corrected Identity trajectories remain preserved locally.',
             'original_run/audit.json is the superseded, failed pre-correction audit; audit.json is the passing final audit.',
             'Original absolute paths are provenance; full-data audit requires the separate dataset and runtime.',

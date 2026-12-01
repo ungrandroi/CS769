@@ -12,7 +12,7 @@ Graph conversion optimization is frozen as of 2026-11-20. The final Qwen/Muse va
 
 - [GPT-5.1 vehicle graph-edit preparation](experiments/bfcl_identity/gpt51_vehicle_graph_v1/README.md): complete 100-trajectory length screening and frozen steps 1–3 evidence for 20 paired training families; five paired families remain held out.
 
-- [Four-model OpenRouter vehicle comparison](experiments/bfcl_identity/openrouter_vehicle_graph_v1/README.md): the same 40 frozen inputs and three repetitions per model; official results, token distributions, request-level usage/cost tables and a passing final replay audit. The completed trajectories and graph payloads remain local pending a separate data destination. Existing GPT results are compared without new GPT calls.
+- [Four-model OpenRouter vehicle comparison](experiments/bfcl_identity/openrouter_vehicle_graph_v1/README.md): the same 40 frozen inputs and three repetitions per model; official results, token distributions, request-level usage/cost tables and a passing final replay audit. The completed trajectories and graph payloads are published at [main/data/vehicle](https://github.com/ungrandroi/CS769/tree/main/data/vehicle). Existing GPT results are compared without new GPT calls.
 
 - [Experiment index](experiments/bfcl_identity/README.md): main results, historical baselines, development evidence, and exact record locations.
 - [Combined 417-prefix results](experiments/bfcl_identity/combined_work1000/README.md): seven paired methods, source-study strata, input metrics, and links to original runs.
@@ -64,7 +64,7 @@ Only 81 of the expansion's 297 converted prefixes actually contain non-filesyste
 - `experiments/bfcl_identity/lossless_encoding_v1/`: completed repeated-seed encoding study, frozen candidates, request-level reports and independent audit.
 - `experiments/bfcl_identity/mixed_tool_expansion/`: completed mixed-tool evaluation, semantic adapters, frozen records and independent final audit.
 - `experiments/bfcl_identity/gpt51_vehicle_graph_v1/`: GPT-5.1 vehicle length screening, frozen paired split, complete steps 1–3 records, and independent integrity audit.
-- `experiments/bfcl_identity/openrouter_vehicle_graph_v1/`: matched four-model vehicle results, token figures, data checksums, request-level costs, frozen code and a portable publication verifier; full data awaits a separate destination.
+- `experiments/bfcl_identity/openrouter_vehicle_graph_v1/`: matched four-model vehicle results, token figures, data checksums, request-level costs, frozen code and a portable publication verifier; full data is published under main/data/vehicle.
 - `experiments/bfcl_identity/reports/`: historical-baseline reports using the current method names; newer studies keep their own `reports/` directories.
 - `visualization/`: user-maintained memory replay interface, including source files and a standalone `index.html`.
 

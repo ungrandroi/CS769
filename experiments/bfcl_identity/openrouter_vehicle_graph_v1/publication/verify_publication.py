@@ -122,7 +122,12 @@ def main():
                     continue  # This invocation creates the linked verification report.
                 require((ROOT / target.split('#')[0]).exists(), f'Broken Markdown link: {target}')
     data = read_json('data_manifest.json')
-    require(data['status'] == 'awaiting_user_data_destination' and data['remote_url'] is None, 'Data availability differs')
+    require(data['status'] in {'awaiting_user_data_destination','published'}, 'Data availability differs')
+    if data['status'] == 'published':
+        require(data['remote_url'] == 'https://github.com/ungrandroi/CS769/tree/main/data/vehicle/source_records/raw_export',
+                'Unexpected published data destination')
+    else:
+        require(data['remote_url'] is None, 'Pending data has a destination')
     require(sum('/identity/' in name and name.startswith('models/') for name in data['files']) == 480, 'Final data inventory differs')
     require(sum('/identity/' in name and name.startswith('original_run/models/') for name in data['files']) == 480,
             'Original data inventory differs')
@@ -136,7 +141,8 @@ def main():
                 require(info['sha256'] == info['source_sha256'], f'Copied data source hash differs: {name}')
             checks['separate_data_files_verified'] += 1
     report = {'complete': True, 'scope': 'published_reports_tables_figures_and_frozen_source',
-              'checks': dict(checks), 'full_data_in_git': False,
+              'checks': dict(checks), 'full_data_in_git': data['status']=='published',
+              'full_data_in_report_branch': False, 'full_data_url': data['remote_url'],
               'separate_data_verified': bool(args.data_root), 'new_model_api_calls': 0,
               'actual_total_usd': cost, 'historical_full_data_audit_complete': True}
     if args.write_report:

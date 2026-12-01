@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8">
 <title>OpenRouter 四模型与 GPT 冻结基线对比</title>
 <style>body{font:16px/1.65 system-ui,sans-serif;max-width:1150px;margin:40px auto;padding:0 24px;color:#202b35}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:9px;text-align:left}img{width:100%}code{background:#f3f4f6;padding:2px 5px}a{color:#176a9a}</style>
-<h1>OpenRouter 四模型对比试验</h1><p><strong>本次发布报告、图表与CSV；完整轨迹、图和API日志保留本地，等待单独的data存放位置。详见 <a href="DATA.md">DATA.md</a>。</strong></p>
+<h1>OpenRouter 四模型对比试验</h1><p><strong>本次发布报告、图表与CSV；完整轨迹、图和API日志现已发布到 main/data/vehicle。详见 <a href="DATA.md">DATA.md</a>。</strong></p>
 <p>已完成与历史 GPT 相同的 20 个训练场景族、Base/Long Context 共 40 个冻结输入，每题 3 次、每模型 120 条。新增 480 条 Identity 轨迹、160 个压缩边界和 480 个未编辑图文件。完成协议步骤 1–3；5 个留出场景族未使用。未新增任何 GPT/OpenAI 模型调用。</p>
 <table><thead><tr><th>模型</th><th>Base</th><th>Long Context</th><th>合计</th><th>正式 HTTP 调用</th><th>用户给定单价估算</th><th>API 实际费用</th></tr></thead><tbody><tr><td>GPT baseline</td><td>28/60</td><td>19/60</td><td>47/120 (39.2%)</td><td>历史记录；新增 0</td><td>—</td><td>—</td></tr><tr><td>muse</td><td>40/60</td><td>36/60</td><td>76/120 (63.3%)</td><td>1897</td><td>$5.2793</td><td>$1.6274</td></tr><tr><td>qwen</td><td>32/60</td><td>25/60</td><td>57/120 (47.5%)</td><td>1620</td><td>$0.9849</td><td>$1.3961</td></tr><tr><td>gemini</td><td>43/60</td><td>45/60</td><td>88/120 (73.3%)</td><td>1426</td><td>$3.7532</td><td>$2.1473</td></tr><tr><td>claude</td><td>37/60</td><td>43/60</td><td>80/120 (66.7%)</td><td>1501</td><td>$40.2389</td><td>$9.0398</td></tr></tbody></table>
 <p>正式调用和费用包含原始试验、必要补跑及失败尝试。总实际费用含 8 次小测试为 <strong>$14.232144</strong>，预算上限 $50。按给定单价的估算与服务实际费用均单独保存；Claude 使用了服务端缓存，Qwen 实际账单单价与最初估价不同。</p>

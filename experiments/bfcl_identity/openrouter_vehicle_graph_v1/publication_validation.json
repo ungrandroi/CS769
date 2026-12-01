@@ -2,12 +2,14 @@
   "complete": true,
   "scope": "published_reports_tables_figures_and_frozen_source",
   "checks": {
-    "assertions": 5634,
+    "assertions": 5636,
     "published_files": 95,
     "frozen_source_hashes": 33,
     "separate_data_files_verified": 2515
   },
-  "full_data_in_git": false,
+  "full_data_in_git": true,
+  "full_data_in_report_branch": false,
+  "full_data_url": "https://github.com/ungrandroi/CS769/tree/main/data/vehicle/source_records/raw_export",
   "separate_data_verified": true,
   "new_model_api_calls": 0,
   "actual_total_usd": 14.232144282,

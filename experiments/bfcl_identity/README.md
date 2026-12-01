@@ -47,8 +47,8 @@ GPT preparation study above. Official passes out of 120 are Muse 76, Qwen 57,
 Gemini 88 and Claude 80, compared with the existing GPT 47/120. Reports, token
 figures, request-level usage/cost tables, simulator-correction provenance and a
 passing final audit are published there. The 480 new Identity traces, 160
-boundaries, 480 unedited graphs and complete API logs remain local pending a
-separate data destination; their checksums are retained in the publication.
+boundaries, 480 unedited graphs and complete API logs are now in
+[main/data/vehicle](https://github.com/ungrandroi/CS769/tree/main/data/vehicle); their checksums are retained in the publication.
 No new GPT inference or held-out evaluation was performed. This is distinct
 from the local Muse transfer study below and does not include graph continuations.
 

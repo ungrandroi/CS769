@@ -10,8 +10,8 @@
       "bytes": 238
     },
     "DATA.md": {
-      "sha256": "aff6320d376bf9a5158f32df05e146c9eb89ddf0905c46eae6401b8b130c4b84",
-      "bytes": 1654
+      "sha256": "3ed01e328ef2fc1d283e9cab9bf2732b81377941b205a76b1a69c22d9a998091",
+      "bytes": 1985
     },
     "HOW_TO_REPRODUCE.txt": {
       "sha256": "48ba19444fe96367f01cf362b18795f4c2b0967e034470cea79cc3e103824b3e",
@@ -23,8 +23,8 @@
       "transformation": "identity"
     },
     "README.md": {
-      "sha256": "c43e36d2b1a0cccc0e931f6439e442ed342415bdc44706fa68f91b8d1eff78cd",
-      "bytes": 8086
+      "sha256": "3a1d9ed9aa170449f51a6408cecd61684c1d52bdb27cab4a51b94f7a2f062a8d",
+      "bytes": 8134
     },
     "approval.json": {
       "sha256": "1d807b2eccd5bc0f3a9a1043120176f021ce92164081ae226f635aa65f2cbb8d",
@@ -99,8 +99,8 @@
       "transformation": "identity"
     },
     "data_manifest.json": {
-      "sha256": "1933ce8a2725dd9bf8e6cd5e0058e2f8a69cfd269ef87e3b71f7170f6f49de33",
-      "bytes": 1235500
+      "sha256": "a70ef33d9fb3e5a733699d46d032887b5ff4a99b29a2ecda0e469e813d9d30d1",
+      "bytes": 1235772
     },
     "final_summary.json": {
       "sha256": "468a91dfdb3051105bc07e8e40f42d4869c32143a020e53e21d3f15beaf87e66",
@@ -524,12 +524,12 @@
       "transformation": "identity"
     },
     "publication/publish_results.py": {
-      "sha256": "c36ce85120f81f5de74bcf58433f6a4376950b6bb2cbb8678a70b6f18ed15697",
-      "bytes": 6747
+      "sha256": "8e3bfa1f4c7aee8ab4609ab37320a21f0921d2131a5ae54693949e1944336f66",
+      "bytes": 6863
     },
     "publication/verify_publication.py": {
-      "sha256": "6e138bc271b51d0b6ab092d1dd657e458b010afc83cc8a8961d2b052fda1bddb",
-      "bytes": 8064
+      "sha256": "7583b08be215f9f73bb35a1499f3e57095624d8208a15d129b8dcbf656dcca67",
+      "bytes": 8466
     },
     "release_checks.json": {
       "sha256": "f2aeec8d791d1bfef353747ef4b84fb6751245e8c08baedd41e6427f4bed26fd",
@@ -541,8 +541,8 @@
       "transformation": "identity"
     },
     "report.html": {
-      "sha256": "7de9bef5cc061df8bed88454b9bf04d2a4afc82de3d157cc325354b8e7745d77",
-      "bytes": 5322,
+      "sha256": "89fba4f46e4eecb6c8a965554f75bb9ffb7a54b17bb77a835c2b114a9106a2a9",
+      "bytes": 5309,
       "source_role": "corrected_run",
       "source_relative_path": "report.html",
       "source_sha256": "dab4931eaa68fe23c602260b623e9347f646889f3df20aa560f6a7242f7a6c40",
@@ -714,7 +714,8 @@
   },
   "canonical_run": "corrected_run",
   "publication_scope": "reports_figures_tables_and_source_only",
-  "full_data_location_status": "awaiting_user_data_destination",
+  "full_data_location_status": "published",
+  "full_data_url": "https://github.com/ungrandroi/CS769/tree/main/data/vehicle/source_records/raw_export",
   "source_run_locations": {
     "corrected_run": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected",
     "original_run": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1",
@@ -723,9 +724,9 @@
   "notes": [
     "No model inference was performed while publishing.",
     "Frozen Python snapshots are copied byte for byte.",
-    "Full trajectory/graph/API data is local-only until a separate data destination is provided.",
+    "Full trajectory/graph/API data is hosted at the destination recorded in data_manifest.json.",
     "data_manifest.json inventories the separately retained data, including losslessly compressed JSONL.",
-    "HTML download links point to DATA.md where full data is not yet hosted.",
+    "HTML download links point to DATA.md for the full-data location.",
     "All 480 original and 480 corrected Identity trajectories remain preserved locally.",
     "original_run/audit.json is the superseded, failed pre-correction audit; audit.json is the passing final audit.",
     "Original absolute paths are provenance; full-data audit requires the separate dataset and runtime.",

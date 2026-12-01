@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "awaiting_user_data_destination",
-  "remote_url": null,
-  "description": "Full data preserved locally; not uploaded in this Git publication.",
+  "status": "published",
+  "remote_url": "https://github.com/ungrandroi/CS769/tree/main/data/vehicle/source_records/raw_export",
+  "description": "Original raw archive published on main under data/vehicle/source_records/raw_export; selected travel-format view is in data/vehicle.",
   "canonical_identity_trajectories": 480,
   "original_identity_trajectories": 480,
   "canonical_graph_artifacts": 480,
@@ -22642,5 +22642,7 @@
       "source_bytes": 5906,
       "transformation": "identity"
     }
-  }
+  },
+  "dataset_url": "https://github.com/ungrandroi/CS769/tree/main/data/vehicle",
+  "published_commit": "c50de4d70a004e7a4684d7a4d9817730ea132875"
 }
