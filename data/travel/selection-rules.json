@@ -1,0 +1,32 @@
+{
+  "domain": "travel",
+  "eligibility": {
+    "history_tokens_gt": 1200,
+    "actual_calls_min": 5
+  },
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "representative_ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "repeat ascending"
+  ],
+  "cross_task_ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "task_id ascending"
+  ],
+  "quotas": {
+    "gpt51": 15,
+    "haiku55": 17
+  },
+  "quota_note": "All eligible unique travel cases included at user request; Haiku is not capped at15.",
+  "compaction": "Before the saved request containing the penultimate actual call; use last call request when default prefix <=1000 tokens.",
+  "parallel_call_policy": "Retain original batch execution and real request boundaries. GPT LC162 retains3 remaining calls; explicitly listed in boundary_exceptions.json.",
+  "source_output_budget": 2048,
+  "original_repository_protocol_modified": false,
+  "new_api_calls": 0
+}

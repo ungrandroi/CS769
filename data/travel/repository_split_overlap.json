@@ -1,0 +1,18 @@
+{
+  "overlap_with_existing_held_out_scenarios": [
+    {
+      "model": "gpt51",
+      "task_id": "multi_turn_long_context_151"
+    },
+    {
+      "model": "haiku55",
+      "task_id": "multi_turn_long_context_177"
+    },
+    {
+      "model": "haiku55",
+      "task_id": "multi_turn_long_context_151"
+    }
+  ],
+  "original_repository_split_changed": false,
+  "note": "Separate historical travel cohort; no new held-out validation claim."
+}

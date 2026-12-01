@@ -1,0 +1,55 @@
+{
+  "status": "selected",
+  "source_root": "/home/ruqi/workspace/CompressMemory/ToolCallMemory/experiment/function_calling/providers/travel_study/travel_twenty/executions/20261126_stage_one",
+  "models": [
+    "gpt-5.1"
+  ],
+  "cases": 40,
+  "identity_runs": 120,
+  "actual_calls_total": 678,
+  "pairing_audit_passed": true,
+  "runs_with_at_least_5_actual_calls": 77,
+  "multi_call_responses": 34,
+  "length_eligible_cases": 15,
+  "selected_cases": 15,
+  "quota": 15,
+  "paid_api_calls": 0,
+  "counter": "native Qwen3.8-27B template token difference",
+  "counter_provenance": {
+    "repo_id": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "files": {
+      "tokenizer.json": {
+        "sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+        "bytes": 12809320
+      },
+      "tokenizer_config.json": {
+        "sha256": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e",
+        "bytes": 9984
+      },
+      "chat_template.jinja": {
+        "sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+        "bytes": 9004
+      },
+      "vocab.json": {
+        "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+        "bytes": 6722759
+      },
+      "merges.txt": {
+        "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+        "bytes": 3353259
+      }
+    },
+    "model_weights_downloaded": false,
+    "paid_api_calls": 0,
+    "backend": "Hugging Face tokenizers; official chat_template.jinja",
+    "template_profile": {
+      "enable_thinking": false,
+      "preserve_thinking": false,
+      "add_generation_prompt": true
+    },
+    "gguf_equivalence": "Original external GGUF template is unavailable; byte equivalence not asserted.",
+    "vocabulary_size": 248077
+  },
+  "source_protocol_sha256": "62e7ecf8a90c6123642ccf785aaa72f9921ddf8e1e87c78074bebe8546445048"
+}
