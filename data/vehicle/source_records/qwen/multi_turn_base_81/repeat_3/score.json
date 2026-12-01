@@ -1,0 +1,65 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=10)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=2.64)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='battery')",
+        "displayCarStatus(option='climate')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "mean(numbers=[32.0, 32.0, 30.0, 30.0])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 10345,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 2,
+  "request_count": 15,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_81/rep_2.json.gz",
+  "trajectory_sha256": "33ba562b5a2b7a36c98b03767852753d98bb6bd63c5d1220264dba5b4c789ba5",
+  "trajectory_status": "complete"
+}

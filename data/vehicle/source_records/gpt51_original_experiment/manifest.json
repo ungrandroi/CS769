@@ -1,0 +1,472 @@
+{
+  "cases": [
+    {
+      "base_id": "multi_turn_base_89",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_89",
+      "long_context_user_turns": 4,
+      "scenario_id": 89,
+      "screening_base_max_provider_input_tokens": 3186,
+      "screening_base_max_tool_history_json_tokens": 2082,
+      "screening_long_context_max_provider_input_tokens": 15959,
+      "screening_long_context_max_tool_history_json_tokens": 14980,
+      "selection_rank_by_long_context_history": 1,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_98",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "VehicleControlAPI",
+        "MathAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_98",
+      "long_context_user_turns": 3,
+      "scenario_id": 98,
+      "screening_base_max_provider_input_tokens": 4092,
+      "screening_base_max_tool_history_json_tokens": 1253,
+      "screening_long_context_max_provider_input_tokens": 16446,
+      "screening_long_context_max_tool_history_json_tokens": 13751,
+      "selection_rank_by_long_context_history": 2,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_99",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_99",
+      "long_context_user_turns": 4,
+      "scenario_id": 99,
+      "screening_base_max_provider_input_tokens": 3433,
+      "screening_base_max_tool_history_json_tokens": 1613,
+      "screening_long_context_max_provider_input_tokens": 12015,
+      "screening_long_context_max_tool_history_json_tokens": 10199,
+      "selection_rank_by_long_context_history": 3,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_63",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "MessageAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_63",
+      "long_context_user_turns": 3,
+      "scenario_id": 63,
+      "screening_base_max_provider_input_tokens": 3675,
+      "screening_base_max_tool_history_json_tokens": 1815,
+      "screening_long_context_max_provider_input_tokens": 11084,
+      "screening_long_context_max_tool_history_json_tokens": 9252,
+      "selection_rank_by_long_context_history": 4,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_62",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "MessageAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_62",
+      "long_context_user_turns": 4,
+      "scenario_id": 62,
+      "screening_base_max_provider_input_tokens": 3600,
+      "screening_base_max_tool_history_json_tokens": 1594,
+      "screening_long_context_max_provider_input_tokens": 10930,
+      "screening_long_context_max_tool_history_json_tokens": 9032,
+      "selection_rank_by_long_context_history": 5,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_96",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_96",
+      "long_context_user_turns": 2,
+      "scenario_id": 96,
+      "screening_base_max_provider_input_tokens": 4013,
+      "screening_base_max_tool_history_json_tokens": 1293,
+      "screening_long_context_max_provider_input_tokens": 11634,
+      "screening_long_context_max_tool_history_json_tokens": 8942,
+      "selection_rank_by_long_context_history": 6,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_92",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_92",
+      "long_context_user_turns": 5,
+      "scenario_id": 92,
+      "screening_base_max_provider_input_tokens": 3536,
+      "screening_base_max_tool_history_json_tokens": 1451,
+      "screening_long_context_max_provider_input_tokens": 10941,
+      "screening_long_context_max_tool_history_json_tokens": 8811,
+      "selection_rank_by_long_context_history": 7,
+      "split": "heldout_final"
+    },
+    {
+      "base_id": "multi_turn_base_59",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "VehicleControlAPI",
+        "MathAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_59",
+      "long_context_user_turns": 5,
+      "scenario_id": 59,
+      "screening_base_max_provider_input_tokens": 4426,
+      "screening_base_max_tool_history_json_tokens": 1657,
+      "screening_long_context_max_provider_input_tokens": 9976,
+      "screening_long_context_max_tool_history_json_tokens": 7209,
+      "selection_rank_by_long_context_history": 8,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_82",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_82",
+      "long_context_user_turns": 3,
+      "scenario_id": 82,
+      "screening_base_max_provider_input_tokens": 3292,
+      "screening_base_max_tool_history_json_tokens": 1714,
+      "screening_long_context_max_provider_input_tokens": 9183,
+      "screening_long_context_max_tool_history_json_tokens": 7118,
+      "selection_rank_by_long_context_history": 9,
+      "split": "heldout_final"
+    },
+    {
+      "base_id": "multi_turn_base_65",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_65",
+      "long_context_user_turns": 2,
+      "scenario_id": 65,
+      "screening_base_max_provider_input_tokens": 4411,
+      "screening_base_max_tool_history_json_tokens": 1991,
+      "screening_long_context_max_provider_input_tokens": 9597,
+      "screening_long_context_max_tool_history_json_tokens": 7105,
+      "selection_rank_by_long_context_history": 10,
+      "split": "heldout_final"
+    },
+    {
+      "base_id": "multi_turn_base_86",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_86",
+      "long_context_user_turns": 3,
+      "scenario_id": 86,
+      "screening_base_max_provider_input_tokens": 4230,
+      "screening_base_max_tool_history_json_tokens": 1389,
+      "screening_long_context_max_provider_input_tokens": 9843,
+      "screening_long_context_max_tool_history_json_tokens": 6912,
+      "selection_rank_by_long_context_history": 11,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_52",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_52",
+      "long_context_user_turns": 4,
+      "scenario_id": 52,
+      "screening_base_max_provider_input_tokens": 4302,
+      "screening_base_max_tool_history_json_tokens": 1317,
+      "screening_long_context_max_provider_input_tokens": 9465,
+      "screening_long_context_max_tool_history_json_tokens": 6568,
+      "selection_rank_by_long_context_history": 12,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_73",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_73",
+      "long_context_user_turns": 3,
+      "scenario_id": 73,
+      "screening_base_max_provider_input_tokens": 3076,
+      "screening_base_max_tool_history_json_tokens": 1475,
+      "screening_long_context_max_provider_input_tokens": 8314,
+      "screening_long_context_max_tool_history_json_tokens": 6302,
+      "selection_rank_by_long_context_history": 13,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_81",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "VehicleControlAPI",
+        "MathAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_81",
+      "long_context_user_turns": 4,
+      "scenario_id": 81,
+      "screening_base_max_provider_input_tokens": 4371,
+      "screening_base_max_tool_history_json_tokens": 1457,
+      "screening_long_context_max_provider_input_tokens": 9413,
+      "screening_long_context_max_tool_history_json_tokens": 6119,
+      "selection_rank_by_long_context_history": 14,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_74",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "VehicleControlAPI",
+        "MathAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_74",
+      "long_context_user_turns": 2,
+      "scenario_id": 74,
+      "screening_base_max_provider_input_tokens": 4023,
+      "screening_base_max_tool_history_json_tokens": 1530,
+      "screening_long_context_max_provider_input_tokens": 8998,
+      "screening_long_context_max_tool_history_json_tokens": 6058,
+      "selection_rank_by_long_context_history": 15,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_69",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_69",
+      "long_context_user_turns": 2,
+      "scenario_id": 69,
+      "screening_base_max_provider_input_tokens": 4063,
+      "screening_base_max_tool_history_json_tokens": 1582,
+      "screening_long_context_max_provider_input_tokens": 7875,
+      "screening_long_context_max_tool_history_json_tokens": 5516,
+      "selection_rank_by_long_context_history": 16,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_90",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_90",
+      "long_context_user_turns": 4,
+      "scenario_id": 90,
+      "screening_base_max_provider_input_tokens": 4203,
+      "screening_base_max_tool_history_json_tokens": 1714,
+      "screening_long_context_max_provider_input_tokens": 8110,
+      "screening_long_context_max_tool_history_json_tokens": 5507,
+      "selection_rank_by_long_context_history": 17,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_80",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "VehicleControlAPI",
+        "MathAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_80",
+      "long_context_user_turns": 5,
+      "scenario_id": 80,
+      "screening_base_max_provider_input_tokens": 4484,
+      "screening_base_max_tool_history_json_tokens": 1495,
+      "screening_long_context_max_provider_input_tokens": 8241,
+      "screening_long_context_max_tool_history_json_tokens": 5190,
+      "selection_rank_by_long_context_history": 18,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_71",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_71",
+      "long_context_user_turns": 5,
+      "scenario_id": 71,
+      "screening_base_max_provider_input_tokens": 3128,
+      "screening_base_max_tool_history_json_tokens": 1267,
+      "screening_long_context_max_provider_input_tokens": 6938,
+      "screening_long_context_max_tool_history_json_tokens": 5045,
+      "selection_rank_by_long_context_history": 19,
+      "split": "heldout_final"
+    },
+    {
+      "base_id": "multi_turn_base_84",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_84",
+      "long_context_user_turns": 2,
+      "scenario_id": 84,
+      "screening_base_max_provider_input_tokens": 2926,
+      "screening_base_max_tool_history_json_tokens": 1420,
+      "screening_long_context_max_provider_input_tokens": 6508,
+      "screening_long_context_max_tool_history_json_tokens": 4962,
+      "selection_rank_by_long_context_history": 20,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_88",
+      "base_user_turns": 3,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_88",
+      "long_context_user_turns": 3,
+      "scenario_id": 88,
+      "screening_base_max_provider_input_tokens": 4081,
+      "screening_base_max_tool_history_json_tokens": 1333,
+      "screening_long_context_max_provider_input_tokens": 7710,
+      "screening_long_context_max_tool_history_json_tokens": 4959,
+      "selection_rank_by_long_context_history": 21,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_70",
+      "base_user_turns": 2,
+      "involved_classes": [
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_70",
+      "long_context_user_turns": 2,
+      "scenario_id": 70,
+      "screening_base_max_provider_input_tokens": 2785,
+      "screening_base_max_tool_history_json_tokens": 1012,
+      "screening_long_context_max_provider_input_tokens": 6490,
+      "screening_long_context_max_tool_history_json_tokens": 4957,
+      "selection_rank_by_long_context_history": 22,
+      "split": "heldout_final"
+    },
+    {
+      "base_id": "multi_turn_base_72",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "MessageAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_72",
+      "long_context_user_turns": 5,
+      "scenario_id": 72,
+      "screening_base_max_provider_input_tokens": 4057,
+      "screening_base_max_tool_history_json_tokens": 1465,
+      "screening_long_context_max_provider_input_tokens": 7477,
+      "screening_long_context_max_tool_history_json_tokens": 4939,
+      "selection_rank_by_long_context_history": 23,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_68",
+      "base_user_turns": 5,
+      "involved_classes": [
+        "TwitterAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_68",
+      "long_context_user_turns": 5,
+      "scenario_id": 68,
+      "screening_base_max_provider_input_tokens": 4698,
+      "screening_base_max_tool_history_json_tokens": 1565,
+      "screening_long_context_max_provider_input_tokens": 8086,
+      "screening_long_context_max_tool_history_json_tokens": 4929,
+      "selection_rank_by_long_context_history": 24,
+      "split": "training"
+    },
+    {
+      "base_id": "multi_turn_base_67",
+      "base_user_turns": 4,
+      "involved_classes": [
+        "MessageAPI",
+        "VehicleControlAPI"
+      ],
+      "long_context_id": "multi_turn_long_context_67",
+      "long_context_user_turns": 4,
+      "scenario_id": 67,
+      "screening_base_max_provider_input_tokens": 3641,
+      "screening_base_max_tool_history_json_tokens": 988,
+      "screening_long_context_max_provider_input_tokens": 7499,
+      "screening_long_context_max_tool_history_json_tokens": 4792,
+      "selection_rank_by_long_context_history": 25,
+      "split": "training"
+    }
+  ],
+  "created_at": "2026-11-28T23:54:59.064272+00:00",
+  "domain": "Vehicle Control",
+  "experiment_name": "gpt51_vehicle_graph_v1",
+  "heldout_final_count": 5,
+  "heldout_final_scenario_ids": [
+    65,
+    70,
+    71,
+    82,
+    92
+  ],
+  "identity_repetitions_per_use_case": 3,
+  "new_identity_repetitions": [
+    1,
+    2
+  ],
+  "pairing_rule": "Base and Long Context versions of one scenario always share a split",
+  "schema_version": 1,
+  "screening_identity_reused_as_repetition": 0,
+  "selection_count": 25,
+  "selection_metric": "screening Long Context maximum visible tool-history JSON tokens",
+  "source_files": {
+    "planned_csv": "/home/sliang85/.codex/attachments/6c142067-3497-43f8-b41e-52de3120823f/bfcl-v4-planned-400.csv",
+    "planned_csv_sha256": "5fb20c8522147b8ae6b5d2eb2170e154fb7a25657faf4c666ad4393a99e8817a",
+    "screening_ranking": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/reports/gpt51_vehicle_screening_v1/scenario_ranking.csv",
+    "screening_ranking_sha256": "396991562c61ca205f605493bfbd42557fe64ec2bba96c722997706e9955fb8a"
+  },
+  "split_method": "fixed-seed simple random sample of 20 scenario families from selected top 25",
+  "split_seed": 20261128,
+  "training_count": 20,
+  "training_scenario_ids": [
+    52,
+    59,
+    62,
+    63,
+    67,
+    68,
+    69,
+    72,
+    73,
+    74,
+    80,
+    81,
+    84,
+    86,
+    88,
+    89,
+    90,
+    96,
+    98,
+    99
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=10)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=2.64)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='climate')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "mean(numbers=[32.0, 32.0, 30.0, 30.0])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 4358,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_81/rep_1.json.gz",
+  "trajectory_sha256": "3c6428558ef0804696f49fcbd2ed1c76c93879e424e196c31486d5d36c3b3a85",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,50 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"fuelLevel\": 50.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='123 Pine St, San Francisco, CA 94016')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_long_context_73.json.gz"
+  },
+  "provider_input_tokens_max": 8314,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 6,
+  "tool_call_count": 6,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_73/rep_0.json.gz",
+  "trajectory_sha256": "b0d75a1ec7e3c888aeefa21f74345ba5515f810988cac8d6796e5429a14d4bb3",
+  "trajectory_status": "complete"
+}

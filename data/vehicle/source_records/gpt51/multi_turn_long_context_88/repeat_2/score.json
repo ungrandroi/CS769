@@ -1,0 +1,58 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"liter\": 49.967411999999996}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "gallon_to_liter(gallon=13.2)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=36.8)",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'],mentions=[])"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7749,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 8,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_88/rep_1.json.gz",
+  "trajectory_sha256": "654ad2fcb31b875ecd14b0e983eccad06d5305b3b6a4295d0dae6dc8d4bc9433",
+  "trajectory_status": "complete"
+}

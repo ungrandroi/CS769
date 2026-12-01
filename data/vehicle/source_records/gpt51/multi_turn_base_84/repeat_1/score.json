@@ -1,0 +1,51 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "fillFuelTank(fuelAmount=30)",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.8)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_base_84.json.gz"
+  },
+  "provider_input_tokens_max": 2926,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 10,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_84/rep_0.json.gz",
+  "trajectory_sha256": "f7c6cb5bb0e0c3b65b024bb62261b8a5220fd0442559cfe298a58d35e36066a4",
+  "trajectory_status": "complete"
+}

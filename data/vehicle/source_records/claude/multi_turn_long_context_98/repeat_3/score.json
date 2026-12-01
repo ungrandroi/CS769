@@ -1,0 +1,64 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['rear_left'])"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')",
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityA='62947',cityB='47329')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=1053)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 21924,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 2,
+  "request_count": 14,
+  "tool_call_count": 14,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_long_context_98/rep_2.json.gz",
+  "trajectory_sha256": "8a4a7abf37c41689445c68ad6e456a535f5753c2bbda21020dfa18c2f3aa0ab8",
+  "trajectory_status": "complete"
+}

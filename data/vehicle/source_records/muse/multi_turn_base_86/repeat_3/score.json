@@ -1,0 +1,58 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'],mentions=[])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8361,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 2,
+  "request_count": 13,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_86/rep_2.json.gz",
+  "trajectory_sha256": "e62ebbde113b1e512b53a5492ccdabcc5ac8e18f5a8b5bf1db5c538b5a59407e",
+  "trajectory_status": "complete"
+}

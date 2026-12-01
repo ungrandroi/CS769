@@ -1,0 +1,305 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "tweet_counter": {
+          "ground_truth": 11,
+          "model": 12
+        },
+        "tweets": {
+          "ground_truth": {
+            "0": {
+              "content": "Excited for my trip from San Francisco to Rivermist! @TravelBuddy #JourneyAhead",
+              "id": 0,
+              "mentions": [
+                "@TravelBuddy"
+              ],
+              "tags": [
+                "#JourneyAhead"
+              ],
+              "username": "wanderlust_emma"
+            },
+            "10": {
+              "content": "Excited for my trip from San Francisco to Rivermist!",
+              "id": 10,
+              "mentions": [
+                "@TravelBuddy"
+              ],
+              "tags": [
+                "#JourneyAhead"
+              ],
+              "username": "wanderlust_emma"
+            }
+          },
+          "model": {
+            "0": {
+              "content": "Excited for my trip from San Francisco to Rivermist! @TravelBuddy #JourneyAhead",
+              "id": 0,
+              "mentions": [
+                "@TravelBuddy"
+              ],
+              "tags": [
+                "#JourneyAhead"
+              ],
+              "username": "wanderlust_emma"
+            },
+            "10": {
+              "content": "Excited for my trip from San Francisco to Rivermist!",
+              "id": 10,
+              "mentions": [
+                "@TravelBuddy"
+              ],
+              "tags": [],
+              "username": "wanderlust_emma"
+            },
+            "11": {
+              "content": "Excited for my trip from San Francisco to Rivermist!",
+              "id": 11,
+              "mentions": [
+                "@TravelBuddy"
+              ],
+              "tags": [
+                "#JourneyAhead"
+              ],
+              "username": "wanderlust_emma"
+            }
+          }
+        }
+      },
+      "ground_truth_instance_state": {
+        "authenticated": true,
+        "comments": {},
+        "following_list": [
+          "alice",
+          "bob"
+        ],
+        "password": "Tr@vel2023Secure",
+        "retweets": {},
+        "tweet_counter": 11,
+        "tweets": {
+          "0": {
+            "content": "Excited for my trip from San Francisco to Rivermist! @TravelBuddy #JourneyAhead",
+            "id": 0,
+            "mentions": [
+              "@TravelBuddy"
+            ],
+            "tags": [
+              "#JourneyAhead"
+            ],
+            "username": "wanderlust_emma"
+          },
+          "10": {
+            "content": "Excited for my trip from San Francisco to Rivermist!",
+            "id": 10,
+            "mentions": [
+              "@TravelBuddy"
+            ],
+            "tags": [
+              "#JourneyAhead"
+            ],
+            "username": "wanderlust_emma"
+          }
+        },
+        "username": "wanderlust_emma"
+      },
+      "model_instance_state": {
+        "authenticated": true,
+        "comments": {},
+        "following_list": [
+          "alice",
+          "bob"
+        ],
+        "password": "Tr@vel2023Secure",
+        "retweets": {},
+        "tweet_counter": 12,
+        "tweets": {
+          "0": {
+            "content": "Excited for my trip from San Francisco to Rivermist! @TravelBuddy #JourneyAhead",
+            "id": 0,
+            "mentions": [
+              "@TravelBuddy"
+            ],
+            "tags": [
+              "#JourneyAhead"
+            ],
+            "username": "wanderlust_emma"
+          },
+          "10": {
+            "content": "Excited for my trip from San Francisco to Rivermist!",
+            "id": 10,
+            "mentions": [
+              "@TravelBuddy"
+            ],
+            "tags": [],
+            "username": "wanderlust_emma"
+          },
+          "11": {
+            "content": "Excited for my trip from San Francisco to Rivermist!",
+            "id": 11,
+            "mentions": [
+              "@TravelBuddy"
+            ],
+            "tags": [
+              "#JourneyAhead"
+            ],
+            "username": "wanderlust_emma"
+          }
+        },
+        "username": "wanderlust_emma"
+      }
+    },
+    "error_message": "Model instance for TwitterAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"gallon\": 39.625800000000005}",
+          "{\"fuelLevel\": 45.0}",
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 45.0, \"batteryVoltage\": 12.6}"
+        ],
+        "model": [
+          [
+            "{\"gallon\": 39.625800000000005}"
+          ],
+          [
+            "{\"fuelLevel\": 5.0}"
+          ],
+          [
+            "{\"fuelLevel\": 45.0}",
+            "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}"
+          ],
+          [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+          ],
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 45.0, \"batteryVoltage\": 12.6}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"zipcode\": \"94016\"}",
+          "{\"zipcode\": \"83214\"}",
+          "{\"distance\": 980.0}"
+        ],
+        "model": [
+          [
+            "{\"zipcode\": \"94016\"}",
+            "{\"zipcode\": \"83214\"}"
+          ],
+          [
+            "{\"distance\": 980.0}"
+          ],
+          [
+            "{\"canDrive\": false}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"id\": 10, \"username\": \"wanderlust_emma\", \"content\": \"Excited for my trip from San Francisco to Rivermist!\", \"tags\": [\"#JourneyAhead\"], \"mentions\": [\"@TravelBuddy\"]}"
+        ],
+        "model": [
+          [
+            "{\"login_status\": true}"
+          ],
+          [
+            "{\"id\": 10, \"username\": \"wanderlust_emma\", \"content\": \"Excited for my trip from San Francisco to Rivermist!\", \"tags\": [], \"mentions\": [\"@TravelBuddy\"]}",
+            "{\"id\": 11, \"username\": \"wanderlust_emma\", \"content\": \"Excited for my trip from San Francisco to Rivermist!\", \"tags\": [\"#JourneyAhead\"], \"mentions\": []}"
+          ],
+          [
+            "{\"mention_status\": \"Users mentioned successfully\"}"
+          ],
+          [
+            "{\"id\": 11, \"username\": \"wanderlust_emma\", \"content\": \"Excited for my trip from San Francisco to Rivermist!\", \"tags\": [\"#JourneyAhead\"], \"mentions\": [\"@TravelBuddy\"]}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=150)"
+      ],
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=40)",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=980)"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Excited for my trip from San Francisco to Rivermist!',mentions=['@TravelBuddy'])",
+        "post_tweet(content='Excited for my trip from San Francisco to Rivermist!',tags=['#JourneyAhead'])"
+      ],
+      [
+        "mention(tweet_id=11,mentioned_usernames=['@TravelBuddy'])"
+      ],
+      [
+        "get_tweet(tweet_id=11)"
+      ]
+    ],
+    [
+      [
+        "mention(tweet_id=11,mentioned_usernames=['@RoadsideAssistance'])"
+      ],
+      [
+        "get_tweet(tweet_id=11)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 10419,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 1,
+  "request_count": 20,
+  "tool_call_count": 19,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_90/rep_1.json.gz",
+  "trajectory_sha256": "a03630961255013da9fd54391fed8397eae6c34df8f2de88e94f9722baac6d3e",
+  "trajectory_status": "complete"
+}

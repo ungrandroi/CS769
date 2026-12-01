@@ -1,0 +1,69 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=10.0)"
+      ],
+      [
+        "round_number(number=2.6417200000000003,decimal_places=2)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=2.64)"
+      ],
+      [
+        "displayCarStatus(option='fuel')"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='climate')"
+      ],
+      [
+        "displayCarStatus(option='battery')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "mean(numbers=[32.0, 32.0, 30.0, 30.0])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8740,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 1,
+  "request_count": 17,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_81/rep_1.json.gz",
+  "trajectory_sha256": "451c389af261482db4c37ba58c3104e654b38b439e394de78f9a09c34c385775",
+  "trajectory_status": "complete"
+}

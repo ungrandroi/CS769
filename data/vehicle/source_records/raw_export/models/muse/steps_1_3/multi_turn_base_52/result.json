@@ -1,0 +1,88 @@
+{
+  "api_style": "chat_completions",
+  "bfcl_commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
+  "entry_id": "multi_turn_base_52",
+  "experiment_name": "openrouter_vehicle_graph_v1_muse",
+  "generated_at": "2026-11-29T20:12:47.105460+00:00",
+  "model": "meta/muse-glimmer-30b",
+  "scenario_id": 52,
+  "schema_version": 1,
+  "source_entry_sha256": "87a27771b07074bb28917560814de8777e05df3cb871252512d086dbde7c3695",
+  "split": "training",
+  "status": "complete_steps_1_3",
+  "step_1_identity": {
+    "bfcl_official_pass_count": 1,
+    "identity_scores_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/identity_scores.json.gz",
+    "identity_scores_sha256": "3931c0b05f0a5c9a57afb9bd05e5874bb784bcb05fb38f6e68df6ac872c1f8a5",
+    "repetitions": 3,
+    "selected_reference_repetition": 0,
+    "status": "complete"
+  },
+  "step_2_compaction_point": {
+    "boundary_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/boundary.json.gz",
+    "boundary_artifact_sha256": "628fd302e4fee74e2463c96301ae0f5e7fd05d074bfd946507747c23ccb2ecc9",
+    "eligible": true,
+    "environment_replay_verified": true,
+    "explicit_system_content_tokens": 0,
+    "method": "before_first_request_over_8192_provider_input_tokens",
+    "original_conversation_history_json_tokens": 3164,
+    "original_tool_history_json_tokens": 2573,
+    "pre_boundary_tool_call_count": 11,
+    "provider_input_tokens": 8227,
+    "reason": null,
+    "request_index": 13,
+    "source_tool_history_sha256": "4ef16d6aa0f8564dfe87183c326215120f410bd5f7f406cf7cb73a2d6edb2579",
+    "tool_schema_json_tokens": 6466,
+    "visible_task_count": 3
+  },
+  "step_3_unedited_graphs": {
+    "graphs": {
+      "event": {
+        "edge_count": 32,
+        "graph_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/graphs/event_unedited.json.gz",
+        "graph_artifact_sha256": "ca87458a88dc504c52058eee0ae6108b70b81e1593be281f801dfddf9cf99a9c",
+        "graph_json_tokens": 2493,
+        "graph_type": "Event Graph",
+        "local_full_rendered_request_json_tokens": 11422,
+        "node_count": 33,
+        "payload_text_tokens": 4198,
+        "rendered_request_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/rendered_requests/event_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "abbe509fd5252e20c079969385f46a07bcc02226a362a20ec3e06658e0ff644d",
+        "source_tool_call_count": 11,
+        "source_tool_history_sha256": "4ef16d6aa0f8564dfe87183c326215120f410bd5f7f406cf7cb73a2d6edb2579"
+      },
+      "evidence": {
+        "edge_count": 33,
+        "graph_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/graphs/evidence_unedited.json.gz",
+        "graph_artifact_sha256": "bd18cdc46ce0a8bbdc36491d8ceca065b9004a28dd23d66929f7a3f1b54069fd",
+        "graph_json_tokens": 2518,
+        "graph_type": "Evidence Graph",
+        "local_full_rendered_request_json_tokens": 11228,
+        "node_count": 25,
+        "payload_text_tokens": 4062,
+        "rendered_request_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/rendered_requests/evidence_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "8ee618958681a976135d38dde4e2bbd2403562104d939904539deeb6bfc85e7f",
+        "source_tool_call_count": 11,
+        "source_tool_history_sha256": "4ef16d6aa0f8564dfe87183c326215120f410bd5f7f406cf7cb73a2d6edb2579"
+      },
+      "state_transition": {
+        "edge_count": 11,
+        "graph_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/graphs/state_transition_unedited.json.gz",
+        "graph_artifact_sha256": "e031a707ea76dc3c72afc785263f58a8b5bc8f1cb67f4f035b9b931661d32a72",
+        "graph_json_tokens": 5543,
+        "graph_type": "State-Transition Graph",
+        "local_full_rendered_request_json_tokens": 16903,
+        "node_count": 12,
+        "payload_text_tokens": 8740,
+        "rendered_request_artifact": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_52/rendered_requests/state_transition_unedited_request.json.gz",
+        "rendered_request_artifact_sha256": "af2dfd4516fa6335f32fd50930742142b66c593296a47441d92f2458209e078b",
+        "source_tool_call_count": 11,
+        "source_tool_history_sha256": "4ef16d6aa0f8564dfe87183c326215120f410bd5f7f406cf7cb73a2d6edb2579"
+      }
+    },
+    "source_rule": "all three graphs converted from the exact same frozen tool history",
+    "source_tool_history_sha256": "4ef16d6aa0f8564dfe87183c326215120f410bd5f7f406cf7cb73a2d6edb2579",
+    "status": "complete"
+  },
+  "variant": "Base"
+}

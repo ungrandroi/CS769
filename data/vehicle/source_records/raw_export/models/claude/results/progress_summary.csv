@@ -1,0 +1,41 @@
+scenario_id,entry_id,variant,status,identity_pass_count,selected_reference_repetition,boundary_method,boundary_request_index,boundary_provider_input_tokens,boundary_tool_history_json_tokens,pre_boundary_tool_call_count
+89,multi_turn_base_89,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,12,5502,1693,14
+89,multi_turn_long_context_89,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,2,8302,4160,3
+98,multi_turn_base_98,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,7,7053,927,7
+98,multi_turn_long_context_98,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,1,8482,1911,1
+99,multi_turn_base_99,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,6,5136,1503,12
+99,multi_turn_long_context_99,Long Context,complete_steps_1_3,0,0,before_first_request_over_8192_provider_input_tokens,4,16741,9681,8
+63,multi_turn_base_63,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,8,6262,1441,12
+63,multi_turn_long_context_63,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,8,8390,3385,12
+62,multi_turn_base_62,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,9,6062,1280,10
+62,multi_turn_long_context_62,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,2,9344,4161,3
+96,multi_turn_base_96,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,4,4830,786,6
+96,multi_turn_long_context_96,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,6,9473,4929,9
+59,multi_turn_base_59,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,13,7515,1405,11
+59,multi_turn_long_context_59,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,2,10602,4152,3
+86,multi_turn_base_86,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,5,6753,1164,9
+86,multi_turn_long_context_86,Long Context,complete_steps_1_3,2,1,before_first_request_over_8192_provider_input_tokens,1,10351,4143,4
+52,multi_turn_base_52,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,10,6793,1255,9
+52,multi_turn_long_context_52,Long Context,complete_steps_1_3,2,1,before_first_request_over_8192_provider_input_tokens,6,10920,4350,7
+73,multi_turn_base_73,Base,complete_steps_1_3,1,1,before_request_containing_third_last_tool_call,8,4892,1284,10
+73,multi_turn_long_context_73,Long Context,complete_steps_1_3,1,1,before_first_request_over_8192_provider_input_tokens,4,11529,5898,5
+81,multi_turn_base_81,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,8,7153,1209,10
+81,multi_turn_long_context_81,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,5,11499,4209,6
+74,multi_turn_base_74,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,11,7094,1274,10
+74,multi_turn_long_context_74,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,12,14585,6840,13
+69,multi_turn_base_69,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,1,5745,330,3
+69,multi_turn_long_context_69,Long Context,complete_steps_1_3,0,0,before_first_request_over_8192_provider_input_tokens,2,10211,4260,4
+90,multi_turn_base_90,Base,complete_steps_1_3,2,0,before_request_containing_third_last_tool_call,11,6962,1532,12
+90,multi_turn_long_context_90,Long Context,complete_steps_1_3,2,0,before_first_request_over_8192_provider_input_tokens,11,11291,5314,12
+80,multi_turn_base_80,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,10,7439,1240,10
+80,multi_turn_long_context_80,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,2,10603,4171,3
+84,multi_turn_base_84,Base,complete_steps_1_3,3,0,before_request_containing_third_last_tool_call,2,4308,689,6
+84,multi_turn_long_context_84,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,5,9414,4807,9
+88,multi_turn_base_88,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,5,6555,883,7
+88,multi_turn_long_context_88,Long Context,complete_steps_1_3,0,0,before_first_request_over_8192_provider_input_tokens,4,8254,2407,4
+72,multi_turn_base_72,Base,complete_steps_1_3,1,2,before_request_containing_third_last_tool_call,13,6345,1500,11
+72,multi_turn_long_context_72,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,4,9944,4020,4
+68,multi_turn_base_68,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,11,6847,1339,10
+68,multi_turn_long_context_68,Long Context,complete_steps_1_3,0,0,before_first_request_over_8192_provider_input_tokens,3,8209,2043,2
+67,multi_turn_base_67,Base,complete_steps_1_3,0,0,before_request_containing_third_last_tool_call,5,5190,479,4
+67,multi_turn_long_context_67,Long Context,complete_steps_1_3,3,0,before_first_request_over_8192_provider_input_tokens,2,9287,4169,3

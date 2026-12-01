@@ -1,0 +1,64 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Tires checked and engine purring smoothly!',tags=['#RoadTrip'],mentions=['@AutoUpdates'])"
+      ]
+    ],
+    [
+      [
+        "comment(tweet_id=10,comment_content='Safety first! Remember tire checks are crucial.')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7299,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 0,
+  "request_count": 15,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_52/rep_0.json.gz",
+  "trajectory_sha256": "e6456777881471b1e4a0db78f3cc0f27a56f31c2b7583e7686f71a8d5fee08cc",
+  "trajectory_status": "complete"
+}

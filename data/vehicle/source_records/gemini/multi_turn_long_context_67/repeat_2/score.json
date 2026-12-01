@@ -1,0 +1,61 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Silverpine')"
+      ],
+      [
+        "estimate_distance(cityB='62947',cityA='94016')"
+      ]
+    ],
+    [
+      [
+        "estimate_drive_feasibility_by_mileage(distance=780)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=39.5)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7192,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_67/rep_1.json.gz",
+  "trajectory_sha256": "6f9f2f0e8bc67cc3dc2dbf7c51cc65cdc6f9c771864bbea3499db87b7d00fe62",
+  "trajectory_status": "complete"
+}

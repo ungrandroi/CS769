@@ -1,0 +1,143 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "brakePedalStatus": {
+          "ground_truth": "pressed",
+          "model": "released"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 28.0,
+        "frontRightTirePressure": 28.0,
+        "fuelLevel": 35.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 28.0,
+        "rearRightTirePressure": 28.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 28.0,
+        "frontRightTirePressure": 28.0,
+        "fuelLevel": 35.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 28.0,
+        "rearRightTirePressure": 28.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"fuelLevel\": 35.0}",
+          "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}",
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 35.0, \"batteryVoltage\": 12.6}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 35.0}",
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+            "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}"
+          ],
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 35.0, \"batteryVoltage\": 12.6}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"released\", \"brakePedalForce\": 0.0}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "fillFuelTank(fuelAmount=30)",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "releaseBrakePedal()"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7471,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 0,
+  "request_count": 9,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_84/rep_0.json.gz",
+  "trajectory_sha256": "aaa90b40637bd2bdfcc7b3472c4f19674faae0f4b6ca7805c976e4cd4681a747",
+  "trajectory_status": "complete"
+}

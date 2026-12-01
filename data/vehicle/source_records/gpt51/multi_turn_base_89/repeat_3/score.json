@@ -1,0 +1,74 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"zipcode\": \"83214\"}",
+            "{\"zipcode\": \"74532\"}",
+            "{\"distance\": 750.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "estimate_distance(cityA='Rivermist',cityB='Stonebrook')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=100)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=30)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "releaseBrakePedal()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3215,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 2,
+  "request_count": 13,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_89/rep_2.json.gz",
+  "trajectory_sha256": "6bbeffde63a79cbf22d9e55940e340ccff54960ff59538102f08564b09b23933",
+  "trajectory_status": "complete"
+}

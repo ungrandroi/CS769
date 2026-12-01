@@ -25,3 +25,13 @@ The local collection environment used AppWorld 0.1.3.post1 and Python 3.12 to cr
 ## Additional travel trajectories
 
 The separate [travel cohort](travel/README.md) adds 15 GPT-5.1 and 17 Claude Haiku 5.5 historical BFCL trajectories, with their own index, all-repeat measurements, compaction boundaries and provenance. Its original multi-call execution, 2,048-token output budget and one shared-batch boundary differ from the original single-tool cohort above; the existing 125-file selection and split remain unchanged.
+
+## Vehicle trajectories
+
+The separate [vehicle cohort](vehicle/README.md) publishes 102 eligible
+representative trajectories across GPT-5.1, Muse, Qwen, Gemini and Claude
+Sonnet 4.5, following the travel format. All 600 candidate runs, native source
+states, original/corrected API data, earlier graph artifacts and checksums are
+retained. The pinned common tokenizer reproduces all 32 travel measurements.
+Original multi-call collection and complete request batches are preserved;
+there are no new model API calls or changes to the existing cohort/splits.

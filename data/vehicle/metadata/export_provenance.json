@@ -1,0 +1,25 @@
+{
+  "destination": "https://github.com/ungrandroi/CS769/tree/main/data/vehicle",
+  "format_reference": "data/travel",
+  "format_reference_commit": "8f200abe96434b5874b206f83406483aadd9a0aa",
+  "format_reference_tree": "bf3b732c8ce44bbe14dbfc18ae198e7f0afc34dc",
+  "models": [
+    "gpt-5.1",
+    "meta/muse-glimmer-30b",
+    "qwen/qwen3.8-27b",
+    "google/gemini-3-flash-preview",
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "new_api_calls": 0,
+  "new_cost_usd": 0,
+  "model_weights_downloaded": false,
+  "selected_quota": null,
+  "selection_scope": "all eligible unique model/task/condition representatives",
+  "source_identity_runs": 600,
+  "pre_correction_openrouter_runs_retained": 480,
+  "source_archive": "source_records/raw_export",
+  "token_counter_calibration": "32 travel full histories and 32 travel boundary histories match exactly",
+  "native_inputs_preserved": true,
+  "api_view_note": "Derived analysis request alongside native_request; full native GPT response envelopes were not originally retained.",
+  "schema": "selected-trajectory-v1"
+}

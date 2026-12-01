@@ -1,0 +1,210 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "brakePedalStatus": {
+          "ground_truth": "pressed",
+          "model": "released"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "Stonebrook",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 40.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Stonebrook",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 40.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"zipcode\": \"83214\"}",
+          "{\"zipcode\": \"74532\"}",
+          "{\"distance\": 750.0}"
+        ],
+        "model": [
+          [
+            "{\"zipcode\": \"83214\"}",
+            "{\"zipcode\": \"74532\"}"
+          ],
+          [
+            "{\"distance\": 750.0}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"canDrive\": false}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 10.0}",
+            "{\"canDrive\": false}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"fuelLevel\": 40.0}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 40.0}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 40.0, \"batteryVoltage\": 12.6}"
+        ],
+        "model": [
+          [
+            "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}"
+          ],
+          [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+          ],
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 40.0, \"batteryVoltage\": 12.6}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"released\", \"brakePedalForce\": 0.0}"
+          ],
+          [
+            "{\"engineState\": \"running\"}",
+            "{\"fuelLevel\": 40.0}",
+            "{\"batteryVoltage\": 12.6}",
+            "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"locked\", \"rear_right\": \"locked\"}}",
+            "{\"parkingBrakeStatus\": \"released\", \"parkingBrakeForce\": 0.0, \"slopeAngle\": 0.0}",
+            "{\"brakePedalStatus\": \"released\", \"brakePedalForce\": 0.0}",
+            "{\"frontLeftTirePressure\": 32.0, \"frontRightTirePressure\": 32.0, \"rearLeftTirePressure\": 30.0, \"rearRightTirePressure\": 30.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "get_zipcode_based_on_city(city='Stonebrook')"
+      ],
+      [
+        "estimate_distance(cityA='83214',cityB='74532')"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "estimate_drive_feasibility_by_mileage(distance=750)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=30)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "releaseBrakePedal()"
+      ],
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='brakePedal')",
+        "check_tire_pressure()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 5685,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 1,
+  "request_count": 15,
+  "tool_call_count": 19,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_89/rep_1.json.gz",
+  "trajectory_sha256": "ad86023bf4c2e8d109894612b962e15fb6d5891a510a1b040fe751ae1a75af6a",
+  "trajectory_status": "complete"
+}

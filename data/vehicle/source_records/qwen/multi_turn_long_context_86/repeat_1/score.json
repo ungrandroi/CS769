@@ -1,0 +1,71 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')",
+        "startEngine(ignitionMode='START')",
+        "check_tire_pressure()"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 11,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_86/rep_0.json.gz",
+    "original_trajectory_sha256": "2e453084c63d5da82c92778cff8edf423f33a33f5519a4b412e8e188b8963bd3",
+    "reused_genuine_api_response_count": 12
+  },
+  "provider_input_tokens_max": 15955,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 0,
+  "request_count": 13,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_long_context_86/rep_0.json.gz",
+  "trajectory_sha256": "9497635ece3d2e15c2cb1de6bca6db5596d4ae93c33ece0b232b5c4e13f4c4ae",
+  "trajectory_status": "complete"
+}

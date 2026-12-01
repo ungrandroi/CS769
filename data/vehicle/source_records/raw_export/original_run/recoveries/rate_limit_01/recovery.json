@@ -1,0 +1,18 @@
+{
+  "reason": "HTTP 429 new-account limit of 20 requests/minute; original group exhausted 3 backoff retries",
+  "checkpoint": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/claude/identity/multi_turn_base_52/rep_2.json.gz",
+  "checkpoint_sha256": "c2764b8dd77626f295d4f6f01646db7a2f8e03100d5f11eda0f3c3cf93ace39e",
+  "preserved_successful_requests": 4,
+  "cooldown_elapsed_seconds": 333.989633,
+  "resume_after_cooldown_seconds": 65,
+  "min_request_interval_seconds": 3.5,
+  "cache_control": {
+    "type": "ephemeral"
+  },
+  "max_429_retries_per_group": 3,
+  "model": "anthropic/claude-sonnet-4.5",
+  "temperature": 0,
+  "max_tokens": 4096,
+  "manifest_sha256": "6bb3e07569120774b216009134f79ca463b42ed70091dbcf322ce94fb600b304",
+  "documentation": "https://openrouter.ai/docs/guides/best-practices/prompt-caching"
+}

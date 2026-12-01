@@ -1,0 +1,208 @@
+{
+  "prompt": "Say hi in one short sentence.",
+  "base_url": "https://openrouter.ai/api/v1",
+  "results": [
+    {
+      "model": "meta/muse-glimmer-30b",
+      "input": "Say hi in one short sentence.",
+      "output": null,
+      "usage": {
+        "completion_tokens": 64,
+        "prompt_tokens": 63,
+        "total_tokens": 127,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 9.57e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 9.57e-05,
+          "upstream_inference_prompt_cost": 1.89e-05,
+          "upstream_inference_completions_cost": 7.68e-05
+        }
+      },
+      "alias": "muse",
+      "success": false,
+      "estimated_input_tokens": 26,
+      "api_calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "temperature": 0,
+          "http_status": 200
+        }
+      ],
+      "estimated_cost_usd": 9.57e-05,
+      "error": "Empty textual response",
+      "http_status": 200,
+      "returned_model": "meta/muse-glimmer-30b",
+      "finish_reason": "length"
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "input": "Say hi in one short sentence.",
+      "output": "\n\nHi!",
+      "usage": {
+        "completion_tokens": 30,
+        "prompt_tokens": 59,
+        "total_tokens": 89,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 4.967e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 4.967e-05,
+          "upstream_inference_prompt_cost": 7.67e-06,
+          "upstream_inference_completions_cost": 4.2e-05
+        }
+      },
+      "alias": "qwen",
+      "success": true,
+      "estimated_input_tokens": 26,
+      "api_calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "temperature": 0,
+          "http_status": 200
+        }
+      ],
+      "estimated_cost_usd": 4.7065e-05,
+      "error": null,
+      "http_status": 200,
+      "returned_model": "qwen/qwen3.8-27b",
+      "finish_reason": "stop"
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "input": "Say hi in one short sentence.",
+      "output": "Hello there!",
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 7,
+        "total_tokens": 10,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 1.25e-05,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 1.25e-05,
+          "upstream_inference_prompt_cost": 3.5e-06,
+          "upstream_inference_completions_cost": 9e-06
+        }
+      },
+      "alias": "gemini",
+      "success": true,
+      "estimated_input_tokens": 26,
+      "api_calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "temperature": 0,
+          "http_status": 200
+        }
+      ],
+      "estimated_cost_usd": 1.25e-05,
+      "error": null,
+      "http_status": 200,
+      "returned_model": "google/gemini-3-flash-preview",
+      "finish_reason": "stop"
+    },
+    {
+      "model": "anthropic/claude-sonnet-4.5",
+      "input": "Say hi in one short sentence.",
+      "output": "Hi there!",
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 14,
+        "total_tokens": 20,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0.000132,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0.000132,
+          "upstream_inference_prompt_cost": 4.2e-05,
+          "upstream_inference_completions_cost": 9e-05
+        }
+      },
+      "alias": "claude",
+      "success": true,
+      "estimated_input_tokens": 26,
+      "api_calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "temperature": 0,
+          "http_status": 200
+        }
+      ],
+      "estimated_cost_usd": 0.000132,
+      "error": null,
+      "http_status": 200,
+      "returned_model": "anthropic/claude-sonnet-4.5",
+      "finish_reason": "stop"
+    }
+  ],
+  "total_api_calls": 4,
+  "usage_based_cost_usd": 0.000287265,
+  "failed_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "cost_note": "User-provided rates; failed requests without usage have unknown cost, not assumed zero."
+}

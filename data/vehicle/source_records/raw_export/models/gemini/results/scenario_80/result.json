@@ -1,0 +1,19 @@
+{
+  "base": {
+    "entry_id": "multi_turn_base_80",
+    "result_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/steps_1_3/multi_turn_base_80/result.json",
+    "result_sha256": "43656e847cdeaf9815d72575a63ca6848159d55ed70a14ee7f963e2b627fb31c",
+    "status": "complete_steps_1_3"
+  },
+  "experiment_name": "openrouter_vehicle_graph_v1_gemini",
+  "long_context": {
+    "entry_id": "multi_turn_long_context_80",
+    "result_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/steps_1_3/multi_turn_long_context_80/result.json",
+    "result_sha256": "5e789d263458eca3cdfb7f562a9351aaa279bbcf1d4f223bde7b047ae124acc0",
+    "status": "complete_steps_1_3"
+  },
+  "scenario_id": 80,
+  "schema_version": 1,
+  "split": "training",
+  "status": "complete_steps_1_3"
+}

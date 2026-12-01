@@ -1,0 +1,24 @@
+{
+  "spent_usd": 14.232144282000004,
+  "pending": {},
+  "completed_attempts": 6448,
+  "uncertain_attempts": [],
+  "prior_greeting_cost_usd": 0.00028987,
+  "documented_service_discount_usd": 36.62933622899994,
+  "priced_rows_checked": 6446,
+  "resolved_uncertain_attempts": [
+    {
+      "attempt_ids": [
+        "419bda35dcc9433d9e5bbdc68fd0aecb",
+        "76951560ecd34db3a5f252cd0df3b792"
+      ],
+      "removed_reserve_usd": 0.03558360000006111,
+      "additional_provider_charge_usd": 0,
+      "evidence": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/key_usage_final.json",
+      "evidence_sha256": "e71bbe43234071eab33405d21e319733361d48fba52d89831211da188a2cc76b",
+      "all_logged_charges_usd": 14.135801196,
+      "key_usage_usd": 14.135801164,
+      "tolerance_usd": 1e-06
+    }
+  ]
+}

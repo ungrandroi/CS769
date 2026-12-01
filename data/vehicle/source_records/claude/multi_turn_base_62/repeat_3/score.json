@@ -1,0 +1,174 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "doorStatus": {
+          "ground_truth": {
+            "driver": "locked",
+            "passenger": "locked",
+            "rear_left": "locked",
+            "rear_right": "locked"
+          },
+          "model": {
+            "driver": "unlocked",
+            "passenger": "unlocked",
+            "rear_left": "unlocked",
+            "rear_right": "unlocked"
+          }
+        },
+        "remainingUnlockedDoors": {
+          "ground_truth": 0,
+          "model": 4
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Stonebrook",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Stonebrook",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "unlocked",
+          "passenger": "unlocked",
+          "rear_left": "unlocked",
+          "rear_right": "unlocked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 4
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"zipcode\": \"83214\"}",
+          "{\"zipcode\": \"74532\"}",
+          "{\"distance\": 750.0}",
+          "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR002' successfully.\"}"
+        ],
+        "model": [
+          [
+            "{\"zipcode\": \"83214\"}",
+            "{\"zipcode\": \"74532\"}"
+          ],
+          [
+            "{\"distance\": 750.0}"
+          ],
+          [
+            "{\"user_id\": \"USR002\"}"
+          ],
+          [
+            "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR002' successfully.\"}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+        ],
+        "model": [
+          [
+            "{\"doorStatus\": {\"driver\": \"unlocked\", \"passenger\": \"unlocked\", \"rear_left\": \"unlocked\", \"rear_right\": \"unlocked\"}}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "get_zipcode_based_on_city(city='Stonebrook')"
+      ],
+      [
+        "estimate_distance(cityA='83214',cityB='74532')"
+      ],
+      [
+        "get_user_id(user='Bob')"
+      ],
+      [
+        "send_message(receiver_id='USR002',message='The distance from Rivermist to Stonebrook is 750.0 km.')"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ]
+    ],
+    [
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 6577,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 2,
+  "request_count": 13,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_62/rep_2.json.gz",
+  "trajectory_sha256": "8916a639f6d152e5a054faad1f2a12401f181159bd463c1ce6ddd066ce5b1f2a",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,46 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "fillFuelTank(fuelAmount=30)",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 5098,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 2,
+  "request_count": 7,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_84/rep_2.json.gz",
+  "trajectory_sha256": "44c35bd0e2dc4021016e302c2ada8213c1d77bfb0da3d651e5d14214a3784777",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,59 @@
+{
+  "bfcl_checker_result": {
+    "error_message": "Output reached max_tokens",
+    "error_type": "formal_identity:incomplete_trajectory",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=35.0)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [],
+    [],
+    []
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 11050,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 2,
+  "request_count": 10,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_long_context_68/rep_2.json.gz",
+  "trajectory_sha256": "442d30dfcbe2e6ad830dd71fcaa0d127438c7fbf9d550c631f4ad910e7653cdd",
+  "trajectory_status": "model_failure"
+}

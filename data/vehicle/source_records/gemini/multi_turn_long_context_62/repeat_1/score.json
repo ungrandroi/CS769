@@ -1,0 +1,56 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "get_zipcode_based_on_city(city='Stonebrook')"
+      ],
+      [
+        "estimate_distance(cityA='83214',cityB='74532')"
+      ],
+      [
+        "get_user_id(user='Bob')"
+      ],
+      [
+        "send_message(message='The distance from Rivermist to Stonebrook is 750.0 km.',receiver_id='USR002')"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ]
+    ],
+    [
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7237,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 0,
+  "request_count": 12,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_62/rep_0.json.gz",
+  "trajectory_sha256": "06169c213c41125f56e2f003c26d6f667273ef581acae0c2e32dedf66ef237e9",
+  "trajectory_status": "complete"
+}

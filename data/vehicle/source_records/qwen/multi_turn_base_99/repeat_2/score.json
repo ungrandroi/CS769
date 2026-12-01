@@ -1,0 +1,65 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "estimate_drive_feasibility_by_mileage(distance=380)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=35)"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=380)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='climate')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8164,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 1,
+  "request_count": 15,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_99/rep_1.json.gz",
+  "trajectory_sha256": "89f8f773d652306f0f8edbfa384a9856895343b9794a70f9bddff82fab0055cf",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,69 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=150.0)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=40.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Excited for my trip from San Francisco to Rivermist!',tags=['#JourneyAhead'],mentions=['@TravelBuddy'])"
+      ]
+    ],
+    [
+      [
+        "mention(tweet_id=10,mentioned_usernames=['@RoadsideAssistance'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8839,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 0,
+  "request_count": 17,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_90/rep_0.json.gz",
+  "trajectory_sha256": "6a4b644dbdb1dbff54fbcf6659aa5b37d6441ab26162cab7296751f1345adb83",
+  "trajectory_status": "complete"
+}

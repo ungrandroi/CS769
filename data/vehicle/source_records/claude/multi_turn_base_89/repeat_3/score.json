@@ -1,0 +1,71 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "get_zipcode_based_on_city(city='Stonebrook')"
+      ],
+      [
+        "estimate_distance(cityA='83214',cityB='74532')"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "estimate_drive_feasibility_by_mileage(distance=750.0)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=30)"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=750)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 5785,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 2,
+  "request_count": 16,
+  "tool_call_count": 17,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_89/rep_2.json.gz",
+  "trajectory_sha256": "a3aee3869c4d849002d80bb479dab3c2ce64a862a3463bb8221657edb78a793c",
+  "trajectory_status": "complete"
+}

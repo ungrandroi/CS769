@@ -1,0 +1,63 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "gallon_to_liter(gallon=13.2)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=36.8)"
+      ],
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "activateParkingBrake(mode='engage')"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "posting_get_login_status()"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 7,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_88/rep_0.json.gz",
+    "original_trajectory_sha256": "e7f4a21dbe5213a37009eee9c75af2d8a192614d21de8da10167992998e14536",
+    "reused_genuine_api_response_count": 8
+  },
+  "provider_input_tokens_max": 3918,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 0,
+  "request_count": 10,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_88/rep_0.json.gz",
+  "trajectory_sha256": "45d38e15482396dc9ac5558aa886d6324da64d3c03593cc8a8dab2c71e72cc36",
+  "trajectory_status": "complete"
+}

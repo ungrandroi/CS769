@@ -1,0 +1,58 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "activateParkingBrake(mode='engage')",
+        "startEngine(ignitionMode='START')",
+        "check_tire_pressure()"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')",
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 6,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_86/rep_2.json.gz",
+    "original_trajectory_sha256": "1163ac3fc6eafbec1c95983bdbc56a205d7b449e012ebe0e7895995299a584f2",
+    "reused_genuine_api_response_count": 7
+  },
+  "provider_input_tokens_max": 4024,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 8,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_86/rep_2.json.gz",
+  "trajectory_sha256": "88f60c5d177a61d371fb8c1d697352b10551a204adf218997df146575803a604",
+  "trajectory_status": "complete"
+}

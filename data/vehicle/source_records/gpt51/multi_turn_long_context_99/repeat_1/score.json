@@ -1,0 +1,136 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "fuelLevel": {
+          "ground_truth": 50.0,
+          "model": 40.0
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Grand Canyon",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": true,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Grand Canyon",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 40.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": true,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"canDrive\": false}",
+          "{\"fuelLevel\": 50.0}"
+        ],
+        "model": [
+          [
+            "{\"canDrive\": false}"
+          ],
+          [
+            "{\"error\": \"Cannot fill gas above the tank capacity.\"}"
+          ],
+          [
+            "{\"fuelLevel\": 40.0}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "estimate_drive_feasibility_by_mileage(distance=380)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=50)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=25)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='climate')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_long_context_99.json.gz"
+  },
+  "provider_input_tokens_max": 12015,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 11,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_99/rep_0.json.gz",
+  "trajectory_sha256": "d883d1aa6ba2ab917e53607201bf4fb25eaa603d27b6a7c6a723d57c78181cf7",
+  "trajectory_status": "complete"
+}

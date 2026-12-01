@@ -1,0 +1,43 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityB='83214',cityA='94016')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 2611,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 7,
+  "tool_call_count": 7,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_96/rep_2.json.gz",
+  "trajectory_sha256": "1de90c556bcd4b4083b02016edc06ca692fff3f9e668046103cfa3aed2a736c3",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,65 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=150)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=40)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Excited for my trip from San Francisco to Rivermist!',tags=['#JourneyAhead'],mentions=['@TravelBuddy'])"
+      ]
+    ],
+    [
+      [
+        "mention(tweet_id=10,mentioned_usernames=['@RoadsideAssistance'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_base_90.json.gz"
+  },
+  "provider_input_tokens_max": 4203,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 16,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_90/rep_0.json.gz",
+  "trajectory_sha256": "5eda19a1dbc6a97335d15421ed27e66c47167eb2bedc010be3d352b595ab421e",
+  "trajectory_status": "complete"
+}

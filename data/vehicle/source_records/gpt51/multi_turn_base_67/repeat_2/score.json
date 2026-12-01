@@ -1,0 +1,76 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"zipcode\": \"94016\"}",
+            "{\"zipcode\": \"62947\"}",
+            "{\"distance\": 780.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Silverpine')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='62947')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=780)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=50)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=30)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3769,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 15,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_67/rep_1.json.gz",
+  "trajectory_sha256": "207b7a5fbb17a6e95b925e5e0e3e276486b3e454ba9682201b9574ba8b0555e7",
+  "trajectory_status": "complete"
+}

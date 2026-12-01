@@ -1,0 +1,180 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "inbox": {
+          "ground_truth": [
+            {
+              "USR002": "My name is Alice. I want to connect."
+            },
+            {
+              "USR003": "Could you upload the file?"
+            },
+            {
+              "USR004": "Could you upload the file?"
+            },
+            {
+              "USR002": "The distance from Rivermist to Stonebrook is 750.0 km."
+            }
+          ],
+          "model": [
+            {
+              "USR002": "My name is Alice. I want to connect."
+            },
+            {
+              "USR003": "Could you upload the file?"
+            },
+            {
+              "USR004": "Could you upload the file?"
+            },
+            {
+              "USR002": "The distance from Rivermist to Stonebrook is 1207.0 km."
+            }
+          ]
+        }
+      },
+      "ground_truth_instance_state": {
+        "current_user": "Jack",
+        "generated_ids": "{67410}",
+        "inbox": [
+          {
+            "USR002": "My name is Alice. I want to connect."
+          },
+          {
+            "USR003": "Could you upload the file?"
+          },
+          {
+            "USR004": "Could you upload the file?"
+          },
+          {
+            "USR002": "The distance from Rivermist to Stonebrook is 750.0 km."
+          }
+        ],
+        "message_count": 4,
+        "user_count": 4,
+        "user_map": {
+          "Alice": "USR001",
+          "Bob": "USR002",
+          "Catherine": "USR003",
+          "Daniel": "USR004"
+        }
+      },
+      "model_instance_state": {
+        "current_user": "Jack",
+        "generated_ids": "{67410}",
+        "inbox": [
+          {
+            "USR002": "My name is Alice. I want to connect."
+          },
+          {
+            "USR003": "Could you upload the file?"
+          },
+          {
+            "USR004": "Could you upload the file?"
+          },
+          {
+            "USR002": "The distance from Rivermist to Stonebrook is 1207.0 km."
+          }
+        ],
+        "message_count": 4,
+        "user_count": 4,
+        "user_map": {
+          "Alice": "USR001",
+          "Bob": "USR002",
+          "Catherine": "USR003",
+          "Daniel": "USR004"
+        }
+      }
+    },
+    "error_message": "Model instance for MessageAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"zipcode\": \"83214\"}",
+          "{\"zipcode\": \"74532\"}",
+          "{\"distance\": 750.0}",
+          "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR002' successfully.\"}"
+        ],
+        "model": [
+          [
+            "{\"zipcode\": \"83214\"}",
+            "{\"zipcode\": \"74532\"}"
+          ],
+          [
+            "{\"distance\": 750.0}"
+          ],
+          [
+            "{\"user_list\": [\"Alice\", \"Bob\", \"Catherine\", \"Daniel\"]}"
+          ],
+          [
+            "{\"user_id\": \"USR002\"}"
+          ],
+          [
+            "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR002' successfully.\"}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "get_zipcode_based_on_city(city='Stonebrook')"
+      ],
+      [
+        "estimate_distance(cityA='83214',cityB='74532')"
+      ],
+      [
+        "list_users()"
+      ],
+      [
+        "get_user_id(user='Bob')"
+      ],
+      [
+        "send_message(receiver_id='USR002',message='The distance from Rivermist to Stonebrook is 1207.0 km.')"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3661,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 2,
+  "request_count": 15,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_62/rep_2.json.gz",
+  "trajectory_sha256": "9c338a4c8dd3376c81deb1a4ed6eb086215367591f8fa622a6b6f5c271f8a050",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,6 @@
+alias,model,base_passes,base_scored,long_context_passes,long_context_scored,official_passes,scored_repetitions,api_calls,estimated_cost_usd,api_reported_cost_usd,graphs
+gpt_baseline,gpt-5.1,28,60,19,60,47,120,,,,
+muse,meta/muse-glimmer-30b,40,60,36,60,76,120,1897,5.2792869,1.62736208,120
+qwen,qwen/qwen3.8-27b,32,60,25,60,57,120,1620,0.9849282450000001,1.396115572,120
+gemini,google/gemini-3-flash-preview,43,60,45,60,88,120,1426,3.753226,2.14731775,120
+claude,anthropic/claude-sonnet-4.5,37,60,43,60,80,120,1501,40.238862,9.03984945,120

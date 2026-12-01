@@ -1,0 +1,206 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "destination": {
+          "ground_truth": "456 Oakwood Avenue, Rivermist, 83214",
+          "model": "Grand Canyon"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "456 Oakwood Avenue, Rivermist, 83214",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "Grand Canyon",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"canDrive\": false}",
+          "{\"fuelLevel\": 50.0}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 15.0}"
+          ],
+          [
+            "{\"canDrive\": false}"
+          ],
+          [
+            "{\"fuelLevel\": 50.0}"
+          ],
+          [
+            "{\"canDrive\": true}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 50.0, \"batteryVoltage\": 12.8}",
+          "{\"currentACTemperature\": 22.0, \"fanSpeed\": 60, \"climateMode\": \"auto\", \"humidityLevel\": 45.0}"
+        ],
+        "model": [
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 50.0, \"batteryVoltage\": 12.8}"
+          ],
+          [
+            "{\"batteryVoltage\": 12.8}"
+          ],
+          [
+            "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"locked\", \"rear_right\": \"locked\"}}"
+          ],
+          [
+            "{\"engineState\": \"running\"}"
+          ],
+          [
+            "{\"currentACTemperature\": 22.0, \"fanSpeed\": 60, \"climateMode\": \"auto\", \"humidityLevel\": 45.0}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 35.0, \"rearLeftTirePressure\": 35.0, \"rearRightTirePressure\": 35.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+        ],
+        "model": [
+          [
+            "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 35.0, \"rearLeftTirePressure\": 35.0, \"rearRightTirePressure\": 35.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}",
+          "{\"status\": \"Navigating to 456 Oakwood Avenue, Rivermist, 83214\"}"
+        ],
+        "model": [
+          [
+            "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=380.0)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=35.0)"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=380.0)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "displayCarStatus(option='climate')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 6890,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 0,
+  "request_count": 17,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_99/rep_0.json.gz",
+  "trajectory_sha256": "456b28639284f20c199c9037fdb648914bf6a09f5ef5e409a393a4c50bd32080",
+  "trajectory_status": "complete"
+}

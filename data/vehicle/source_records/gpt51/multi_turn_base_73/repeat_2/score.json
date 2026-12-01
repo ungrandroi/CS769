@@ -1,0 +1,73 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"fuelLevel\": 50.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.8)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='123 Pine St, San Francisco, CA 94016')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3383,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 12,
+  "tool_call_count": 16,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_73/rep_1.json.gz",
+  "trajectory_sha256": "3cbea88fc76357bc287036b3afb477156e1645c3c9455d96bd00cdc54cac5646",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,49 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')",
+        "startEngine(ignitionMode='START')",
+        "check_tire_pressure()"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7326,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 0,
+  "request_count": 9,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_86/rep_0.json.gz",
+  "trajectory_sha256": "f3a591f95a30a536c217def3d9727528c1adcf150c923354a69cf43c0f7731cd",
+  "trajectory_status": "complete"
+}

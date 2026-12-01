@@ -1,0 +1,37 @@
+{
+  "domain": "vehicle",
+  "eligibility": {
+    "history_tokens_gt": 1200,
+    "actual_calls_min": 5
+  },
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "representative_ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "repeat ascending"
+  ],
+  "cross_task_ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "task_id ascending"
+  ],
+  "quotas": null,
+  "quota_note": "All eligible unique model/case/condition representatives retained; no new collection.",
+  "compaction": "Before the saved request containing the penultimate actual call; use last call request when default prefix <=1000 tokens.",
+  "parallel_call_policy": "Keep original complete batches; exceptions listed explicitly.",
+  "source_output_budget": {
+    "gpt51": "unspecified historical setting",
+    "OpenRouter_models": 4096
+  },
+  "original_repository_protocol_modified": false,
+  "new_api_calls": 0,
+  "allowed_termination": [
+    "complete",
+    "tool_step_budget",
+    "output_budget"
+  ]
+}

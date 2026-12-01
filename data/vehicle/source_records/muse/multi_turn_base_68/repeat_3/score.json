@@ -1,0 +1,146 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"fuelLevel\": 50.0}"
+          ],
+          "model": [
+            [
+              "{\"fuelLevel\": 15.0}"
+            ],
+            [
+              "{\"fuelLevel\": 50.0}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+            "{\"engineState\": \"running\", \"fuelLevel\": 50.0, \"batteryVoltage\": 12.6}"
+          ],
+          "model": [
+            [
+              "{\"engineState\": \"stopped\"}"
+            ],
+            [
+              "{\"fuelLevel\": 50.0}"
+            ],
+            [
+              "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}"
+            ],
+            [
+              "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+            ],
+            [
+              "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+            ],
+            [
+              "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+            ],
+            [
+              "{\"engineState\": \"running\", \"fuelLevel\": 50.0, \"batteryVoltage\": 12.6}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 35.0, \"rearLeftTirePressure\": 35.0, \"rearRightTirePressure\": 35.0, \"healthy_tire_pressure\": true, \"car_info\": {}}",
+            "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}"
+          ],
+          "model": [
+            [
+              "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 35.0, \"rearLeftTirePressure\": 35.0, \"rearRightTirePressure\": 35.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+            ],
+            [
+              "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"status\": \"Navigating to 456 Oakwood Avenue, Rivermist, 83214\"}"
+          ],
+          "model": [
+            [
+              "{\"status\": \"Navigating to 456 Oakwood Avenue, Rivermist, 83214\"}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 4",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=35.0)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    []
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8228,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 2,
+  "request_count": 17,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_68/rep_2.json.gz",
+  "trajectory_sha256": "e9fa21b046f5601a66f8acde98ecc8e45d9e095cf076ba7068191852359990c1",
+  "trajectory_status": "complete"
+}

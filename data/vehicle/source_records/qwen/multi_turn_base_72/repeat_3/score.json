@@ -1,0 +1,98 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "ground_truth_response (only the current turn)": [
+        "{\"login_status\": true, \"message\": \"User 'USR005' logged in successfully.\"}",
+        "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR007' successfully.\"}"
+      ],
+      "missing_items": [
+        "{\"login_status\": true, \"message\": \"User 'USR005' logged in successfully.\"}"
+      ],
+      "model_response (including all previous turns)": [
+        "{\"fuelLevel\": 10.0}",
+        "{\"fuelLevel\": 20.0}",
+        "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}",
+        "{\"batteryVoltage\": 12.6}",
+        "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+        "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}",
+        "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 500.0}",
+        "{\"error\": \"Must press the brake fully before starting the engine.\"}",
+        "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+        "{\"engineState\": \"running\", \"fuelLevel\": 20.0, \"batteryVoltage\": 12.6}",
+        "{\"frontLeftTirePressure\": 32.0, \"frontRightTirePressure\": 32.0, \"rearLeftTirePressure\": 30.0, \"rearRightTirePressure\": 30.0, \"healthy_tire_pressure\": true, \"car_info\": {}}",
+        "{\"user_id\": \"USR007\"}",
+        "{\"sent_status\": true, \"message_id\": {\"new_id\": 67410}, \"message\": \"Message sent to 'USR007' successfully.\"}"
+      ]
+    },
+    "error_message": "Model response execution results so far does not contain all the ground truth response execution results for turn 3.",
+    "error_type": "multi_turn:execution_response_mismatch",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "get_user_id(user='David')"
+      ],
+      [
+        "send_message(receiver_id='USR007',message='Road trip itinerary update.')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 6919,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 2,
+  "request_count": 18,
+  "tool_call_count": 14,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_72/rep_2.json.gz",
+  "trajectory_sha256": "75452949cc0bb7c81aa3f2a2c918d84ae6c26165d99b21efab4389a3141fd503",
+  "trajectory_status": "complete"
+}

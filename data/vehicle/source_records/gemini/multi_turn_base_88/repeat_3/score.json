@@ -1,0 +1,59 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "gallon_to_liter(gallon=13.2)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=36.8)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='fuel')",
+        "post_tweet(tags=['#RoadTrip', '#Adventure', '#Exploring'],content='Embarking on an exciting road trip from SF to Rivermist!')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 5,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_88/rep_2.json.gz",
+    "original_trajectory_sha256": "608e30227dd6e433952ff09ccc61a535bff7ce982c213e06b972e35c74c2af9c",
+    "reused_genuine_api_response_count": 6
+  },
+  "provider_input_tokens_max": 3955,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 8,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_88/rep_2.json.gz",
+  "trajectory_sha256": "d7231c4f5ce7228e11388abd5540f049f0dab29c077c542c5fe3c131bf4c89df",
+  "trajectory_status": "complete"
+}

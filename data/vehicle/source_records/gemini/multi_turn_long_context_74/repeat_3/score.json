@@ -1,0 +1,53 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=38)"
+      ],
+      [
+        "round_number(decimal_places=2,number=10.038536)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10.04)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='battery')",
+        "displayCarStatus(option='climate')"
+      ],
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 9472,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 10,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_74/rep_2.json.gz",
+  "trajectory_sha256": "acccd0c23723867344c9df4e361e64fa14c8d490926bf76962e794a8f1a26c06",
+  "trajectory_status": "complete"
+}

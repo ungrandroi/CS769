@@ -1,0 +1,72 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"fuelLevel\": 20.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "get_user_id(user='David')"
+      ],
+      [
+        "send_message(receiver_id='USR007',message='Road trip itinerary update.')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_long_context_72.json.gz"
+  },
+  "provider_input_tokens_max": 7477,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 15,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_72/rep_0.json.gz",
+  "trajectory_sha256": "1a78cce98fc2fad5bf729cf1cefe065330d460f26cd22315d8ece96209655445",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,63 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "message_login(user_id='USR005')",
+        "get_user_id(user='David')"
+      ],
+      [
+        "send_message(receiver_id='USR007',message='Road trip itinerary update.')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 9043,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_72/rep_1.json.gz",
+  "trajectory_sha256": "f8c462f43e94b628f6ee8f2bf1f6ce84c4851e6b92daa8980dbd29ac37d2dfd8",
+  "trajectory_status": "complete"
+}

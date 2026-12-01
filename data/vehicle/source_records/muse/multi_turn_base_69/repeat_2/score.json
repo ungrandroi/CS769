@@ -1,0 +1,62 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ],
+      [
+        "liter_to_gallon(liter=40.0)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10.57)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(content='Just started my journey!',tags=['#RoadTrip'],mentions=['@carenthusiast'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7679,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_69/rep_1.json.gz",
+  "trajectory_sha256": "ac87dca4a1d572bb9dce9842e583b29b556cc289be37f1c919f64cf82d775a8d",
+  "trajectory_status": "complete"
+}

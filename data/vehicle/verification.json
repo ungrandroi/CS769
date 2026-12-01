@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "selected": 102,
+  "candidate_runs": 600,
+  "models": [
+    {
+      "model_key": "gpt51",
+      "cases": 20,
+      "conditions": {
+        "long_context": 20
+      }
+    },
+    {
+      "model_key": "muse",
+      "cases": 20,
+      "conditions": {
+        "long_context": 20
+      }
+    },
+    {
+      "model_key": "qwen",
+      "cases": 22,
+      "conditions": {
+        "long_context": 20,
+        "base": 2
+      }
+    },
+    {
+      "model_key": "gemini",
+      "cases": 20,
+      "conditions": {
+        "long_context": 20
+      }
+    },
+    {
+      "model_key": "claude",
+      "cases": 20,
+      "conditions": {
+        "long_context": 20
+      }
+    }
+  ],
+  "boundary_exceptions": 14,
+  "checks": {
+    "assertions": 32401,
+    "published_file_hashes": 5303,
+    "source_bundle_files": 2004,
+    "full_history_recounts": 600,
+    "candidate_runs": 600,
+    "native_requests_verified": 1423,
+    "boundary_recounts": 102,
+    "selected_trajectories": 102,
+    "archival_source_files": 2515
+  },
+  "exact_token_recount": true,
+  "actual_key_scan_performed": true,
+  "new_api_calls": 0
+}

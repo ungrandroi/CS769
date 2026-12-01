@@ -1,0 +1,70 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"zipcode\": \"83214\"}",
+            "{\"zipcode\": \"74532\"}",
+            "{\"distance\": 750.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 0",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [],
+    [
+      [
+        "estimate_drive_feasibility_by_mileage(distance=300)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=30)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='headlights')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')",
+        "setHeadlights(mode='auto')",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3145,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 11,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_89/rep_1.json.gz",
+  "trajectory_sha256": "ac520ac120120406cfd00c47cbfafae632c4aad2c5ec675f9b2f4e7c92c00c80",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,58 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=166)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')",
+        "fillFuelTank(fuelAmount=43.85)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=980)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 9279,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 2,
+  "request_count": 12,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_63/rep_2.json.gz",
+  "trajectory_sha256": "c5f1f917b61f443fb3d662baf54e172e2268477179304be4d6104a99890bf816",
+  "trajectory_status": "complete"
+}

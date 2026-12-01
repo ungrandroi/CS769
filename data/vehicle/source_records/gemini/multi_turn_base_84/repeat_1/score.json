@@ -1,0 +1,45 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "fillFuelTank(fuelAmount=30)",
+        "startEngine(ignitionMode='START')",
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 2595,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 0,
+  "request_count": 7,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_84/rep_0.json.gz",
+  "trajectory_sha256": "a7f3ef135b5ae064d9f32fbeb531dd74616044e06c36e6825b69dce3e1790088",
+  "trajectory_status": "complete"
+}

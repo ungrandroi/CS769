@@ -1,0 +1,12 @@
+{
+  "kind": "vehicle_identity_source_bundle",
+  "original_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_long_context_81/rep_2.json.gz",
+  "identity_sha256": "9e7a22c994d370fcd6ad6e3c39aca4396f70e23345067a0b77423a1838f63149",
+  "model": "qwen/qwen3.8-27b",
+  "original_repetition_index": 2,
+  "export_repeat": 3,
+  "transformations": {
+    "identity.json.gz": "unchanged original bytes",
+    "score.json": "unchanged score object extracted from frozen score artifact"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "destination": {
+          "ground_truth": "None",
+          "model": "home"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 13.2,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 70,
+        "frontLeftTirePressure": 33.0,
+        "frontRightTirePressure": 33.0,
+        "fuelLevel": 15.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 31.0,
+        "rearRightTirePressure": 31.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 13.2,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "home",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 70,
+        "frontLeftTirePressure": 33.0,
+        "frontRightTirePressure": 33.0,
+        "fuelLevel": 15.0,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 31.0,
+        "rearRightTirePressure": 31.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 15.0, \"batteryVoltage\": 13.2}"
+        ],
+        "model": [
+          [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 15.0, \"batteryVoltage\": 13.2}"
+          ],
+          [
+            "{\"status\": \"Navigating to home\"}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "set_navigation(destination='home')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3683,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 9,
+  "tool_call_count": 8,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_96/rep_1.json.gz",
+  "trajectory_sha256": "d17eeb74c1a47d3137f3bb1549de543b73eb8abc675a90cc3792a7aa27b51ee4",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,6 @@
+# Frozen experimental records retain exact bytes across platforms.
+* -text
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.svg -whitespace
+# Historical source/data whitespace is part of its frozen byte-level evidence.
+source_records/** -whitespace

@@ -1,0 +1,51 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "liter_to_gallon(liter=40)"
+      ],
+      [
+        "estimate_distance(cityB='83214',cityA='94016')",
+        "fillFuelTank(fuelAmount=10.57)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "post_tweet(mentions=['@carenthusiast'],tags=['#RoadTrip'],content='Just started my journey!')"
+      ],
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 3851,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 9,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_69/rep_2.json.gz",
+  "trajectory_sha256": "2b7e9c10dfac9232cd1ea226d9e72634d32527f116097a78ca69b12bb5364d11",
+  "trajectory_status": "complete"
+}

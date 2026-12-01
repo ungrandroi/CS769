@@ -1,0 +1,50 @@
+Final results:
+/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/report.html
+
+Scope: the frozen GPT experiment's protocol steps 1-3, 20 training scenario
+families, Base/Long Context (40 inputs), 3 repetitions, 4 exact model IDs.
+Five held-out families remain unused. GPT results are existing records only.
+
+Private OpenRouter credential location (not part of the result package):
+/home/sliang85/.config/openrouter/env.sh
+The file contains an export of OPENROUTER_API_KEY and has permission 600.
+Only OPENROUTER_API_KEY is passed to the Python API client. No credential is
+embedded in the source or outputs. with_key.py loads this private file safely.
+
+Read-only verification; no model API calls:
+cd /home/sliang85/openrouter_comparison
+/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/venv/bin/python with_key.py audit_vehicle_experiment.py --corrected
+
+Rebuild local tables/figures; no model API calls:
+/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/venv/bin/python build_final_report.py
+
+The shared call_model(alias, prompt, **kwargs) is in openrouter_client.py.
+It allows only the four specified aliases/IDs. All paid experiment calls use
+the shared budget ledger at results/vehicle_graph_v1/budget.json ($50 cap).
+Formal calls request temperature=0 and max_tokens=4096. Greeting/pilot output
+limit was 64. Claude uses request pacing and server-side prompt caching.
+No commands above start a paid model run. A new experiment needs a new output
+directory and explicit scope/budget authorization.
+
+Original raw trajectories and API logs remain in results/vehicle_graph_v1/.
+The corrected result directory copies 452 unaffected trajectories byte for
+byte. The 28 affected traces reuse genuine API responses only through the
+first wrong simulator result, then obtain new same-model suffix responses.
+Both original/superseded calls and new suffix calls are included in the bill.
+The mutable-default simulator repair changes Python classes only in memory;
+the vendor tree and frozen GPT source/records are unchanged.
+
+Final exports:
+identity_outputs/{muse,qwen,gemini,claude}.jsonl: 120 canonical trajectories per
+model, each with model/input/output/usage, status and official score. Usage in
+this export covers the recorded canonical responses; full billed usage,
+including failed attempts and superseded suffixes, is in requests/*.jsonl
+and request_usage.csv. requests_delta/ contains correction calls only.
+
+Audit and analysis:
+audit.json; final_summary.json; comparison.csv; per_question_comparison.csv;
+per_run_results.csv; graph_metrics.csv; graph_size_summary.csv;
+comparison.png; comparison.pdf; source_code/final/sha256.json.
+The comparison includes interface/output-limit differences from historical
+GPT. Unedited graph sizes are proxy token counts, not provider billing
+counts. Graph continuations and post-compaction task retention are untested.

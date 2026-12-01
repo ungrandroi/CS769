@@ -1,0 +1,84 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "ground_truth_response (only the current turn)": [
+        "{\"fuelLevel\": 43.85}",
+        "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}",
+        "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+        "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+        "{\"engineState\": \"running\", \"fuelLevel\": 43.85, \"batteryVoltage\": 12.6}"
+      ],
+      "missing_items": [
+        "{\"engineState\": \"running\", \"fuelLevel\": 43.85, \"batteryVoltage\": 12.6}"
+      ],
+      "model_response (including all previous turns)": [
+        "{\"gallon\": 43.852552}",
+        "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}",
+        "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+        "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}",
+        "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+        "{\"engineState\": \"running\", \"fuelLevel\": 0.0, \"batteryVoltage\": 12.6}",
+        "{\"fuelLevel\": 43.85}"
+      ]
+    },
+    "error_message": "Model response execution results so far does not contain all the ground truth response execution results for turn 1.",
+    "error_type": "multi_turn:execution_response_mismatch",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=166.0)"
+      ]
+    ],
+    [
+      [
+        "activateParkingBrake(mode='engage')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=43.85)"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=980.0)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7476,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_base_63/rep_1.json.gz",
+  "trajectory_sha256": "98ccdaa5f597e36663902706aadd892b62995a558edec900560d82921391372f",
+  "trajectory_status": "complete"
+}

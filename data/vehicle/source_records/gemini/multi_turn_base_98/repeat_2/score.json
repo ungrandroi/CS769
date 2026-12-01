@@ -1,0 +1,153 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "parkingBrakeStatus": {
+          "ground_truth": "released",
+          "model": "engaged"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"unlocked\", \"rear_right\": \"locked\"}}",
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+        ],
+        "model": [
+          [
+            "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"unlocked\", \"rear_right\": \"locked\"}}"
+          ],
+          [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+        ],
+        "model": [
+          [
+            "{\"engineState\": \"stopped\"}",
+            "{\"brakePedalStatus\": \"released\", \"brakePedalForce\": 0.0}",
+            "{\"parkingBrakeStatus\": \"released\", \"parkingBrakeForce\": 0.0, \"slopeAngle\": 0.0}"
+          ],
+          [
+            "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}",
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(door=['rear_left'],unlock=False)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='brakePedal')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "activateParkingBrake(mode='engage')",
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')",
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityA='62947',cityB='47329')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 4076,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 1,
+  "request_count": 10,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_98/rep_1.json.gz",
+  "trajectory_sha256": "f7569342d1e7457faec7084f640569b1db66627ec0a241eb00af258b3c7ba9c7",
+  "trajectory_status": "complete"
+}

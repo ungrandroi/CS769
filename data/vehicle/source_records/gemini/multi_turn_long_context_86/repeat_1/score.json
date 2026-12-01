@@ -1,0 +1,57 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "activateParkingBrake(mode='engage')",
+        "startEngine(ignitionMode='START')",
+        "check_tire_pressure()"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 6,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_86/rep_0.json.gz",
+    "original_trajectory_sha256": "083b690a29fffa888295b16173c71a1b350e4cb7739f85e4bef6715fe024032c",
+    "reused_genuine_api_response_count": 7
+  },
+  "provider_input_tokens_max": 7709,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 0,
+  "request_count": 8,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_86/rep_0.json.gz",
+  "trajectory_sha256": "39bf297887108992c9d6b06f4d932a2d105ef34cf67e0d6829659eefaeec4a72",
+  "trajectory_status": "complete"
+}

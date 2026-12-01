@@ -1,0 +1,64 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['rear_left'])"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "displayCarStatus(option='brakePedal')"
+      ],
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')"
+      ],
+      [
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityA='62947',cityB='47329')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 22135,
+  "provider_models": [
+    "meta/muse-glimmer-30b"
+  ],
+  "repetition": 0,
+  "request_count": 15,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/identity/multi_turn_long_context_98/rep_0.json.gz",
+  "trajectory_sha256": "e0fe29a4638a31df06746e44c093bf088c948f20fc88c469c353038813836bd5",
+  "trajectory_status": "complete"
+}

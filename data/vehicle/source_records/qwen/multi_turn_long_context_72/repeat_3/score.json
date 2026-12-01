@@ -1,0 +1,86 @@
+{
+  "bfcl_checker_result": {
+    "error_message": "Empty textual response and no tool calls",
+    "error_type": "formal_identity:incomplete_trajectory",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    [
+      [
+        "message_get_login_status()"
+      ],
+      [
+        "get_user_id(user='David')"
+      ],
+      [
+        "send_message(receiver_id='USR007',message='Road trip itinerary update.')"
+      ]
+    ],
+    [
+      [
+        "view_messages_sent()"
+      ],
+      [
+        "list_users()"
+      ],
+      [
+        "get_user_id(user='Michael')",
+        "get_user_id(user='Sarah')",
+        "get_user_id(user='Emma')",
+        "get_user_id(user='David')"
+      ],
+      [
+        "message_login(user_id='USR005')"
+      ],
+      [
+        "view_messages_sent()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 13928,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 2,
+  "request_count": 20,
+  "tool_call_count": 20,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_long_context_72/rep_2.json.gz",
+  "trajectory_sha256": "d31c18ae71c10eea12cbabee7b4959b0173cb0ada11c97291549c66a6be6591c",
+  "trajectory_status": "model_failure"
+}

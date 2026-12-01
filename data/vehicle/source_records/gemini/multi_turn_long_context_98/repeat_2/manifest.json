@@ -1,0 +1,12 @@
+{
+  "kind": "vehicle_identity_source_bundle",
+  "original_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_98/rep_1.json.gz",
+  "identity_sha256": "96003a1de8a067511fb5db31f53e39479293ed6c3b9c5b4ebd68c94874d00f38",
+  "model": "google/gemini-3-flash-preview",
+  "original_repetition_index": 1,
+  "export_repeat": 2,
+  "transformations": {
+    "identity.json.gz": "unchanged original bytes",
+    "score.json": "unchanged score object extracted from frozen score artifact"
+  }
+}

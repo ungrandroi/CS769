@@ -1,0 +1,52 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=45)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "lockDoors(door=['driver', 'passenger', 'rear_left', 'rear_right'],unlock=False)",
+        "activateParkingBrake(mode='engage')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='123 Pine St, San Francisco, CA 94016')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 11993,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 1,
+  "request_count": 9,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_73/rep_1.json.gz",
+  "trajectory_sha256": "a096434e1df84a067bcd34284dc49bc235661730738b358484ee6644d14eddec",
+  "trajectory_status": "complete"
+}

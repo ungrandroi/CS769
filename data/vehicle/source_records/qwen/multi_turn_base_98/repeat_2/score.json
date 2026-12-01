@@ -1,0 +1,63 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['rear_left'])"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')",
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityA='62947',cityB='47329')"
+      ],
+      [
+        "estimate_drive_feasibility_by_mileage(distance=1053)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 8042,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 1,
+  "request_count": 14,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_98/rep_1.json.gz",
+  "trajectory_sha256": "3ab37bbc3512a3a3f5df8b8bd98fcc91a1e654623e6b8c642b2dee8d2631163b",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,181 @@
+{
+  "complete": true,
+  "errors": [],
+  "missing": [],
+  "checks": {
+    "assertions": 53722,
+    "trajectories": 480,
+    "full_trajectory_replays": 600,
+    "provider_requests": 6386,
+    "boundary_replays": 160,
+    "graphs": 480,
+    "gpt_baseline_offline_rescores": 120,
+    "credential_scan_performed": 1
+  },
+  "models": [
+    {
+      "alias": "muse",
+      "model": "meta/muse-glimmer-30b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 40,
+      "base_scored": 60,
+      "long_context_passes": 36,
+      "long_context_scored": 60,
+      "official_passes": 76,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1897,
+      "input_tokens": 16309879,
+      "output_tokens": 321936,
+      "estimated_cost_usd": 5.2792869,
+      "api_reported_cost_usd": 1.62736208,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3603,
+        "median": 7500,
+        "max": 22135
+      }
+    },
+    {
+      "alias": "qwen",
+      "model": "qwen/qwen3.8-27b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 108,
+        "model_failure": 12
+      },
+      "scored_repetitions": 120,
+      "base_passes": 32,
+      "base_scored": 60,
+      "long_context_passes": 25,
+      "long_context_scored": 60,
+      "official_passes": 57,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1620,
+      "input_tokens": 13983207,
+      "output_tokens": 330344,
+      "estimated_cost_usd": 0.9849282450000001,
+      "api_reported_cost_usd": 1.396115572,
+      "failed_requests": 12,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3301,
+        "median": 7374.0,
+        "max": 31380
+      }
+    },
+    {
+      "alias": "gemini",
+      "model": "google/gemini-3-flash-preview",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 43,
+      "base_scored": 60,
+      "long_context_passes": 45,
+      "long_context_scored": 60,
+      "official_passes": 88,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1426,
+      "input_tokens": 7184522,
+      "output_tokens": 53655,
+      "estimated_cost_usd": 3.753226,
+      "api_reported_cost_usd": 2.14731775,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 2158,
+        "median": 3898.5,
+        "max": 15311
+      }
+    },
+    {
+      "alias": "claude",
+      "model": "anthropic/claude-sonnet-4.5",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 37,
+      "base_scored": 60,
+      "long_context_passes": 43,
+      "long_context_scored": 60,
+      "official_passes": 80,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1501,
+      "input_tokens": 12576759,
+      "output_tokens": 167239,
+      "estimated_cost_usd": 40.238862,
+      "api_reported_cost_usd": 9.03984945,
+      "failed_requests": 1,
+      "requests_without_usage": 1,
+      "input_tokens_per_call": {
+        "min": 3626,
+        "median": 6796,
+        "max": 23292
+      }
+    }
+  ],
+  "gpt_baseline": {
+    "alias": "gpt_baseline",
+    "model": "gpt-5.1",
+    "base_passes": 28,
+    "base_scored": 60,
+    "long_context_passes": 19,
+    "long_context_scored": 60,
+    "official_passes": 47,
+    "scored_repetitions": 120
+  },
+  "budget": {
+    "spent_usd": 14.232144282000004,
+    "pending": {},
+    "completed_attempts": 6448,
+    "uncertain_attempts": [],
+    "prior_greeting_cost_usd": 0.00028987,
+    "documented_service_discount_usd": 36.62933622899994,
+    "priced_rows_checked": 6446,
+    "resolved_uncertain_attempts": [
+      {
+        "attempt_ids": [
+          "419bda35dcc9433d9e5bbdc68fd0aecb",
+          "76951560ecd34db3a5f252cd0df3b792"
+        ],
+        "removed_reserve_usd": 0.03558360000006111,
+        "additional_provider_charge_usd": 0,
+        "evidence": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/key_usage_final.json",
+        "evidence_sha256": "e71bbe43234071eab33405d21e319733361d48fba52d89831211da188a2cc76b",
+        "all_logged_charges_usd": 14.135801196,
+        "key_usage_usd": 14.135801164,
+        "tolerance_usd": 1e-06
+      }
+    ]
+  },
+  "notes": [
+    "GPT used Responses; these four models use Chat Completions as requested.",
+    "GPT left temperature/output limit unspecified; OpenRouter uses temperature=0 and a 4096 output cap.",
+    "Component and graph counts use the same o200k_base proxy as GPT; these are not native model tokenizer counts.",
+    "No fresh model-dependent ranking; all models reuse the frozen GPT task selection.",
+    "No GPT trajectories or tool outputs are reused as other models' generated Identity histories.",
+    "Each model generates its own histories; inputs necessarily diverge after its own tool calls."
+  ],
+  "simulator_correction": {
+    "manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "repaired_trajectories": 28,
+    "original_run_preserved": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1"
+  }
+}

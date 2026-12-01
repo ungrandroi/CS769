@@ -1,0 +1,19 @@
+{
+  "base": {
+    "entry_id": "multi_turn_base_90",
+    "result_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_base_90/result.json",
+    "result_sha256": "46ccdeb6fad239276ed927537b1c941e6312e20e56be5302226eb0cf78c846ee",
+    "status": "complete_steps_1_3"
+  },
+  "experiment_name": "openrouter_vehicle_graph_v1_muse",
+  "long_context": {
+    "entry_id": "multi_turn_long_context_90",
+    "result_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/muse/steps_1_3/multi_turn_long_context_90/result.json",
+    "result_sha256": "834643459277ea18905476458646450d8ceb64d28ad230a6cbba1b9729e6602f",
+    "status": "complete_steps_1_3"
+  },
+  "scenario_id": 90,
+  "schema_version": 1,
+  "split": "training",
+  "status": "complete_steps_1_3"
+}

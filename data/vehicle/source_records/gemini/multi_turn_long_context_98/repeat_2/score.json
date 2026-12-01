@@ -1,0 +1,50 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(door=['rear_left'],unlock=False)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='brakePedal')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')",
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityB='47329',cityA='62947')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 13340,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 1,
+  "request_count": 9,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_long_context_98/rep_1.json.gz",
+  "trajectory_sha256": "96003a1de8a067511fb5db31f53e39479293ed6c3b9c5b4ebd68c94874d00f38",
+  "trajectory_status": "complete"
+}

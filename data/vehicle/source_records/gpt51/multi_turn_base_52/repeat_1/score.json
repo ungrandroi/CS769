@@ -1,0 +1,52 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Tires checked and engine purring smoothly!',tags=['#RoadTrip'],mentions=['@AutoUpdates'])"
+      ]
+    ],
+    [
+      [
+        "comment(tweet_id=10,comment_content='Safety first! Remember tire checks are crucial.')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_base_52.json.gz"
+  },
+  "provider_input_tokens_max": 4302,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 11,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_52/rep_0.json.gz",
+  "trajectory_sha256": "612113aa934056f6d086286ace660ba540e8fdee168baadfa72801c70e3c2ae2",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,57 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['rear_left'])"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')",
+        "displayCarStatus(option='parkingBrake')",
+        "displayCarStatus(option='engine')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "get_zipcode_based_on_city(city='Silverpine')",
+        "get_zipcode_based_on_city(city='Oakendale')"
+      ],
+      [
+        "estimate_distance(cityA='62947',cityB='47329')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 4275,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 11,
+  "tool_call_count": 13,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_98/rep_1.json.gz",
+  "trajectory_sha256": "1b0d084b741569ac25d068e024186047392da5774b66a317953d7f03d86193ef",
+  "trajectory_status": "complete"
+}

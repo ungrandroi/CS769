@@ -1,0 +1,58 @@
+{
+  "models": [
+    {
+      "model": "meta/muse-glimmer-30b",
+      "alias": "muse",
+      "trajectories": 120,
+      "complete_trajectories": 120,
+      "use_cases_with_graph_result": 40,
+      "official_passes": 76,
+      "api_calls": 1897,
+      "estimated_cost_usd": 5.2792869,
+      "api_reported_cost_usd": 1.62736208,
+      "failed_requests": 0
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "alias": "qwen",
+      "trajectories": 120,
+      "complete_trajectories": 108,
+      "use_cases_with_graph_result": 40,
+      "official_passes": 57,
+      "api_calls": 1620,
+      "estimated_cost_usd": 0.9849282450000001,
+      "api_reported_cost_usd": 1.396115572,
+      "failed_requests": 12
+    },
+    {
+      "model": "google/gemini-3-flash-preview",
+      "alias": "gemini",
+      "trajectories": 120,
+      "complete_trajectories": 120,
+      "use_cases_with_graph_result": 40,
+      "official_passes": 88,
+      "api_calls": 1426,
+      "estimated_cost_usd": 3.753226,
+      "api_reported_cost_usd": 2.14731775,
+      "failed_requests": 0
+    },
+    {
+      "model": "anthropic/claude-sonnet-4.5",
+      "alias": "claude",
+      "trajectories": 120,
+      "complete_trajectories": 120,
+      "use_cases_with_graph_result": 40,
+      "official_passes": 80,
+      "api_calls": 1501,
+      "estimated_cost_usd": 40.238862,
+      "api_reported_cost_usd": 9.03984945,
+      "failed_requests": 1
+    }
+  ],
+  "gpt_baseline": {
+    "trajectories": 120,
+    "requests": 1418,
+    "input_tokens": 6934814,
+    "output_tokens": 90058
+  }
+}

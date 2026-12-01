@@ -1,0 +1,167 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "destination": {
+          "ground_truth": "None",
+          "model": "456 Oakwood Avenue, Rivermist, 83214"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 34.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 33.0,
+        "rearRightTirePressure": 32.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "456 Oakwood Avenue, Rivermist, 83214",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 34.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 33.0,
+        "rearRightTirePressure": 32.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+        ],
+        "model": [
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}",
+            "{\"fuelLevel\": 15.5}",
+            "{\"batteryVoltage\": 12.8}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+            "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 34.0, \"rearLeftTirePressure\": 33.0, \"rearRightTirePressure\": 32.0, \"healthy_tire_pressure\": true, \"car_info\": {}}",
+          "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}"
+        ],
+        "model": [
+          [
+            "{\"frontLeftTirePressure\": 35.0, \"frontRightTirePressure\": 34.0, \"rearLeftTirePressure\": 33.0, \"rearRightTirePressure\": 32.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+          ],
+          [
+            "{\"shopLocation\": \"456 Oakwood Avenue, Rivermist, 83214\"}"
+          ],
+          [
+            "{\"status\": \"Navigating to 456 Oakwood Avenue, Rivermist, 83214\"}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ],
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "posting_get_login_status()"
+      ],
+      [
+        "post_tweet(tags=['#RoadTrip'],content='Tires checked and engine purring smoothly! @AutoUpdates')"
+      ]
+    ],
+    [
+      [
+        "comment(comment_content='Safety first! Remember tire checks are crucial.',tweet_id=10)"
+      ]
+    ]
+  ],
+  "provenance": {
+    "all_original_responses_after_changed_feedback_discarded": true,
+    "correction_manifest": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/correction_manifest.json",
+    "first_changed_tool_result_request": 8,
+    "kind": "same_model_suffix_after_simulator_isolation_fix",
+    "original_provenance": {
+      "kind": "fresh_openrouter_identity",
+      "source_path": null
+    },
+    "original_status": "complete",
+    "original_trajectory": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_52/rep_2.json.gz",
+    "original_trajectory_sha256": "c7c3b198ff96e8645b1ce27e9ec26b012a874160845304bc7716b955d8f8f64a",
+    "reused_genuine_api_response_count": 9
+  },
+  "provider_input_tokens_max": 4109,
+  "provider_models": [
+    "google/gemini-3-flash-preview"
+  ],
+  "repetition": 2,
+  "request_count": 12,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/gemini/identity/multi_turn_base_52/rep_2.json.gz",
+  "trajectory_sha256": "8349d4936d77e8e55ba00ccc80946a611f20ec84a2b6e46b90b93dd49c8c3851",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,139 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "fuelLevel": {
+          "ground_truth": 50.0,
+          "model": 26.4
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Rivermist",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Rivermist",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 26.4,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"liter\": 49.967411999999996}"
+        ],
+        "model": [
+          [
+            "{\"liter\": 49.967411999999996}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"fuelLevel\": 50.0}",
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 26.4}",
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+            "{\"parkingBrakeStatus\": \"engaged\", \"_parkingBrakeForce\": 500.0, \"_slopeAngle\": 10.0}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "gallon_to_liter(gallon=13.2)"
+      ]
+    ],
+    [
+      [
+        "fillFuelTank(fuelAmount=13.2)",
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "activateParkingBrake(mode='engage')"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=0.5)",
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7105,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 0,
+  "request_count": 8,
+  "tool_call_count": 11,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_88/rep_0.json.gz",
+  "trajectory_sha256": "75460139c2e28ff36c7355d82150c03a535b0c121af35f4bc2aa433fb7b4c903",
+  "trajectory_status": "complete"
+}

@@ -1,0 +1,51 @@
+{
+  "bfcl_checker_result": {
+    "valid": true
+  },
+  "bfcl_official_pass": true,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Rivermist')"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')",
+        "liter_to_gallon(liter=40)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=10.57)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "posting_get_login_status()"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])",
+        "post_tweet(content='Just started my journey!',tags=['#RoadTrip'],mentions=['@carenthusiast'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)",
+        "startEngine(ignitionMode='START')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_long_context_69.json.gz"
+  },
+  "provider_input_tokens_max": 7875,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 9,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_long_context_69/rep_0.json.gz",
+  "trajectory_sha256": "2e287a6f080a2eb723dbc869df348a70b441360252a3ef97640c1c7efaf47953",
+  "trajectory_status": "complete"
+}

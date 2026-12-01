@@ -1,0 +1,98 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"unlocked\", \"rear_right\": \"locked\"}}",
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+          ],
+          "model": [
+            [
+              "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"unlocked\", \"rear_right\": \"locked\"}}"
+            ],
+            [
+              "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+            "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+          ],
+          "model": [
+            [
+              "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"locked\", \"rear_right\": \"locked\"}}",
+              "{\"fuelLevel\": 15.5}",
+              "{\"engineState\": \"stopped\"}",
+              "{\"parkingBrakeStatus\": \"released\", \"parkingBrakeForce\": 0.0, \"slopeAngle\": 0.0}"
+            ],
+            [
+              "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+            ],
+            [
+              "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+            ],
+            [
+              "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"zipcode\": \"62947\"}",
+            "{\"zipcode\": \"47329\"}",
+            "{\"distance\": 1053.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 2",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['rear_left'])"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='engine')",
+        "displayCarStatus(option='parkingBrake')"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1.0)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    []
+  ],
+  "provenance": {
+    "kind": "reused_screening_identity",
+    "reason": "same model, API style, endpoint, BFCL revision, dataset entry, and full-history protocol",
+    "source_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_screening_v1/trajectories/multi_turn_base_98.json.gz"
+  },
+  "provider_input_tokens_max": 4092,
+  "provider_models": [],
+  "repetition": 0,
+  "request_count": 9,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_98/rep_0.json.gz",
+  "trajectory_sha256": "38d9bc6504c47cc69ae8d11efa5fb98fa9fe0b3afcd60a4491a3aaf49d53c17b",
+  "trajectory_status": "complete"
+}

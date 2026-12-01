@@ -1,0 +1,169 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "brakePedalStatus": {
+          "ground_truth": "pressed",
+          "model": "released"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "Rivermist",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 20.57,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "Rivermist",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 32.0,
+        "frontRightTirePressure": 32.0,
+        "fuelLevel": 20.57,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 30.0,
+        "rearRightTirePressure": 30.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"zipcode\": \"94016\"}",
+          "{\"zipcode\": \"83214\"}",
+          "{\"distance\": 980.0}",
+          "{\"gallon\": 10.566880000000001}",
+          "{\"fuelLevel\": 20.57}"
+        ],
+        "model": [
+          [
+            "{\"zipcode\": \"94016\"}",
+            "{\"zipcode\": \"83214\"}",
+            "{\"gallon\": 10.566880000000001}"
+          ],
+          [
+            "{\"distance\": 980.0}",
+            "{\"fuelLevel\": 20.57}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 20.57, \"batteryVoltage\": 12.6}",
+          "{\"id\": 3, \"username\": \"travelbug\", \"content\": \"Just started my journey!\", \"tags\": [\"#RoadTrip\"], \"mentions\": [\"@carenthusiast\"]}"
+        ],
+        "model": [
+          [
+            "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}",
+            "{\"id\": 3, \"username\": \"travelbug\", \"content\": \"Just started my journey!\", \"tags\": [\"#RoadTrip\"], \"mentions\": [\"@carenthusiast\"]}"
+          ],
+          [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+          ],
+          [
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+          ],
+          [
+            "{\"engineState\": \"running\", \"fuelLevel\": 20.57, \"batteryVoltage\": 12.6}"
+          ],
+          [
+            "{\"brakePedalStatus\": \"released\", \"brakePedalForce\": 0.0}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "get_zipcode_based_on_city(city='San Francisco')",
+        "get_zipcode_based_on_city(city='Rivermist')",
+        "liter_to_gallon(liter=40)"
+      ],
+      [
+        "estimate_distance(cityA='94016',cityB='83214')",
+        "fillFuelTank(fuelAmount=10.57)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "post_tweet(content='Just started my journey!',tags=['#RoadTrip'],mentions=['@carenthusiast'])"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "releaseBrakePedal()"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7146,
+  "provider_models": [
+    "qwen/qwen3.8-27b"
+  ],
+  "repetition": 0,
+  "request_count": 10,
+  "tool_call_count": 12,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/qwen/identity/multi_turn_base_69/rep_0.json.gz",
+  "trajectory_sha256": "647cc4a6e0e6db0ed9639a28af27590b246256111089778ec8d0672d23bf5fa0",
+  "trajectory_status": "complete"
+}

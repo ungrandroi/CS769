@@ -1,0 +1,12 @@
+{
+  "kind": "vehicle_identity_source_bundle",
+  "original_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_99/rep_1.json.gz",
+  "identity_sha256": "ec2a0eeae81b0385e921a96a297408858992c4528f4cae7b7ef9e9068a62ab2f",
+  "model": "anthropic/claude-sonnet-4.5",
+  "original_repetition_index": 1,
+  "export_repeat": 2,
+  "transformations": {
+    "identity.json.gz": "unchanged original bytes",
+    "score.json": "unchanged score object extracted from frozen score artifact"
+  }
+}

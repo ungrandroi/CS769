@@ -1,0 +1,168 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "brakePedalStatus": {
+          "ground_truth": "pressed",
+          "model": "released"
+        },
+        "doorStatus": {
+          "ground_truth": {
+            "driver": "locked",
+            "passenger": "locked",
+            "rear_left": "locked",
+            "rear_right": "locked"
+          },
+          "model": {
+            "driver": "unlocked",
+            "passenger": "unlocked",
+            "rear_left": "unlocked",
+            "rear_right": "unlocked"
+          }
+        },
+        "engine_state": {
+          "ground_truth": "running",
+          "model": "stopped"
+        },
+        "remainingUnlockedDoors": {
+          "ground_truth": 0,
+          "model": 4
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 25.0,
+        "batteryVoltage": 12.6,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 50.0,
+        "doorStatus": {
+          "driver": "unlocked",
+          "passenger": "unlocked",
+          "rear_left": "unlocked",
+          "rear_right": "unlocked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 50,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 35.0,
+        "fuelLevel": 50.0,
+        "headLightStatus": "off",
+        "humidityLevel": 50.0,
+        "long_context": false,
+        "parkingBrakeStatus": "released",
+        "rearLeftTirePressure": 35.0,
+        "rearRightTirePressure": 35.0,
+        "remainingUnlockedDoors": 4
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"fuelLevel\": 50.0}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 15.0}"
+          ],
+          [
+            "{\"fuelLevel\": 50.0}"
+          ]
+        ]
+      },
+      {
+        "ground_truth": [
+          "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 50.0, \"batteryVoltage\": 12.6}"
+        ],
+        "model": [
+          [
+            "{\"fuelLevel\": 50.0}",
+            "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='fuel')"
+      ],
+      [
+        "fillFuelTank(fuelAmount=35.0)"
+      ]
+    ],
+    [
+      [
+        "displayCarStatus(option='fuel')",
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "set_navigation(destination='456 Oakwood Avenue, Rivermist, 83214')"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "fresh_openrouter_identity",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 7052,
+  "provider_models": [
+    "anthropic/claude-sonnet-4.5"
+  ],
+  "repetition": 1,
+  "request_count": 12,
+  "tool_call_count": 8,
+  "trajectory_path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1_corrected/models/claude/identity/multi_turn_base_68/rep_1.json.gz",
+  "trajectory_sha256": "71136cebe9fdcc2b9dcc05720e05f2eef057babd916bcc964389be94ba70d77a",
+  "trajectory_status": "complete"
+}

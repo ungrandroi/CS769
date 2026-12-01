@@ -1,0 +1,134 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "differences": {
+        "brakePedalStatus": {
+          "ground_truth": "pressed",
+          "model": "released"
+        },
+        "engine_state": {
+          "ground_truth": "running",
+          "model": "stopped"
+        }
+      },
+      "ground_truth_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "pressed",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "running",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 34.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 33.0,
+        "rearRightTirePressure": 32.0,
+        "remainingUnlockedDoors": 0
+      },
+      "model_instance_state": {
+        "acMode": "auto",
+        "acTemperature": 22.0,
+        "batteryVoltage": 12.8,
+        "brakePedalStatus": "released",
+        "cruiseStatus": "inactive",
+        "destination": "None",
+        "distanceToNextVehicle": 100.0,
+        "doorStatus": {
+          "driver": "locked",
+          "passenger": "locked",
+          "rear_left": "locked",
+          "rear_right": "locked"
+        },
+        "engine_state": "stopped",
+        "fanSpeed": 60,
+        "frontLeftTirePressure": 35.0,
+        "frontRightTirePressure": 34.0,
+        "fuelLevel": 15.5,
+        "headLightStatus": "off",
+        "humidityLevel": 45.0,
+        "long_context": false,
+        "parkingBrakeStatus": "engaged",
+        "rearLeftTirePressure": 33.0,
+        "rearRightTirePressure": 32.0,
+        "remainingUnlockedDoors": 0
+      }
+    },
+    "error_message": "Model instance for VehicleControlAPI does not match the state with ground truth instance.",
+    "error_type": "multi_turn:instance_state_mismatch",
+    "execution_result": [
+      {
+        "ground_truth": [
+          "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+          "{\"engineState\": \"running\", \"fuelLevel\": 15.5, \"batteryVoltage\": 12.8}"
+        ],
+        "model": [
+          [
+            "{\"doorStatus\": {\"driver\": \"locked\", \"passenger\": \"locked\", \"rear_left\": \"locked\", \"rear_right\": \"locked\"}}",
+            "{\"parkingBrakeStatus\": \"engaged\", \"parkingBrakeForce\": 0.0, \"slopeAngle\": 0.0}",
+            "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}",
+            "{\"fuelLevel\": 15.5}",
+            "{\"batteryVoltage\": 12.8}"
+          ]
+        ]
+      }
+    ],
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "displayCarStatus(option='doors')",
+        "displayCarStatus(option='parkingBrake')",
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='fuel')",
+        "displayCarStatus(option='battery')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ],
+      [
+        "find_nearest_tire_shop()"
+      ]
+    ],
+    [
+      [
+        "post_tweet(content='Tires checked and engine purring smoothly!',tags=['#RoadTrip'],mentions=['@AutoUpdates'])"
+      ]
+    ],
+    [
+      [
+        "comment(tweet_id=10,comment_content='Safety first! Remember tire checks are crucial.')"
+      ]
+    ]
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 4283,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 1,
+  "request_count": 9,
+  "tool_call_count": 9,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_52/rep_1.json.gz",
+  "trajectory_sha256": "8836ae2a39a15bda238b06902e900edc652ae53e0fea8fbcebf1b93ce3759521",
+  "trajectory_status": "complete"
+}

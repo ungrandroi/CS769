@@ -1,0 +1,118 @@
+{
+  "bfcl_checker_result": {
+    "details": {
+      "execution_result": [
+        {
+          "ground_truth": [
+            "{\"gallon\": 2.6417200000000003}",
+            "{\"fuelLevel\": 4.640000000000001}"
+          ],
+          "model": [
+            [
+              "{\"gallon\": 2.6417200000000003}"
+            ],
+            [
+              "{\"fuelLevel\": 4.640000000000001}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}",
+            "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}",
+            "{\"engineState\": \"running\", \"fuelLevel\": 4.640000000000001, \"batteryVoltage\": 12.6}",
+            "{\"currentACTemperature\": 25.0, \"fanSpeed\": 50, \"climateMode\": \"auto\", \"humidityLevel\": 50.0}"
+          ],
+          "model": [
+            [
+              "{\"error\": \"All doors must be locked before starting the engine. Here are the unlocked doors: driver, passenger, rear_left, rear_right\"}",
+              "{\"batteryVoltage\": 12.6}",
+              "{\"currentACTemperature\": 25.0, \"fanSpeed\": 50, \"climateMode\": \"auto\", \"humidityLevel\": 50.0}"
+            ],
+            [
+              "{\"lockStatus\": \"locked\", \"remainingUnlockedDoors\": 0}"
+            ],
+            [
+              "{\"error\": \"Brake pedal needs to be pressed when starting the engine.\"}"
+            ],
+            [
+              "{\"brakePedalStatus\": \"pressed\", \"brakePedalForce\": 1000.0}"
+            ],
+            [
+              "{\"engineState\": \"running\", \"fuelLevel\": 4.640000000000001, \"batteryVoltage\": 12.6}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"frontLeftTirePressure\": 32.0, \"frontRightTirePressure\": 32.0, \"rearLeftTirePressure\": 30.0, \"rearRightTirePressure\": 30.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+          ],
+          "model": [
+            [
+              "{\"frontLeftTirePressure\": 32.0, \"frontRightTirePressure\": 32.0, \"rearLeftTirePressure\": 30.0, \"rearRightTirePressure\": 30.0, \"healthy_tire_pressure\": true, \"car_info\": {}}"
+            ]
+          ]
+        },
+        {
+          "ground_truth": [
+            "{\"result\": 31.0}"
+          ],
+          "model": []
+        }
+      ]
+    },
+    "error_message": "Model response list is empty for turn 3",
+    "error_type": "multi_turn:empty_turn_model_response",
+    "valid": false
+  },
+  "bfcl_official_pass": false,
+  "decoded_calls_by_turn": [
+    [
+      [
+        "liter_to_gallon(liter=10)"
+      ],
+      [
+        "fillFuelTank(fuelAmount=2.64)"
+      ]
+    ],
+    [
+      [
+        "startEngine(ignitionMode='START')",
+        "displayCarStatus(option='battery')",
+        "displayCarStatus(option='climate')"
+      ],
+      [
+        "lockDoors(unlock=False,door=['driver', 'passenger', 'rear_left', 'rear_right'])"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ],
+      [
+        "pressBrakePedal(pedalPosition=1)"
+      ],
+      [
+        "startEngine(ignitionMode='START')"
+      ]
+    ],
+    [
+      [
+        "check_tire_pressure()"
+      ]
+    ],
+    []
+  ],
+  "provenance": {
+    "kind": "formal_identity_run",
+    "source_path": null
+  },
+  "provider_input_tokens_max": 4338,
+  "provider_models": [
+    "gpt-5.1-2025-11-13"
+  ],
+  "repetition": 2,
+  "request_count": 12,
+  "tool_call_count": 10,
+  "trajectory_path": "/home/sliang85/.bfcl-private/gpt51-vehicle-token-scan/runs/gpt51_vehicle_graph_v1/identity/multi_turn_base_81/rep_2.json.gz",
+  "trajectory_sha256": "4eaaf86102e30fad4a6f64339b6f9abc8277167ff51d2037a06e90430e4b732f",
+  "trajectory_status": "complete"
+}
