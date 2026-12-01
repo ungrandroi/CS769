@@ -1,0 +1,14 @@
+[
+  {
+    "model_key": "gpt51",
+    "task_id": "multi_turn_long_context_162",
+    "request_index": 7,
+    "nominal_before_actual_call_number": 7,
+    "before_actual_call_number": 6,
+    "remaining_actual_calls": 3,
+    "prefix_tool_history_tokens": 1459,
+    "moved_to_last_call_request": false,
+    "shared_request_batch": true,
+    "note": "Use an actual saved request. Parallel calls cannot be split into fictional requests."
+  }
+]

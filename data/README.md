@@ -21,3 +21,7 @@ The unpacking script can upgrade an existing AppWorld file whose hash matches a 
 The [all-runs table](all-runs.csv) summarizes 867 candidate repeats. The selected JSON files contain the full records for the 125 exported trajectories. Historical source paths in the metadata identify the local collection workspace. [Machine-readable rules](selection-rules.json) preserve the candidate order, quotas and tie-breaking rules. [Tokenizer provenance](tokenizer.json) records the common offline Qwen tokenizer and template used to measure tool history. The [file manifest](manifest.json) contains hashes for all 125 trajectory files and the AppWorld bundle.
 
 The local collection environment used AppWorld 0.1.3.post1 and Python 3.12 to create and restore the bundle.
+
+## Additional travel trajectories
+
+The separate [travel cohort](travel/README.md) adds 15 GPT-5.1 and 17 Claude Haiku 5.5 historical BFCL trajectories, with their own index, all-repeat measurements, compaction boundaries and provenance. Its original multi-call execution, 2,048-token output budget and one shared-batch boundary differ from the original single-tool cohort above; the existing 125-file selection and split remain unchanged.

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "samples": [
+    {
+      "task_id": "multi_turn_base_151",
+      "actual_calls": 6,
+      "tokens": 608
+    },
+    {
+      "task_id": "multi_turn_long_context_151",
+      "actual_calls": 6,
+      "tokens": 3230
+    }
+  ],
+  "paid_api_calls": 0
+}

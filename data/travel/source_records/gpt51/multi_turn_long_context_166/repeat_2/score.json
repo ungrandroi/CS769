@@ -1,0 +1,916 @@
+{
+  "passed": false,
+  "diagnostics": {
+    "id": "multi_turn_long_context_166",
+    "model_name": "cs769",
+    "test_category": "multi_turn_long_context",
+    "valid": false,
+    "error": {
+      "error_message": "Model instance for TravelAPI does not match the state with ground truth instance.",
+      "error_type": "multi_turn:instance_state_mismatch",
+      "details": {
+        "differences": {
+          "access_token": {
+            "model": "488941",
+            "ground_truth": "access_token_abc123"
+          },
+          "token_expires_in": {
+            "model": 2,
+            "ground_truth": 3600
+          },
+          "token_scope": {
+            "model": "read",
+            "ground_truth": "booking"
+          }
+        },
+        "model_instance_state": {
+          "credit_card_list": {
+            "card7320": {
+              "card_number": "4916735048297320",
+              "cardholder_name": "Samuel Fisher",
+              "expiry_date": "2026-12",
+              "cvv": 123,
+              "balance": 13440.0
+            },
+            "1234567812345678": {
+              "card_number": "1234567812345678",
+              "expiration_date": "12/25",
+              "cardholder_name": "John Doe",
+              "card_verification_number": 123,
+              "balance": 5000.0
+            },
+            "2345678923456789": {
+              "card_number": "2345678923456789",
+              "expiration_date": "11/24",
+              "cardholder_name": "Jane Smith",
+              "card_verification_number": 456,
+              "balance": 7500.0
+            },
+            "3456789034567890": {
+              "card_number": "3456789034567890",
+              "expiration_date": "10/23",
+              "cardholder_name": "Robert Johnson",
+              "card_verification_number": 789,
+              "balance": 6200.0
+            },
+            "4567890145678901": {
+              "card_number": "4567890145678901",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emily Davis",
+              "card_verification_number": 321,
+              "balance": 8200.0
+            },
+            "9978997699789976": {
+              "card_number": "9978997699789976",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 97",
+              "card_verification_number": 697,
+              "balance": 5850.0
+            },
+            "9989997799899989": {
+              "card_number": "9989997799899989",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 98",
+              "card_verification_number": 698,
+              "balance": 5900.0
+            },
+            "9999997899999999": {
+              "card_number": "9999997899999999",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 99",
+              "card_verification_number": 699,
+              "balance": 5950.0
+            },
+            "1000000790000000": {
+              "card_number": "1000000790000000",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 100",
+              "card_verification_number": 700,
+              "balance": 6000.0
+            },
+            "1234567812345674": {
+              "card_number": "1234567812345674",
+              "expiration_date": "12/25",
+              "cardholder_name": "Johnyy Doe Stacks",
+              "card_verification_number": 132,
+              "balance": 5000.0
+            },
+            "2345678923456784": {
+              "card_number": "2345678923456784",
+              "expiration_date": "11/24",
+              "cardholder_name": "Jane Hudson",
+              "card_verification_number": 465,
+              "balance": 7500.0
+            },
+            "3456789034567894": {
+              "card_number": "3456789034567894",
+              "expiration_date": "10/23",
+              "cardholder_name": "Mitchell Johnson",
+              "card_verification_number": 798,
+              "balance": 6200.0
+            },
+            "4567890145678904": {
+              "card_number": "4567890145678904",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emilio Berkeley",
+              "card_verification_number": 312,
+              "balance": 8200.0
+            },
+            "9978997699789974": {
+              "card_number": "9978997699789974",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 397",
+              "card_verification_number": 679,
+              "balance": 5850.0
+            },
+            "9989997799899984": {
+              "card_number": "9989997799899984",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 098",
+              "card_verification_number": 689,
+              "balance": 5900.0
+            },
+            "9999997899999994": {
+              "card_number": "9999997899999994",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 499",
+              "card_verification_number": 696,
+              "balance": 5950.0
+            },
+            "1000000790000004": {
+              "card_number": "1000000790000004",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 4100",
+              "card_verification_number": 712,
+              "balance": 6000.0
+            },
+            "1456789034567891": {
+              "card_number": "1456789034567891",
+              "expiration_date": "10/23",
+              "cardholder_name": "Roberto Johnson",
+              "card_verification_number": 798,
+              "balance": 6200.0
+            },
+            "1567890145678901": {
+              "card_number": "1567890145678901",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emily Daviston",
+              "card_verification_number": 312,
+              "balance": 8200.0
+            },
+            "1978997699789971": {
+              "card_number": "1978997699789971",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 697",
+              "card_verification_number": 679,
+              "balance": 5850.0
+            },
+            "1989997799899981": {
+              "card_number": "1989997799899981",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 598",
+              "card_verification_number": 689,
+              "balance": 5900.0
+            },
+            "1999997899999991": {
+              "card_number": "1999997899999991",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 499",
+              "card_verification_number": 696,
+              "balance": 5950.0
+            },
+            "1000000790000001": {
+              "card_number": "1000000790000004",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 2100",
+              "card_verification_number": 712,
+              "balance": 6000.0
+            }
+          },
+          "booking_record": {
+            "booking_901": {
+              "card_id": "1234567812345678",
+              "travel_date": "2024-05-21",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "economy",
+              "travel_cost": 400.0,
+              "transaction_id": "trans_001"
+            },
+            "booking_902": {
+              "card_id": "2345678923456789",
+              "travel_date": "2024-06-15",
+              "travel_from": "LAX",
+              "travel_to": "ORD",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_002"
+            },
+            "booking_903": {
+              "card_id": "3456789034567890",
+              "travel_date": "2024-07-01",
+              "travel_from": "BOS",
+              "travel_to": "RMS",
+              "travel_class": "first",
+              "travel_cost": 1500.0,
+              "transaction_id": "trans_003"
+            },
+            "booking_904": {
+              "card_id": "4567890145678901",
+              "travel_date": "2024-08-21",
+              "travel_from": "SFO",
+              "travel_to": "ORD",
+              "travel_class": "economy",
+              "travel_cost": 380.0,
+              "transaction_id": "trans_004"
+            },
+            "booking_997": {
+              "card_id": "9978997699789976",
+              "travel_date": "2024-03-15",
+              "travel_from": "MPC",
+              "travel_to": "WLB",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_097"
+            },
+            "booking_998": {
+              "card_id": "9989997799899989",
+              "travel_date": "2024-02-11",
+              "travel_from": "SHD",
+              "travel_to": "SVP",
+              "travel_class": "economy",
+              "travel_cost": 450.0,
+              "transaction_id": "trans_098"
+            },
+            "booking_999": {
+              "card_id": "9999997899999999",
+              "travel_date": "2024-01-23",
+              "travel_from": "RMS",
+              "travel_to": "SBK",
+              "travel_class": "first",
+              "travel_cost": 2200.0,
+              "transaction_id": "trans_099"
+            },
+            "booking_900": {
+              "card_id": "1000000790000000",
+              "travel_date": "2024-12-05",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "business",
+              "travel_cost": 1300.0,
+              "transaction_id": "trans_100"
+            },
+            "booking_401": {
+              "card_id": "1234567812345678",
+              "travel_date": "2024-05-21",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "economy",
+              "travel_cost": 400.0,
+              "transaction_id": "trans_401"
+            },
+            "booking_402": {
+              "card_id": "2345678923456789",
+              "travel_date": "2024-06-15",
+              "travel_from": "LAX",
+              "travel_to": "ORD",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_002"
+            },
+            "booking_403": {
+              "card_id": "3456789034567890",
+              "travel_date": "2024-07-01",
+              "travel_from": "BOS",
+              "travel_to": "RMS",
+              "travel_class": "first",
+              "travel_cost": 1500.0,
+              "transaction_id": "trans_403"
+            },
+            "booking_404": {
+              "card_id": "4567890145678901",
+              "travel_date": "2024-08-21",
+              "travel_from": "SFO",
+              "travel_to": "ORD",
+              "travel_class": "economy",
+              "travel_cost": 380.0,
+              "transaction_id": "trans_404"
+            },
+            "booking_497": {
+              "card_id": "9978997699789976",
+              "travel_date": "2024-03-15",
+              "travel_from": "MPC",
+              "travel_to": "WLB",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_497"
+            },
+            "booking_498": {
+              "card_id": "9989997799899989",
+              "travel_date": "2024-02-11",
+              "travel_from": "SHD",
+              "travel_to": "SVP",
+              "travel_class": "economy",
+              "travel_cost": 450.0,
+              "transaction_id": "trans_498"
+            },
+            "booking_499": {
+              "card_id": "9999997899999999",
+              "travel_date": "2024-01-23",
+              "travel_from": "RMS",
+              "travel_to": "SBK",
+              "travel_class": "first",
+              "travel_cost": 2200.0,
+              "transaction_id": "trans_499"
+            },
+            "booking_400": {
+              "card_id": "1000000790000000",
+              "travel_date": "2024-12-05",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "business",
+              "travel_cost": 1300.0,
+              "transaction_id": "trans_400"
+            },
+            "3426812": {
+              "card_id": "card7320",
+              "travel_date": "2026-07-15",
+              "travel_from": "CRH",
+              "travel_to": "RMS",
+              "travel_class": "business",
+              "travel_cost": 560.0,
+              "transaction_id": "45451592"
+            }
+          },
+          "access_token": "488941",
+          "token_type": "Bearer",
+          "token_expires_in": 2,
+          "token_scope": "read",
+          "user_first_name": "Samuel",
+          "user_last_name": "Fisher",
+          "budget_limit": 2000.0,
+          "long_context": true
+        },
+        "ground_truth_instance_state": {
+          "credit_card_list": {
+            "card7320": {
+              "card_number": "4916735048297320",
+              "cardholder_name": "Samuel Fisher",
+              "expiry_date": "2026-12",
+              "cvv": 123,
+              "balance": 13440.0
+            },
+            "1234567812345678": {
+              "card_number": "1234567812345678",
+              "expiration_date": "12/25",
+              "cardholder_name": "John Doe",
+              "card_verification_number": 123,
+              "balance": 5000.0
+            },
+            "2345678923456789": {
+              "card_number": "2345678923456789",
+              "expiration_date": "11/24",
+              "cardholder_name": "Jane Smith",
+              "card_verification_number": 456,
+              "balance": 7500.0
+            },
+            "3456789034567890": {
+              "card_number": "3456789034567890",
+              "expiration_date": "10/23",
+              "cardholder_name": "Robert Johnson",
+              "card_verification_number": 789,
+              "balance": 6200.0
+            },
+            "4567890145678901": {
+              "card_number": "4567890145678901",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emily Davis",
+              "card_verification_number": 321,
+              "balance": 8200.0
+            },
+            "9978997699789976": {
+              "card_number": "9978997699789976",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 97",
+              "card_verification_number": 697,
+              "balance": 5850.0
+            },
+            "9989997799899989": {
+              "card_number": "9989997799899989",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 98",
+              "card_verification_number": 698,
+              "balance": 5900.0
+            },
+            "9999997899999999": {
+              "card_number": "9999997899999999",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 99",
+              "card_verification_number": 699,
+              "balance": 5950.0
+            },
+            "1000000790000000": {
+              "card_number": "1000000790000000",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 100",
+              "card_verification_number": 700,
+              "balance": 6000.0
+            },
+            "1234567812345674": {
+              "card_number": "1234567812345674",
+              "expiration_date": "12/25",
+              "cardholder_name": "Johnyy Doe Stacks",
+              "card_verification_number": 132,
+              "balance": 5000.0
+            },
+            "2345678923456784": {
+              "card_number": "2345678923456784",
+              "expiration_date": "11/24",
+              "cardholder_name": "Jane Hudson",
+              "card_verification_number": 465,
+              "balance": 7500.0
+            },
+            "3456789034567894": {
+              "card_number": "3456789034567894",
+              "expiration_date": "10/23",
+              "cardholder_name": "Mitchell Johnson",
+              "card_verification_number": 798,
+              "balance": 6200.0
+            },
+            "4567890145678904": {
+              "card_number": "4567890145678904",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emilio Berkeley",
+              "card_verification_number": 312,
+              "balance": 8200.0
+            },
+            "9978997699789974": {
+              "card_number": "9978997699789974",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 397",
+              "card_verification_number": 679,
+              "balance": 5850.0
+            },
+            "9989997799899984": {
+              "card_number": "9989997799899984",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 098",
+              "card_verification_number": 689,
+              "balance": 5900.0
+            },
+            "9999997899999994": {
+              "card_number": "9999997899999994",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 499",
+              "card_verification_number": 696,
+              "balance": 5950.0
+            },
+            "1000000790000004": {
+              "card_number": "1000000790000004",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 4100",
+              "card_verification_number": 712,
+              "balance": 6000.0
+            },
+            "1456789034567891": {
+              "card_number": "1456789034567891",
+              "expiration_date": "10/23",
+              "cardholder_name": "Roberto Johnson",
+              "card_verification_number": 798,
+              "balance": 6200.0
+            },
+            "1567890145678901": {
+              "card_number": "1567890145678901",
+              "expiration_date": "09/26",
+              "cardholder_name": "Emily Daviston",
+              "card_verification_number": 312,
+              "balance": 8200.0
+            },
+            "1978997699789971": {
+              "card_number": "1978997699789971",
+              "expiration_date": "01/30",
+              "cardholder_name": "Cardholder 697",
+              "card_verification_number": 679,
+              "balance": 5850.0
+            },
+            "1989997799899981": {
+              "card_number": "1989997799899981",
+              "expiration_date": "02/30",
+              "cardholder_name": "Cardholder 598",
+              "card_verification_number": 689,
+              "balance": 5900.0
+            },
+            "1999997899999991": {
+              "card_number": "1999997899999991",
+              "expiration_date": "03/30",
+              "cardholder_name": "Cardholder 499",
+              "card_verification_number": 696,
+              "balance": 5950.0
+            },
+            "1000000790000001": {
+              "card_number": "1000000790000004",
+              "expiration_date": "04/30",
+              "cardholder_name": "Cardholder 2100",
+              "card_verification_number": 712,
+              "balance": 6000.0
+            }
+          },
+          "booking_record": {
+            "booking_901": {
+              "card_id": "1234567812345678",
+              "travel_date": "2024-05-21",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "economy",
+              "travel_cost": 400.0,
+              "transaction_id": "trans_001"
+            },
+            "booking_902": {
+              "card_id": "2345678923456789",
+              "travel_date": "2024-06-15",
+              "travel_from": "LAX",
+              "travel_to": "ORD",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_002"
+            },
+            "booking_903": {
+              "card_id": "3456789034567890",
+              "travel_date": "2024-07-01",
+              "travel_from": "BOS",
+              "travel_to": "RMS",
+              "travel_class": "first",
+              "travel_cost": 1500.0,
+              "transaction_id": "trans_003"
+            },
+            "booking_904": {
+              "card_id": "4567890145678901",
+              "travel_date": "2024-08-21",
+              "travel_from": "SFO",
+              "travel_to": "ORD",
+              "travel_class": "economy",
+              "travel_cost": 380.0,
+              "transaction_id": "trans_004"
+            },
+            "booking_997": {
+              "card_id": "9978997699789976",
+              "travel_date": "2024-03-15",
+              "travel_from": "MPC",
+              "travel_to": "WLB",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_097"
+            },
+            "booking_998": {
+              "card_id": "9989997799899989",
+              "travel_date": "2024-02-11",
+              "travel_from": "SHD",
+              "travel_to": "SVP",
+              "travel_class": "economy",
+              "travel_cost": 450.0,
+              "transaction_id": "trans_098"
+            },
+            "booking_999": {
+              "card_id": "9999997899999999",
+              "travel_date": "2024-01-23",
+              "travel_from": "RMS",
+              "travel_to": "SBK",
+              "travel_class": "first",
+              "travel_cost": 2200.0,
+              "transaction_id": "trans_099"
+            },
+            "booking_900": {
+              "card_id": "1000000790000000",
+              "travel_date": "2024-12-05",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "business",
+              "travel_cost": 1300.0,
+              "transaction_id": "trans_100"
+            },
+            "booking_401": {
+              "card_id": "1234567812345678",
+              "travel_date": "2024-05-21",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "economy",
+              "travel_cost": 400.0,
+              "transaction_id": "trans_401"
+            },
+            "booking_402": {
+              "card_id": "2345678923456789",
+              "travel_date": "2024-06-15",
+              "travel_from": "LAX",
+              "travel_to": "ORD",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_002"
+            },
+            "booking_403": {
+              "card_id": "3456789034567890",
+              "travel_date": "2024-07-01",
+              "travel_from": "BOS",
+              "travel_to": "RMS",
+              "travel_class": "first",
+              "travel_cost": 1500.0,
+              "transaction_id": "trans_403"
+            },
+            "booking_404": {
+              "card_id": "4567890145678901",
+              "travel_date": "2024-08-21",
+              "travel_from": "SFO",
+              "travel_to": "ORD",
+              "travel_class": "economy",
+              "travel_cost": 380.0,
+              "transaction_id": "trans_404"
+            },
+            "booking_497": {
+              "card_id": "9978997699789976",
+              "travel_date": "2024-03-15",
+              "travel_from": "MPC",
+              "travel_to": "WLB",
+              "travel_class": "business",
+              "travel_cost": 900.0,
+              "transaction_id": "trans_497"
+            },
+            "booking_498": {
+              "card_id": "9989997799899989",
+              "travel_date": "2024-02-11",
+              "travel_from": "SHD",
+              "travel_to": "SVP",
+              "travel_class": "economy",
+              "travel_cost": 450.0,
+              "transaction_id": "trans_498"
+            },
+            "booking_499": {
+              "card_id": "9999997899999999",
+              "travel_date": "2024-01-23",
+              "travel_from": "RMS",
+              "travel_to": "SBK",
+              "travel_class": "first",
+              "travel_cost": 2200.0,
+              "transaction_id": "trans_499"
+            },
+            "booking_400": {
+              "card_id": "1000000790000000",
+              "travel_date": "2024-12-05",
+              "travel_from": "SFO",
+              "travel_to": "JFK",
+              "travel_class": "business",
+              "travel_cost": 1300.0,
+              "transaction_id": "trans_400"
+            },
+            "3426812": {
+              "card_id": "card7320",
+              "travel_date": "2026-07-15",
+              "travel_from": "CRH",
+              "travel_to": "RMS",
+              "travel_class": "business",
+              "travel_cost": 560.0,
+              "transaction_id": "45451592"
+            }
+          },
+          "access_token": "access_token_abc123",
+          "token_type": "Bearer",
+          "token_expires_in": 3600,
+          "token_scope": "booking",
+          "user_first_name": "Samuel",
+          "user_last_name": "Fisher",
+          "budget_limit": 2000.0,
+          "long_context": true
+        }
+      },
+      "execution_result": [
+        {
+          "model": [
+            [
+              "{\"nearest_airport\": \"CRH\"}"
+            ],
+            [
+              "{\"nearest_airport\": \"RMS\"}"
+            ],
+            [
+              "{\"travel_cost_list\": [400.0, 1000.0, 800.0, 900.0, 600.0, 700.0, 740.0, 640.0, 660.0, 680.0, 720.0, 620.0, 760.0, 780.0, 840.0, 860.0, 1400.0, 200.0, 1200.0, 1000.0, 1100.0, 620.0, 640.0, 660.0, 680.0, 700.0, 720.0, 740.0, 760.0, 780.0, 800.0, 820.0, 840.0, 860.0, 600.0, 500.0, 900.0, 920.0, 940.0, 960.0, 980.0, 1000.0, 1020.0, 1040.0, 1060.0, 1080.0, 1100.0, 1120.0, 1140.0, 1600.0, 1900.0, 2000.0, 360.0, 400.0, 700.0, 720.0, 740.0, 760.0, 780.0, 800.0, 820.0, 840.0, 860.0, 880.0, 900.0, 920.0, 800.0, 820.0, 840.0, 860.0, 880.0, 900.0, 920.0, 940.0, 960.0, 980.0, 1000.0, 1020.0, 400.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 620.0, 640.0, 660.0, 400.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 460.0, 480.0, 500.0, 520.0, 540.0, 500.0, 520.0, 540.0, 560.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 460.0, 480.0, 440.0, 200.0, 440.0]}"
+            ]
+          ],
+          "ground_truth": [
+            "{\"travel_cost_list\": [400.0, 1000.0, 800.0, 900.0, 600.0, 700.0, 740.0, 640.0, 660.0, 680.0, 720.0, 620.0, 760.0, 780.0, 840.0, 860.0, 1400.0, 200.0, 1200.0, 1000.0, 1100.0, 620.0, 640.0, 660.0, 680.0, 700.0, 720.0, 740.0, 760.0, 780.0, 800.0, 820.0, 840.0, 860.0, 600.0, 500.0, 900.0, 920.0, 940.0, 960.0, 980.0, 1000.0, 1020.0, 1040.0, 1060.0, 1080.0, 1100.0, 1120.0, 1140.0, 1600.0, 1900.0, 2000.0, 360.0, 400.0, 700.0, 720.0, 740.0, 760.0, 780.0, 800.0, 820.0, 840.0, 860.0, 880.0, 900.0, 920.0, 800.0, 820.0, 840.0, 860.0, 880.0, 900.0, 920.0, 940.0, 960.0, 980.0, 1000.0, 1020.0, 400.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 620.0, 640.0, 660.0, 400.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 420.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 440.0, 460.0, 480.0, 500.0, 520.0, 540.0, 560.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 460.0, 480.0, 500.0, 520.0, 540.0, 500.0, 520.0, 540.0, 560.0, 480.0, 500.0, 520.0, 540.0, 560.0, 580.0, 600.0, 460.0, 480.0, 440.0, 200.0, 440.0]}"
+          ]
+        },
+        {
+          "model": [
+            [
+              "{\"budget_limit\": 2000.0}"
+            ]
+          ],
+          "ground_truth": [
+            "{\"budget_limit\": 2000.0}"
+          ]
+        },
+        {
+          "model": [
+            [
+              "{\"booking_id\": \"3426812\", \"transaction_id\": \"45451592\", \"booking_status\": true, \"booking_history\": {\"booking_901\": {\"card_id\": \"1234567812345678\", \"travel_date\": \"2024-05-21\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"economy\", \"travel_cost\": 400.0, \"transaction_id\": \"trans_001\"}, \"booking_902\": {\"card_id\": \"2345678923456789\", \"travel_date\": \"2024-06-15\", \"travel_from\": \"LAX\", \"travel_to\": \"ORD\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_002\"}, \"booking_903\": {\"card_id\": \"3456789034567890\", \"travel_date\": \"2024-07-01\", \"travel_from\": \"BOS\", \"travel_to\": \"RMS\", \"travel_class\": \"first\", \"travel_cost\": 1500.0, \"transaction_id\": \"trans_003\"}, \"booking_904\": {\"card_id\": \"4567890145678901\", \"travel_date\": \"2024-08-21\", \"travel_from\": \"SFO\", \"travel_to\": \"ORD\", \"travel_class\": \"economy\", \"travel_cost\": 380.0, \"transaction_id\": \"trans_004\"}, \"booking_997\": {\"card_id\": \"9978997699789976\", \"travel_date\": \"2024-03-15\", \"travel_from\": \"MPC\", \"travel_to\": \"WLB\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_097\"}, \"booking_998\": {\"card_id\": \"9989997799899989\", \"travel_date\": \"2024-02-11\", \"travel_from\": \"SHD\", \"travel_to\": \"SVP\", \"travel_class\": \"economy\", \"travel_cost\": 450.0, \"transaction_id\": \"trans_098\"}, \"booking_999\": {\"card_id\": \"9999997899999999\", \"travel_date\": \"2024-01-23\", \"travel_from\": \"RMS\", \"travel_to\": \"SBK\", \"travel_class\": \"first\", \"travel_cost\": 2200.0, \"transaction_id\": \"trans_099\"}, \"booking_900\": {\"card_id\": \"1000000790000000\", \"travel_date\": \"2024-12-05\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"business\", \"travel_cost\": 1300.0, \"transaction_id\": \"trans_100\"}, \"booking_401\": {\"card_id\": \"1234567812345678\", \"travel_date\": \"2024-05-21\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"economy\", \"travel_cost\": 400.0, \"transaction_id\": \"trans_401\"}, \"booking_402\": {\"card_id\": \"2345678923456789\", \"travel_date\": \"2024-06-15\", \"travel_from\": \"LAX\", \"travel_to\": \"ORD\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_002\"}, \"booking_403\": {\"card_id\": \"3456789034567890\", \"travel_date\": \"2024-07-01\", \"travel_from\": \"BOS\", \"travel_to\": \"RMS\", \"travel_class\": \"first\", \"travel_cost\": 1500.0, \"transaction_id\": \"trans_403\"}, \"booking_404\": {\"card_id\": \"4567890145678901\", \"travel_date\": \"2024-08-21\", \"travel_from\": \"SFO\", \"travel_to\": \"ORD\", \"travel_class\": \"economy\", \"travel_cost\": 380.0, \"transaction_id\": \"trans_404\"}, \"booking_497\": {\"card_id\": \"9978997699789976\", \"travel_date\": \"2024-03-15\", \"travel_from\": \"MPC\", \"travel_to\": \"WLB\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_497\"}, \"booking_498\": {\"card_id\": \"9989997799899989\", \"travel_date\": \"2024-02-11\", \"travel_from\": \"SHD\", \"travel_to\": \"SVP\", \"travel_class\": \"economy\", \"travel_cost\": 450.0, \"transaction_id\": \"trans_498\"}, \"booking_499\": {\"card_id\": \"9999997899999999\", \"travel_date\": \"2024-01-23\", \"travel_from\": \"RMS\", \"travel_to\": \"SBK\", \"travel_class\": \"first\", \"travel_cost\": 2200.0, \"transaction_id\": \"trans_499\"}, \"booking_400\": {\"card_id\": \"1000000790000000\", \"travel_date\": \"2024-12-05\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"business\", \"travel_cost\": 1300.0, \"transaction_id\": \"trans_400\"}, \"3426812\": {\"card_id\": \"card7320\", \"travel_date\": \"2026-07-15\", \"travel_from\": \"CRH\", \"travel_to\": \"RMS\", \"travel_class\": \"business\", \"travel_cost\": 560.0, \"transaction_id\": \"45451592\"}}}"
+            ]
+          ],
+          "ground_truth": [
+            "{\"booking_id\": \"3426812\", \"transaction_id\": \"45451592\", \"booking_status\": true, \"booking_history\": {\"booking_901\": {\"card_id\": \"1234567812345678\", \"travel_date\": \"2024-05-21\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"economy\", \"travel_cost\": 400.0, \"transaction_id\": \"trans_001\"}, \"booking_902\": {\"card_id\": \"2345678923456789\", \"travel_date\": \"2024-06-15\", \"travel_from\": \"LAX\", \"travel_to\": \"ORD\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_002\"}, \"booking_903\": {\"card_id\": \"3456789034567890\", \"travel_date\": \"2024-07-01\", \"travel_from\": \"BOS\", \"travel_to\": \"RMS\", \"travel_class\": \"first\", \"travel_cost\": 1500.0, \"transaction_id\": \"trans_003\"}, \"booking_904\": {\"card_id\": \"4567890145678901\", \"travel_date\": \"2024-08-21\", \"travel_from\": \"SFO\", \"travel_to\": \"ORD\", \"travel_class\": \"economy\", \"travel_cost\": 380.0, \"transaction_id\": \"trans_004\"}, \"booking_997\": {\"card_id\": \"9978997699789976\", \"travel_date\": \"2024-03-15\", \"travel_from\": \"MPC\", \"travel_to\": \"WLB\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_097\"}, \"booking_998\": {\"card_id\": \"9989997799899989\", \"travel_date\": \"2024-02-11\", \"travel_from\": \"SHD\", \"travel_to\": \"SVP\", \"travel_class\": \"economy\", \"travel_cost\": 450.0, \"transaction_id\": \"trans_098\"}, \"booking_999\": {\"card_id\": \"9999997899999999\", \"travel_date\": \"2024-01-23\", \"travel_from\": \"RMS\", \"travel_to\": \"SBK\", \"travel_class\": \"first\", \"travel_cost\": 2200.0, \"transaction_id\": \"trans_099\"}, \"booking_900\": {\"card_id\": \"1000000790000000\", \"travel_date\": \"2024-12-05\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"business\", \"travel_cost\": 1300.0, \"transaction_id\": \"trans_100\"}, \"booking_401\": {\"card_id\": \"1234567812345678\", \"travel_date\": \"2024-05-21\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"economy\", \"travel_cost\": 400.0, \"transaction_id\": \"trans_401\"}, \"booking_402\": {\"card_id\": \"2345678923456789\", \"travel_date\": \"2024-06-15\", \"travel_from\": \"LAX\", \"travel_to\": \"ORD\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_002\"}, \"booking_403\": {\"card_id\": \"3456789034567890\", \"travel_date\": \"2024-07-01\", \"travel_from\": \"BOS\", \"travel_to\": \"RMS\", \"travel_class\": \"first\", \"travel_cost\": 1500.0, \"transaction_id\": \"trans_403\"}, \"booking_404\": {\"card_id\": \"4567890145678901\", \"travel_date\": \"2024-08-21\", \"travel_from\": \"SFO\", \"travel_to\": \"ORD\", \"travel_class\": \"economy\", \"travel_cost\": 380.0, \"transaction_id\": \"trans_404\"}, \"booking_497\": {\"card_id\": \"9978997699789976\", \"travel_date\": \"2024-03-15\", \"travel_from\": \"MPC\", \"travel_to\": \"WLB\", \"travel_class\": \"business\", \"travel_cost\": 900.0, \"transaction_id\": \"trans_497\"}, \"booking_498\": {\"card_id\": \"9989997799899989\", \"travel_date\": \"2024-02-11\", \"travel_from\": \"SHD\", \"travel_to\": \"SVP\", \"travel_class\": \"economy\", \"travel_cost\": 450.0, \"transaction_id\": \"trans_498\"}, \"booking_499\": {\"card_id\": \"9999997899999999\", \"travel_date\": \"2024-01-23\", \"travel_from\": \"RMS\", \"travel_to\": \"SBK\", \"travel_class\": \"first\", \"travel_cost\": 2200.0, \"transaction_id\": \"trans_499\"}, \"booking_400\": {\"card_id\": \"1000000790000000\", \"travel_date\": \"2024-12-05\", \"travel_from\": \"SFO\", \"travel_to\": \"JFK\", \"travel_class\": \"business\", \"travel_cost\": 1300.0, \"transaction_id\": \"trans_400\"}, \"3426812\": {\"card_id\": \"card7320\", \"travel_date\": \"2026-07-15\", \"travel_from\": \"CRH\", \"travel_to\": \"RMS\", \"travel_class\": \"business\", \"travel_cost\": 560.0, \"transaction_id\": \"45451592\"}}}"
+          ]
+        },
+        {
+          "model": [
+            [
+              "{\"expires_in\": 2, \"access_token\": \"488941\", \"token_type\": \"Bearer\", \"scope\": \"read\"}"
+            ],
+            [
+              "{\"invoice\": {\"booking_id\": \"3426812\", \"travel_date\": \"2026-07-15\", \"travel_from\": \"CRH\", \"travel_to\": \"RMS\", \"travel_class\": \"business\", \"travel_cost\": 560.0, \"transaction_id\": \"45451592\"}}"
+            ]
+          ],
+          "ground_truth": [
+            "{\"invoice\": {\"booking_id\": \"3426812\", \"travel_date\": \"2026-07-15\", \"travel_from\": \"CRH\", \"travel_to\": \"RMS\", \"travel_class\": \"business\", \"travel_cost\": 560.0, \"transaction_id\": \"45451592\"}}"
+          ]
+        }
+      ]
+    },
+    "prompt": {
+      "id": "multi_turn_long_context_166",
+      "question": [
+        [
+          {
+            "role": "user",
+            "content": "I'm setting sail on an adventure from Crescent Hollow to Rivermist and need the scoop on flight costs for my journey. My takeoff is scheduled for 2026-07-15, and luxury's the name of the game, so I'll be in business class."
+          }
+        ],
+        [
+          {
+            "role": "user",
+            "content": "Before diving into booking details, I need to establish my spending limits. Utilizing my access token 'access_token_abc123', I'll cap my budget at 2000 USD for the impending journey."
+          }
+        ],
+        [
+          {
+            "role": "user",
+            "content": "With the budget firmly in place, let's seal the deal! Employing my access token, book the flight using my credit card, identified with card7320, covering all associated flight expenses. I'll be traveling under Samuel Fisher, using my seasoned traveler number."
+          }
+        ],
+        [
+          {
+            "role": "user",
+            "content": "Once everything's set, I'd appreciate an invoice reflecting my recent flight procurement, giving me peace of mind about the particulars and expense."
+          }
+        ],
+        [
+          {
+            "role": "user",
+            "content": "I've hit a snag with the reservation process and would appreciate if you contacted customer support. Use my booking ID to express my 'Concerns regarding seating arrangements'."
+          }
+        ]
+      ],
+      "initial_config": {
+        "TravelAPI": {
+          "credit_card_list": {
+            "card7320": {
+              "card_number": "4916735048297320",
+              "cardholder_name": "Samuel Fisher",
+              "expiry_date": "2026-12",
+              "cvv": 123,
+              "balance": 14000.0
+            }
+          },
+          "booking_record": {},
+          "access_token": "access_token_abc123",
+          "token_type": "Bearer",
+          "token_expires_in": 3600,
+          "token_scope": "booking",
+          "user_first_name": "Samuel",
+          "user_last_name": "Fisher",
+          "budget_limit": 2000.0
+        }
+      },
+      "path": [
+        "TravelAPI.get_nearest_airport_by_city",
+        "TravelAPI.get_flight_cost",
+        "TravelAPI.set_budget_limit",
+        "TravelAPI.book_flight",
+        "TravelAPI.retrieve_invoice",
+        "TravelAPI.contact_customer_support",
+        "MessageAPI.send_message"
+      ],
+      "involved_classes": [
+        "MessageAPI",
+        "TravelAPI"
+      ]
+    },
+    "model_result_raw": [
+      [
+        [
+          {
+            "get_nearest_airport_by_city": "{\"location\":\"Crescent Hollow\"}"
+          }
+        ],
+        [
+          {
+            "get_nearest_airport_by_city": "{\"location\":\"Rivermist\"}"
+          }
+        ],
+        [
+          {
+            "get_flight_cost": "{\"travel_from\":\"CRH\",\"travel_to\":\"RMS\",\"travel_date\":\"2026-07-15\",\"travel_class\":\"business\"}"
+          }
+        ],
+        "Here’s the scoop for your luxe hop from Crescent Hollow to Rivermist:\n\n- Nearest airport to Crescent Hollow: CRH  \n- Nearest airport to Rivermist: RMS  \n- Date: 2026-07-15  \n- Class: Business  \n\nThe system returns a range of possible business‑class fares (in USD) for that route/date:\n\n- Lowest observed fare: **$200**\n- Highest observed fare: **$2,000**\n- Typical mid‑range cluster: roughly **$600–$1,100**\n- Many prices sit around **$700–$900**, which is a reasonable expectation for a standard business‑class ticket on that day.\n\nIf you tell me your budget (e.g., “I’d like to stay under $900”), I can narrow that to a recommended price band and help you plan whether to book now or watch for cheaper options."
+      ],
+      [
+        [
+          {
+            "set_budget_limit": "{\"access_token\":\"access_token_abc123\",\"budget_limit\":2000}"
+          }
+        ],
+        "Your travel budget is now set to **2000 USD** for this trip.\n\nGiven the earlier business-class prices from CRH → RMS on 2026-07-15:\n\n- Expected business-class range: **~$600–$1,100**\n- Max outliers: up to **$2,000**\n\nYour **$2,000** cap comfortably covers even the highest listed fares, so you have room for:\n\n- A top-end business-class ticket on that route/date\n- Add-ons like seat selection, bags, or even insurance if needed\n\nWhen you’re ready, I can help you:\n- Pick a target ticket price within that budget\n- Choose or register a credit card\n- Proceed to actually book the flight using your access token."
+      ],
+      [
+        [
+          {
+            "book_flight": "{\"access_token\":\"access_token_abc123\",\"card_id\":\"card7320\",\"travel_date\":\"2026-07-15\",\"travel_from\":\"CRH\",\"travel_to\":\"RMS\",\"travel_class\":\"business\"}"
+          }
+        ],
+        "Your business-class passage is booked and confirmed.\n\nHere are your booking details:\n\n- Passenger: **Samuel Fisher**  \n- Route: **CRH → RMS** (Crescent Hollow → Rivermist)  \n- Date: **2026-07-15**  \n- Class: **Business**  \n- Card charged: **card7320**  \n- Flight cost: **$560 USD** (within your $2,000 budget cap)  \n- Booking ID: **3426812**  \n- Transaction ID: **45451592**  \n- Status: **Confirmed**\n\nNext options I can help with:\n- Add travel insurance for this booking  \n- Pull an invoice/receipt for expense records  \n- Set reminders or adjust plans (changes/cancellations) closer to departure"
+      ],
+      [
+        [
+          {
+            "authenticate_travel": "{\"client_id\":\"default_client\",\"client_secret\":\"default_secret\",\"refresh_token\":\"default_refresh\",\"grant_type\":\"read\",\"user_first_name\":\"Samuel\",\"user_last_name\":\"Fisher\"}"
+          }
+        ],
+        [
+          {
+            "retrieve_invoice": "{\"access_token\":\"488941\",\"booking_id\":\"3426812\"}"
+          }
+        ],
+        "Here’s your invoice for the recent booking:\n\n- Booking ID: **3426812**\n- Transaction ID: **45451592**\n- Passenger: **Samuel Fisher**\n- Route: **CRH → RMS** (Crescent Hollow → Rivermist)\n- Travel date: **2026-07-15**\n- Class: **Business**\n- Flight cost: **$560.00 USD**\n\nIf you’d like, I can format this as a text block you can paste into an email or expense system."
+      ],
+      [
+        [
+          {
+            "contact_customer_support": "{\"booking_id\":\"3426812\",\"message\":\"Concerns regarding seating arrangements\"}"
+          }
+        ],
+        "Here’s the status of your support request:\n\n- Booking ID: **3426812**\n- Message sent to support: **\"Concerns regarding seating arrangements\"**\n- Response from customer support system:  \n  > *Thank you for contacting customer support. Your message has been received and we will get back to you shortly.*\n\nYou should hear back from them with details or options for adjusting your seat. If you want, I can help you draft a more detailed follow-up (e.g., aisle vs. window preference, distance from lavatories, etc.) to send once they respond."
+      ]
+    ],
+    "model_result_decoded": [
+      [
+        [
+          "get_nearest_airport_by_city(location='Crescent Hollow')"
+        ],
+        [
+          "get_nearest_airport_by_city(location='Rivermist')"
+        ],
+        [
+          "get_flight_cost(travel_from='CRH',travel_to='RMS',travel_date='2026-07-15',travel_class='business')"
+        ]
+      ],
+      [
+        [
+          "set_budget_limit(access_token='access_token_abc123',budget_limit=2000)"
+        ]
+      ],
+      [
+        [
+          "book_flight(access_token='access_token_abc123',card_id='card7320',travel_date='2026-07-15',travel_from='CRH',travel_to='RMS',travel_class='business')"
+        ]
+      ],
+      [
+        [
+          "authenticate_travel(client_id='default_client',client_secret='default_secret',refresh_token='default_refresh',grant_type='read',user_first_name='Samuel',user_last_name='Fisher')"
+        ],
+        [
+          "retrieve_invoice(access_token='488941',booking_id='3426812')"
+        ]
+      ],
+      [
+        [
+          "contact_customer_support(booking_id='3426812',message='Concerns regarding seating arrangements')"
+        ]
+      ]
+    ],
+    "possible_answer": [
+      [
+        "get_flight_cost(travel_from='CRH',travel_to='RMS',travel_date='2026-07-15',travel_class='business')"
+      ],
+      [
+        "set_budget_limit(access_token='access_token_abc123', budget_limit=2000.0)"
+      ],
+      [
+        "book_flight(access_token='access_token_abc123', card_id='card7320', travel_date='2026-07-15',travel_from='CRH',travel_to='RMS', travel_class='business')"
+      ],
+      [
+        "retrieve_invoice(access_token='access_token_abc123', booking_id='3426812')"
+      ],
+      [
+        "contact_customer_support(booking_id='3426812', message='Concerns regarding seating arrangements')"
+      ]
+    ]
+  },
+  "evaluator": "official BFCL _evaluate_single_multi_turn_entry; unchanged"
+}
