@@ -1,0 +1,10 @@
+# Full experimental data stays local until the separate data destination is set.
+/models/
+/identity_outputs/
+/requests/
+/requests_delta/
+/smoke/
+/original_run/models/
+/original_run/requests/
+/original_run/recoveries/
+/original_run/pilot/

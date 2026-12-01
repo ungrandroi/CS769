@@ -1,0 +1,4 @@
+# Preserve generated CSV bytes; accept their standard CRLF line endings.
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Matplotlib emits whitespace inside SVG path data; keep the original hashes.
+*.svg -whitespace

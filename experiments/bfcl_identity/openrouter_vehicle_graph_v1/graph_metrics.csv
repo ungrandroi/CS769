@@ -1,0 +1,601 @@
+alias,model,entry_id,variant,reference_repetition,boundary_request_index,boundary_rule,graph,original_tool_history_proxy_tokens,original_full_request_proxy_tokens,graph_json_proxy_tokens,graph_payload_text_proxy_tokens,rendered_full_request_proxy_tokens,graph_json_to_tool_history_ratio,rendered_to_original_full_request_ratio,node_count,edge_count
+gpt_baseline,gpt-5.1,multi_turn_base_52,Base,0,5,before_request_containing_third_last_tool_call,event,858,7548,1359,2326,9135,1.583916083916084,1.210254372019078,16,15
+gpt_baseline,gpt-5.1,multi_turn_base_52,Base,0,5,before_request_containing_third_last_tool_call,evidence,858,7548,1529,2498,9315,1.7820512820512822,1.2341017488076311,14,18
+gpt_baseline,gpt-5.1,multi_turn_base_52,Base,0,5,before_request_containing_third_last_tool_call,state_transition,858,7548,3270,5220,12625,3.8111888111888113,1.672628510863805,7,6
+gpt_baseline,gpt-5.1,multi_turn_base_59,Base,0,12,before_request_containing_third_last_tool_call,event,1222,8093,2119,3677,10700,1.7340425531914894,1.3221302360064253,27,26
+gpt_baseline,gpt-5.1,multi_turn_base_59,Base,0,12,before_request_containing_third_last_tool_call,evidence,1222,8093,2392,3954,10997,1.9574468085106382,1.358828617323613,22,30
+gpt_baseline,gpt-5.1,multi_turn_base_59,Base,0,12,before_request_containing_third_last_tool_call,state_transition,1222,8093,3070,4956,12078,2.5122749590834696,1.4924008402322995,10,9
+gpt_baseline,gpt-5.1,multi_turn_base_62,Base,0,8,before_request_containing_third_last_tool_call,event,1126,6902,1804,3105,9117,1.6021314387211367,1.3209214720370908,22,21
+gpt_baseline,gpt-5.1,multi_turn_base_62,Base,0,8,before_request_containing_third_last_tool_call,evidence,1126,6902,2152,3531,9591,1.911190053285968,1.389597218197624,19,27
+gpt_baseline,gpt-5.1,multi_turn_base_62,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1126,6902,3617,5791,12221,3.2122557726465364,1.770646189510287,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_63,Base,1,8,before_request_containing_third_last_tool_call,event,1265,7193,1988,3375,9414,1.5715415019762846,1.3087724176282496,24,23
+gpt_baseline,gpt-5.1,multi_turn_base_63,Base,1,8,before_request_containing_third_last_tool_call,evidence,1265,7193,2227,3611,9658,1.7604743083003953,1.3426942861114972,21,27
+gpt_baseline,gpt-5.1,multi_turn_base_63,Base,1,8,before_request_containing_third_last_tool_call,state_transition,1265,7193,3893,6242,12718,3.0774703557312253,1.768107882663701,10,9
+gpt_baseline,gpt-5.1,multi_turn_base_67,Base,0,7,before_request_containing_third_last_tool_call,event,567,6846,991,1878,7673,1.747795414462081,1.1208004674262344,12,11
+gpt_baseline,gpt-5.1,multi_turn_base_67,Base,0,7,before_request_containing_third_last_tool_call,evidence,567,6846,1191,2128,7957,2.1005291005291005,1.1622845457201285,12,13
+gpt_baseline,gpt-5.1,multi_turn_base_67,Base,0,7,before_request_containing_third_last_tool_call,state_transition,567,6846,1944,3299,9308,3.4285714285714284,1.3596260590125622,5,4
+gpt_baseline,gpt-5.1,multi_turn_base_68,Base,0,9,before_request_containing_third_last_tool_call,event,1106,8230,1847,3209,10166,1.6699819168173597,1.2352369380315917,23,22
+gpt_baseline,gpt-5.1,multi_turn_base_68,Base,0,9,before_request_containing_third_last_tool_call,evidence,1106,8230,2013,3318,10260,1.8200723327305606,1.2466585662211422,19,24
+gpt_baseline,gpt-5.1,multi_turn_base_68,Base,0,9,before_request_containing_third_last_tool_call,state_transition,1106,8230,4736,7655,15666,4.282097649186257,1.9035236938031592,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_69,Base,0,6,before_request_containing_third_last_tool_call,event,1145,7848,1764,2950,9885,1.5406113537117905,1.2595565749235473,21,20
+gpt_baseline,gpt-5.1,multi_turn_base_69,Base,0,6,before_request_containing_third_last_tool_call,evidence,1145,7848,2037,3284,10256,1.7790393013100436,1.3068297655453618,18,26
+gpt_baseline,gpt-5.1,multi_turn_base_69,Base,0,6,before_request_containing_third_last_tool_call,state_transition,1145,7848,4231,6761,14559,3.6951965065502184,1.8551223241590213,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_72,Base,0,10,before_request_containing_third_last_tool_call,event,1014,7389,1722,2991,8970,1.698224852071006,1.21396670726756,21,20
+gpt_baseline,gpt-5.1,multi_turn_base_72,Base,0,10,before_request_containing_third_last_tool_call,evidence,1014,7389,1840,3061,9029,1.8145956607495068,1.2219515496007578,18,21
+gpt_baseline,gpt-5.1,multi_turn_base_72,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1014,7389,3138,5183,11577,3.094674556213018,1.5667884693463257,8,7
+gpt_baseline,gpt-5.1,multi_turn_base_73,Base,2,7,before_request_containing_third_last_tool_call,event,1116,5423,1810,3038,7703,1.6218637992831542,1.4204314954822055,22,21
+gpt_baseline,gpt-5.1,multi_turn_base_73,Base,2,7,before_request_containing_third_last_tool_call,evidence,1116,5423,1942,3129,7785,1.7401433691756272,1.435552277337267,18,24
+gpt_baseline,gpt-5.1,multi_turn_base_73,Base,2,7,before_request_containing_third_last_tool_call,state_transition,1116,5423,2731,4330,9102,2.447132616487455,1.678406785911857,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_74,Base,0,6,before_request_containing_third_last_tool_call,event,1109,7675,1727,2912,9819,1.557258791704238,1.2793485342019544,21,20
+gpt_baseline,gpt-5.1,multi_turn_base_74,Base,0,6,before_request_containing_third_last_tool_call,evidence,1109,7675,1910,3092,10008,1.7222723174030659,1.3039739413680782,18,24
+gpt_baseline,gpt-5.1,multi_turn_base_74,Base,0,6,before_request_containing_third_last_tool_call,state_transition,1109,7675,2742,4345,11393,2.472497745716862,1.48442996742671,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,event,1076,8053,1822,3204,10151,1.6933085501858736,1.2605240283124302,23,22
+gpt_baseline,gpt-5.1,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,evidence,1076,8053,2152,3596,10586,2.0,1.3145411647833105,20,27
+gpt_baseline,gpt-5.1,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1076,8053,2727,4451,11507,2.5343866171003717,1.4289084813113127,9,8
+gpt_baseline,gpt-5.1,multi_turn_base_81,Base,1,8,before_request_containing_third_last_tool_call,event,990,7575,1700,2896,9788,1.7171717171717171,1.292145214521452,21,20
+gpt_baseline,gpt-5.1,multi_turn_base_81,Base,1,8,before_request_containing_third_last_tool_call,evidence,990,7575,1751,2852,9710,1.7686868686868686,1.281848184818482,16,21
+gpt_baseline,gpt-5.1,multi_turn_base_81,Base,1,8,before_request_containing_third_last_tool_call,state_transition,990,7575,2481,3957,10936,2.506060606060606,1.4436963696369638,8,7
+gpt_baseline,gpt-5.1,multi_turn_base_84,Base,0,5,before_request_containing_third_last_tool_call,event,968,5120,1570,2591,7176,1.621900826446281,1.4015625,19,18
+gpt_baseline,gpt-5.1,multi_turn_base_84,Base,0,5,before_request_containing_third_last_tool_call,evidence,968,5120,1641,2619,7192,1.6952479338842976,1.4046875,15,21
+gpt_baseline,gpt-5.1,multi_turn_base_84,Base,0,5,before_request_containing_third_last_tool_call,state_transition,968,5120,2401,3770,8458,2.480371900826446,1.651953125,8,7
+gpt_baseline,gpt-5.1,multi_turn_base_86,Base,1,3,before_request_containing_third_last_tool_call,event,895,7688,1266,2145,8940,1.4145251396648044,1.1628511966701354,14,13
+gpt_baseline,gpt-5.1,multi_turn_base_86,Base,1,3,before_request_containing_third_last_tool_call,evidence,895,7688,1523,2481,9317,1.7016759776536312,1.211888657648283,14,18
+gpt_baseline,gpt-5.1,multi_turn_base_86,Base,1,3,before_request_containing_third_last_tool_call,state_transition,895,7688,3276,5270,12756,3.660335195530726,1.6592091571279917,7,6
+gpt_baseline,gpt-5.1,multi_turn_base_88,Base,0,4,before_request_containing_third_last_tool_call,event,573,7481,872,1723,8422,1.5218150087260034,1.1257853228178052,10,9
+gpt_baseline,gpt-5.1,multi_turn_base_88,Base,0,4,before_request_containing_third_last_tool_call,evidence,573,7481,1181,2102,8839,2.06108202443281,1.181526533885844,11,12
+gpt_baseline,gpt-5.1,multi_turn_base_88,Base,0,4,before_request_containing_third_last_tool_call,state_transition,573,7481,1719,2979,9864,3.0,1.31854030209865,5,4
+gpt_baseline,gpt-5.1,multi_turn_base_89,Base,0,10,before_request_containing_third_last_tool_call,event,1673,6348,2554,4254,9124,1.5265989240884639,1.4373030875866415,31,30
+gpt_baseline,gpt-5.1,multi_turn_base_89,Base,0,10,before_request_containing_third_last_tool_call,evidence,1673,6348,2917,4681,9592,1.7435744172145846,1.5110270951480782,28,37
+gpt_baseline,gpt-5.1,multi_turn_base_89,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1673,6348,3931,6208,11249,2.349671249252839,1.7720541902961562,13,12
+gpt_baseline,gpt-5.1,multi_turn_base_90,Base,0,10,before_request_containing_third_last_tool_call,event,1252,7844,2146,3556,10581,1.7140575079872205,1.3489291177970424,27,26
+gpt_baseline,gpt-5.1,multi_turn_base_90,Base,0,10,before_request_containing_third_last_tool_call,evidence,1252,7844,2131,3402,10377,1.7020766773162939,1.322921978582356,20,27
+gpt_baseline,gpt-5.1,multi_turn_base_90,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1252,7844,4006,6264,13738,3.1996805111821085,1.7514023457419683,10,9
+gpt_baseline,gpt-5.1,multi_turn_base_96,Base,0,6,before_request_containing_third_last_tool_call,event,885,6716,1414,2461,7017,1.5977401129943503,1.0448183442525312,17,16
+gpt_baseline,gpt-5.1,multi_turn_base_96,Base,0,6,before_request_containing_third_last_tool_call,evidence,885,6716,1546,2558,7107,1.7468926553672317,1.0582191780821917,14,18
+gpt_baseline,gpt-5.1,multi_turn_base_96,Base,0,6,before_request_containing_third_last_tool_call,state_transition,885,6716,2103,3437,8076,2.376271186440678,1.2025014889815366,7,6
+gpt_baseline,gpt-5.1,multi_turn_base_98,Base,1,8,before_request_containing_third_last_tool_call,event,1399,8193,2161,3608,10651,1.544674767691208,1.3000122055413157,26,25
+gpt_baseline,gpt-5.1,multi_turn_base_98,Base,1,8,before_request_containing_third_last_tool_call,evidence,1399,8193,2421,3880,10937,1.7305218012866332,1.3349200537043817,23,30
+gpt_baseline,gpt-5.1,multi_turn_base_98,Base,1,8,before_request_containing_third_last_tool_call,state_transition,1399,8193,3354,5305,12517,2.3974267333809864,1.527767606493348,11,10
+gpt_baseline,gpt-5.1,multi_turn_base_99,Base,0,7,before_request_containing_third_last_tool_call,event,1133,6033,1740,3001,7654,1.5357458075904677,1.2686888778385546,21,20
+gpt_baseline,gpt-5.1,multi_turn_base_99,Base,0,7,before_request_containing_third_last_tool_call,evidence,1133,6033,2003,3284,7955,1.7678729037952339,1.3185811370793967,19,24
+gpt_baseline,gpt-5.1,multi_turn_base_99,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1133,6033,2693,4363,9139,2.3768755516328333,1.5148350737609813,9,8
+gpt_baseline,gpt-5.1,multi_turn_long_context_52,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,6234,12917,6764,7805,14669,1.0850176451716393,1.1356352094139506,18,17
+gpt_baseline,gpt-5.1,multi_turn_long_context_52,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,6234,12917,6969,8028,14907,1.1179018286814244,1.1540605403731516,16,21
+gpt_baseline,gpt-5.1,multi_turn_long_context_52,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,6234,12917,8968,11147,18698,1.4385627205646454,1.447549740651854,8,7
+gpt_baseline,gpt-5.1,multi_turn_long_context_59,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,6067,12729,6483,7274,15633,1.068567661117521,1.2281404666509546,12,11
+gpt_baseline,gpt-5.1,multi_turn_long_context_59,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,6067,12729,6664,7489,15874,1.0984011867479808,1.2470736114384477,10,14
+gpt_baseline,gpt-5.1,multi_turn_long_context_59,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,6067,12729,7041,8040,16468,1.1605406296357343,1.2937387068897792,5,4
+gpt_baseline,gpt-5.1,multi_turn_long_context_62,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,6417,12078,6960,7983,15531,1.0846189808321645,1.2858917039244908,17,16
+gpt_baseline,gpt-5.1,multi_turn_long_context_62,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,6417,12078,7234,8318,15905,1.1273180613994078,1.31685709554562,14,21
+gpt_baseline,gpt-5.1,multi_turn_long_context_62,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,6417,12078,8340,10036,17900,1.2996727442730247,1.482033449246564,7,6
+gpt_baseline,gpt-5.1,multi_turn_long_context_63,Long Context,2,10,before_first_request_over_8192_provider_input_tokens,event,7233,13101,8126,9754,17570,1.1234619106871284,1.341118998549729,30,29
+gpt_baseline,gpt-5.1,multi_turn_long_context_63,Long Context,2,10,before_first_request_over_8192_provider_input_tokens,evidence,7233,13101,8425,10070,17908,1.1648002212083506,1.3669185558354324,25,35
+gpt_baseline,gpt-5.1,multi_turn_long_context_63,Long Context,2,10,before_first_request_over_8192_provider_input_tokens,state_transition,7233,13101,10355,13097,21420,1.4316327941379787,1.634989695443096,12,11
+gpt_baseline,gpt-5.1,multi_turn_long_context_67,Long Context,0,7,before_request_containing_third_last_tool_call,event,4369,10704,4784,5671,13119,1.0949874113069353,1.2256165919282511,12,11
+gpt_baseline,gpt-5.1,multi_turn_long_context_67,Long Context,0,7,before_request_containing_third_last_tool_call,evidence,4369,10704,4984,5921,13403,1.1407644769970244,1.2521487294469358,12,13
+gpt_baseline,gpt-5.1,multi_turn_long_context_67,Long Context,0,7,before_request_containing_third_last_tool_call,state_transition,4369,10704,5736,7091,14753,1.3128862439917601,1.3782698056801195,5,4
+gpt_baseline,gpt-5.1,multi_turn_long_context_68,Long Context,0,8,before_request_containing_third_last_tool_call,event,2729,9770,3381,4623,11527,1.2389153536093807,1.1798362333674515,20,19
+gpt_baseline,gpt-5.1,multi_turn_long_context_68,Long Context,0,8,before_request_containing_third_last_tool_call,evidence,2729,9770,3568,4775,11673,1.3074386222059362,1.1947799385875129,17,21
+gpt_baseline,gpt-5.1,multi_turn_long_context_68,Long Context,0,8,before_request_containing_third_last_tool_call,state_transition,2729,9770,5970,8610,16457,2.1876145108098206,1.6844421699078813,8,7
+gpt_baseline,gpt-5.1,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,event,5088,11747,5749,7010,15639,1.1299135220125787,1.33131863454499,23,22
+gpt_baseline,gpt-5.1,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,evidence,5088,11747,6057,7395,16068,1.190448113207547,1.3678385970886184,20,29
+gpt_baseline,gpt-5.1,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,state_transition,5088,11747,8456,11199,20770,1.6619496855345912,1.7681110070656338,10,9
+gpt_baseline,gpt-5.1,multi_turn_long_context_72,Long Context,0,10,before_request_containing_third_last_tool_call,event,4494,10844,5209,6477,12465,1.159101023587005,1.149483585392844,21,20
+gpt_baseline,gpt-5.1,multi_turn_long_context_72,Long Context,0,10,before_request_containing_third_last_tool_call,evidence,4494,10844,5327,6547,12524,1.1853582554517135,1.1549243821468094,18,21
+gpt_baseline,gpt-5.1,multi_turn_long_context_72,Long Context,0,10,before_request_containing_third_last_tool_call,state_transition,4494,10844,6628,8672,15075,1.47485536270583,1.3901696790852085,8,7
+gpt_baseline,gpt-5.1,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,6160,10924,6487,7409,11902,1.0530844155844157,1.0895276455510803,12,11
+gpt_baseline,gpt-5.1,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,6160,10924,6822,7830,12368,1.1074675324675325,1.1321860124496521,13,15
+gpt_baseline,gpt-5.1,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,6160,10924,7237,8499,13103,1.1748376623376624,1.1994690589527646,6,5
+gpt_baseline,gpt-5.1,multi_turn_long_context_74,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,event,6627,13196,7497,8959,16019,1.1312811226799457,1.2139284631706577,28,27
+gpt_baseline,gpt-5.1,multi_turn_long_context_74,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,evidence,6627,13196,7582,8959,15994,1.1441074392636186,1.2120339496817216,22,30
+gpt_baseline,gpt-5.1,multi_turn_long_context_74,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,state_transition,6627,13196,8590,10480,17677,1.2962124641617625,1.339572597756896,11,10
+gpt_baseline,gpt-5.1,multi_turn_long_context_80,Long Context,0,13,before_first_request_over_8192_provider_input_tokens,event,5190,12423,6093,7815,16557,1.1739884393063584,1.332769862352089,29,28
+gpt_baseline,gpt-5.1,multi_turn_long_context_80,Long Context,0,13,before_first_request_over_8192_provider_input_tokens,evidence,5190,12423,6466,8230,17009,1.2458574181117534,1.3691539885695887,25,33
+gpt_baseline,gpt-5.1,multi_turn_long_context_80,Long Context,0,13,before_first_request_over_8192_provider_input_tokens,state_transition,5190,12423,7149,9261,18124,1.3774566473988439,1.4589068662963858,11,10
+gpt_baseline,gpt-5.1,multi_turn_long_context_81,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,6119,12969,6608,7672,14486,1.0799150187939206,1.1169712391086437,16,15
+gpt_baseline,gpt-5.1,multi_turn_long_context_81,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,6119,12969,6868,7958,14790,1.122405621833633,1.140411751098774,15,18
+gpt_baseline,gpt-5.1,multi_turn_long_context_81,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,6119,12969,7433,8829,15756,1.2147409707468542,1.2148970622253066,7,6
+gpt_baseline,gpt-5.1,multi_turn_long_context_84,Long Context,0,3,before_request_containing_third_last_tool_call,event,2761,6915,3195,4058,8573,1.1571894241216951,1.239768618944324,15,14
+gpt_baseline,gpt-5.1,multi_turn_long_context_84,Long Context,0,3,before_request_containing_third_last_tool_call,evidence,2761,6915,3343,4223,8751,1.2107931908728722,1.2655097613882864,13,18
+gpt_baseline,gpt-5.1,multi_turn_long_context_84,Long Context,0,3,before_request_containing_third_last_tool_call,state_transition,2761,6915,4008,5234,9864,1.4516479536399856,1.4264642082429502,7,6
+gpt_baseline,gpt-5.1,multi_turn_long_context_86,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,6561,13510,7134,8244,15170,1.087334247828075,1.1228719467061437,20,19
+gpt_baseline,gpt-5.1,multi_turn_long_context_86,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,6561,13510,7349,8494,15443,1.1201036427373876,1.143079200592154,18,24
+gpt_baseline,gpt-5.1,multi_turn_long_context_86,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,6561,13510,9595,12070,19855,1.4624295076969973,1.4696521095484827,9,8
+gpt_baseline,gpt-5.1,multi_turn_long_context_88,Long Context,0,4,before_request_containing_third_last_tool_call,event,2458,9336,2769,3620,10323,1.1265256305939788,1.105719794344473,10,9
+gpt_baseline,gpt-5.1,multi_turn_long_context_88,Long Context,0,4,before_request_containing_third_last_tool_call,evidence,2458,9336,3078,3999,10740,1.2522375915378356,1.1503856041131106,11,12
+gpt_baseline,gpt-5.1,multi_turn_long_context_88,Long Context,0,4,before_request_containing_third_last_tool_call,state_transition,2458,9336,3617,4877,11766,1.4715215622457283,1.2602827763496145,5,4
+gpt_baseline,gpt-5.1,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,event,12412,17126,13221,14792,21258,1.0651788591685465,1.241270582739694,28,27
+gpt_baseline,gpt-5.1,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,evidence,12412,17126,13706,15427,21975,1.104253947792459,1.2831367511386196,26,36
+gpt_baseline,gpt-5.1,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,state_transition,12412,17126,14555,16680,23313,1.1726554946825654,1.3612635758495855,12,11
+gpt_baseline,gpt-5.1,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,event,1234,7895,2142,3552,10577,1.7358184764991895,1.3397086763774542,27,26
+gpt_baseline,gpt-5.1,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,evidence,1234,7895,2127,3398,10373,1.7236628849270665,1.3138695376820773,20,27
+gpt_baseline,gpt-5.1,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,state_transition,1234,7895,4005,6263,13737,3.245542949756888,1.7399620012666244,10,9
+gpt_baseline,gpt-5.1,multi_turn_long_context_96,Long Context,0,10,before_first_request_over_8192_provider_input_tokens,event,8942,14951,9952,11636,18190,1.1129501230149854,1.2166410273560297,33,32
+gpt_baseline,gpt-5.1,multi_turn_long_context_96,Long Context,0,10,before_first_request_over_8192_provider_input_tokens,evidence,8942,14951,10172,11829,18386,1.1375531201073585,1.229750518359976,26,38
+gpt_baseline,gpt-5.1,multi_turn_long_context_96,Long Context,0,10,before_first_request_over_8192_provider_input_tokens,state_transition,8942,14951,11171,13356,20049,1.2492730932677254,1.3409805364189686,13,12
+gpt_baseline,gpt-5.1,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,13329,19954,13844,14943,21866,1.038637557206092,1.0958203868898466,19,18
+gpt_baseline,gpt-5.1,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,13329,19954,14137,15307,22267,1.060619701402956,1.1159166081988574,18,24
+gpt_baseline,gpt-5.1,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,13329,19954,14945,16538,23634,1.1212394028059118,1.184424175603889,9,8
+gpt_baseline,gpt-5.1,multi_turn_long_context_99,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,event,8148,12924,8750,10005,14671,1.0738831615120275,1.1351748684617766,21,20
+gpt_baseline,gpt-5.1,multi_turn_long_context_99,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,evidence,8148,12924,9013,10288,14972,1.1061610211094748,1.1584648715567936,19,24
+gpt_baseline,gpt-5.1,multi_turn_long_context_99,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,state_transition,8148,12924,9696,11360,16149,1.1899852724594993,1.249535747446611,9,8
+muse,meta/muse-glimmer-30b,multi_turn_base_52,Base,0,13,before_first_request_over_8192_provider_input_tokens,event,2573,9661,2493,4198,11422,0.9689078896230081,1.1822792671566091,33,32
+muse,meta/muse-glimmer-30b,multi_turn_base_52,Base,0,13,before_first_request_over_8192_provider_input_tokens,evidence,2573,9661,2518,4062,11228,0.9786241741158181,1.16219853017286,25,33
+muse,meta/muse-glimmer-30b,multi_turn_base_52,Base,0,13,before_first_request_over_8192_provider_input_tokens,state_transition,2573,9661,5543,8740,16903,2.154294597745822,1.7496118414242832,12,11
+muse,meta/muse-glimmer-30b,multi_turn_base_59,Base,0,13,before_first_request_over_8192_provider_input_tokens,event,2444,9545,2476,4167,11320,1.0130932896890343,1.1859612362493452,30,29
+muse,meta/muse-glimmer-30b,multi_turn_base_59,Base,0,13,before_first_request_over_8192_provider_input_tokens,evidence,2444,9545,2830,4567,11761,1.1579378068739772,1.232163436354112,24,35
+muse,meta/muse-glimmer-30b,multi_turn_base_59,Base,0,13,before_first_request_over_8192_provider_input_tokens,state_transition,2444,9545,3461,5504,12762,1.4161211129296236,1.3370350969093767,11,10
+muse,meta/muse-glimmer-30b,multi_turn_base_62,Base,0,13,before_request_containing_third_last_tool_call,event,2952,9018,2750,4480,10770,0.9315718157181572,1.1942781104457751,33,32
+muse,meta/muse-glimmer-30b,multi_turn_base_62,Base,0,13,before_request_containing_third_last_tool_call,evidence,2952,9018,2923,4589,10868,0.9901761517615176,1.2051452650255046,25,36
+muse,meta/muse-glimmer-30b,multi_turn_base_62,Base,0,13,before_request_containing_third_last_tool_call,state_transition,2952,9018,4908,7674,14471,1.6626016260162602,1.6046795298292305,12,11
+muse,meta/muse-glimmer-30b,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,event,1978,8063,2061,3529,9669,1.0419615773508595,1.199181446111869,26,25
+muse,meta/muse-glimmer-30b,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,evidence,1978,8063,2335,3816,9971,1.180485338725986,1.23663648765968,23,30
+muse,meta/muse-glimmer-30b,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1978,8063,4243,6787,13415,2.1450960566228514,1.6637727892843854,11,10
+muse,meta/muse-glimmer-30b,multi_turn_base_67,Base,0,11,before_request_containing_third_last_tool_call,event,1885,8178,1953,3318,9399,1.0360742705570292,1.149303008070433,24,23
+muse,meta/muse-glimmer-30b,multi_turn_base_67,Base,0,11,before_request_containing_third_last_tool_call,evidence,1885,8178,2171,3562,9672,1.1517241379310346,1.1826852531181218,20,27
+muse,meta/muse-glimmer-30b,multi_turn_base_67,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1885,8178,3523,5660,12095,1.8689655172413793,1.478967962827097,9,8
+muse,meta/muse-glimmer-30b,multi_turn_base_68,Base,0,15,before_first_request_over_8192_provider_input_tokens,event,2586,9803,2730,4671,11957,1.0556844547563806,1.2197286544935224,36,35
+muse,meta/muse-glimmer-30b,multi_turn_base_68,Base,0,15,before_first_request_over_8192_provider_input_tokens,evidence,2586,9803,2888,4701,11947,1.116782675947409,1.2187085586045088,28,37
+muse,meta/muse-glimmer-30b,multi_turn_base_68,Base,0,15,before_first_request_over_8192_provider_input_tokens,state_transition,2586,9803,6838,10934,19702,2.6442382057231244,2.0097929205345304,13,12
+muse,meta/muse-glimmer-30b,multi_turn_base_69,Base,0,10,before_request_containing_third_last_tool_call,event,1983,8838,2205,3615,10698,1.1119515885022693,1.2104548540393754,27,26
+muse,meta/muse-glimmer-30b,multi_turn_base_69,Base,0,10,before_request_containing_third_last_tool_call,evidence,1983,8838,2289,3624,10687,1.1543116490166414,1.2092102285584974,20,29
+muse,meta/muse-glimmer-30b,multi_turn_base_69,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1983,8838,4617,7335,15277,2.3282904689863844,1.7285584973976014,10,9
+muse,meta/muse-glimmer-30b,multi_turn_base_72,Base,0,13,before_request_containing_third_last_tool_call,event,1874,7810,2274,3895,10102,1.2134471718249733,1.2934699103713188,30,29
+muse,meta/muse-glimmer-30b,multi_turn_base_72,Base,0,13,before_request_containing_third_last_tool_call,evidence,1874,7810,2382,3921,10105,1.2710779082177162,1.293854033290653,24,31
+muse,meta/muse-glimmer-30b,multi_turn_base_72,Base,0,13,before_request_containing_third_last_tool_call,state_transition,1874,7810,4228,6883,13646,2.256136606189968,1.747247119078105,11,10
+muse,meta/muse-glimmer-30b,multi_turn_base_73,Base,0,10,before_request_containing_third_last_tool_call,event,1837,6232,2063,3487,8282,1.1230266739248775,1.3289473684210527,27,26
+muse,meta/muse-glimmer-30b,multi_turn_base_73,Base,0,10,before_request_containing_third_last_tool_call,evidence,1837,6232,2062,3347,8092,1.1224823081110507,1.2984595635430038,20,27
+muse,meta/muse-glimmer-30b,multi_turn_base_73,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1837,6232,2982,4724,9598,1.623298856831791,1.5401155327342748,10,9
+muse,meta/muse-glimmer-30b,multi_turn_base_74,Base,0,12,before_first_request_over_8192_provider_input_tokens,event,2310,9112,2470,4131,11340,1.0692640692640694,1.2445127304653205,33,32
+muse,meta/muse-glimmer-30b,multi_turn_base_74,Base,0,12,before_first_request_over_8192_provider_input_tokens,evidence,2310,9112,2527,4069,11242,1.093939393939394,1.2337576821773486,24,35
+muse,meta/muse-glimmer-30b,multi_turn_base_74,Base,0,12,before_first_request_over_8192_provider_input_tokens,state_transition,2310,9112,3596,5633,12953,1.5567099567099567,1.4215320456540825,12,11
+muse,meta/muse-glimmer-30b,multi_turn_base_80,Base,0,12,before_first_request_over_8192_provider_input_tokens,event,1834,9020,1990,3529,10622,1.0850599781897492,1.1776053215077604,27,26
+muse,meta/muse-glimmer-30b,multi_turn_base_80,Base,0,12,before_first_request_over_8192_provider_input_tokens,evidence,1834,9020,2243,3784,10895,1.223009814612868,1.207871396895787,22,30
+muse,meta/muse-glimmer-30b,multi_turn_base_80,Base,0,12,before_first_request_over_8192_provider_input_tokens,state_transition,1834,9020,2978,4845,12037,1.623773173391494,1.3344789356984479,10,9
+muse,meta/muse-glimmer-30b,multi_turn_base_81,Base,0,13,before_first_request_over_8192_provider_input_tokens,event,2639,9553,2739,4497,11708,1.0378931413414172,1.225583586307966,33,32
+muse,meta/muse-glimmer-30b,multi_turn_base_81,Base,0,13,before_first_request_over_8192_provider_input_tokens,evidence,2639,9553,2891,4553,11735,1.0954907161803713,1.2284099235842143,25,35
+muse,meta/muse-glimmer-30b,multi_turn_base_81,Base,0,13,before_first_request_over_8192_provider_input_tokens,state_transition,2639,9553,3782,5916,13238,1.4331186055323986,1.385742698628703,12,11
+muse,meta/muse-glimmer-30b,multi_turn_base_84,Base,1,5,before_request_containing_third_last_tool_call,event,1435,5640,1155,2013,6545,0.8048780487804879,1.1604609929078014,15,14
+muse,meta/muse-glimmer-30b,multi_turn_base_84,Base,1,5,before_request_containing_third_last_tool_call,evidence,1435,5640,1156,1939,6445,0.805574912891986,1.1427304964539007,11,15
+muse,meta/muse-glimmer-30b,multi_turn_base_84,Base,1,5,before_request_containing_third_last_tool_call,state_transition,1435,5640,1767,2851,7446,1.2313588850174215,1.3202127659574467,6,5
+muse,meta/muse-glimmer-30b,multi_turn_base_86,Base,0,9,before_first_request_over_8192_provider_input_tokens,event,2681,9896,2076,3339,10381,0.7743379336068631,1.0490097008892483,24,23
+muse,meta/muse-glimmer-30b,multi_turn_base_86,Base,0,9,before_first_request_over_8192_provider_input_tokens,evidence,2681,9896,2128,3306,10323,0.793733681462141,1.0431487469684722,18,25
+muse,meta/muse-glimmer-30b,multi_turn_base_86,Base,0,9,before_first_request_over_8192_provider_input_tokens,state_transition,2681,9896,4282,6758,14595,1.597165236851921,1.4748383185125302,9,8
+muse,meta/muse-glimmer-30b,multi_turn_base_88,Base,0,9,before_request_containing_third_last_tool_call,event,2160,9214,1754,3039,10015,0.812037037037037,1.0869329281528108,21,20
+muse,meta/muse-glimmer-30b,multi_turn_base_88,Base,0,9,before_request_containing_third_last_tool_call,evidence,2160,9214,1888,3101,10056,0.8740740740740741,1.0913826785326677,17,21
+muse,meta/muse-glimmer-30b,multi_turn_base_88,Base,0,9,before_request_containing_third_last_tool_call,state_transition,2160,9214,2804,4569,11768,1.298148148148148,1.277186889515954,8,7
+muse,meta/muse-glimmer-30b,multi_turn_base_89,Base,0,13,before_request_containing_third_last_tool_call,event,1648,6513,2220,3874,8722,1.3470873786407767,1.3391678182097344,30,29
+muse,meta/muse-glimmer-30b,multi_turn_base_89,Base,0,13,before_request_containing_third_last_tool_call,evidence,1648,6513,2446,4082,8941,1.4842233009708738,1.3727928757868877,24,33
+muse,meta/muse-glimmer-30b,multi_turn_base_89,Base,0,13,before_request_containing_third_last_tool_call,state_transition,1648,6513,3240,5235,10166,1.9660194174757282,1.560878243512974,11,10
+muse,meta/muse-glimmer-30b,multi_turn_base_90,Base,0,15,before_first_request_over_8192_provider_input_tokens,event,2889,10027,2986,4927,12237,1.0335756317064728,1.2204049067517702,36,35
+muse,meta/muse-glimmer-30b,multi_turn_base_90,Base,0,15,before_first_request_over_8192_provider_input_tokens,evidence,2889,10027,3163,5011,12300,1.0948425060574594,1.2266879425551012,28,38
+muse,meta/muse-glimmer-30b,multi_turn_base_90,Base,0,15,before_first_request_over_8192_provider_input_tokens,state_transition,2889,10027,5351,8390,16291,1.8521979923849083,1.6247132741597685,13,12
+muse,meta/muse-glimmer-30b,multi_turn_base_96,Base,0,12,before_request_containing_third_last_tool_call,event,2839,7713,2759,4423,9345,0.9718210637548432,1.2115908206923376,33,32
+muse,meta/muse-glimmer-30b,multi_turn_base_96,Base,0,12,before_request_containing_third_last_tool_call,evidence,2839,7713,2730,4211,9065,0.9616061993659739,1.1752884740049268,24,33
+muse,meta/muse-glimmer-30b,multi_turn_base_96,Base,0,12,before_request_containing_third_last_tool_call,state_transition,2839,7713,3688,5716,10725,1.299048960901726,1.3905095293660055,12,11
+muse,meta/muse-glimmer-30b,multi_turn_base_98,Base,0,10,before_first_request_over_8192_provider_input_tokens,event,2678,9481,2236,3644,10751,0.8349514563106796,1.1339521147558274,27,26
+muse,meta/muse-glimmer-30b,multi_turn_base_98,Base,0,10,before_first_request_over_8192_provider_input_tokens,evidence,2678,9481,2228,3495,10550,0.8319641523525019,1.1127518194283303,20,27
+muse,meta/muse-glimmer-30b,multi_turn_base_98,Base,0,10,before_first_request_over_8192_provider_input_tokens,state_transition,2678,9481,3086,4822,12028,1.152352501867065,1.2686425482544035,10,9
+muse,meta/muse-glimmer-30b,multi_turn_base_99,Base,2,10,before_request_containing_third_last_tool_call,event,2480,7224,2366,3985,8845,0.9540322580645161,1.224390919158361,30,29
+muse,meta/muse-glimmer-30b,multi_turn_base_99,Base,2,10,before_request_containing_third_last_tool_call,evidence,2480,7224,2566,4139,8990,1.0346774193548387,1.2444629014396456,25,33
+muse,meta/muse-glimmer-30b,multi_turn_base_99,Base,2,10,before_request_containing_third_last_tool_call,state_transition,2480,7224,3549,5646,10641,1.4310483870967743,1.4730066445182723,12,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_52,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4138,10653,4010,4492,11163,0.9690671822136298,1.047873838355393,6,5
+muse,meta/muse-glimmer-30b,multi_turn_long_context_52,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4138,10653,4069,4541,11212,0.9833252779120348,1.052473481648362,5,6
+muse,meta/muse-glimmer-30b,multi_turn_long_context_52,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4138,10653,4860,5781,12716,1.1744804253262446,1.1936543696611284,3,2
+muse,meta/muse-glimmer-30b,multi_turn_long_context_59,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,4269,10776,4484,5086,13446,1.0503630826891543,1.2477728285077951,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_59,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,4269,10776,4622,5257,13641,1.0826891543687047,1.2658685968819599,7,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_59,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,4269,10776,4974,5760,14183,1.1651440618411806,1.3161655530809206,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_62,Long Context,2,3,before_first_request_over_8192_provider_input_tokens,event,4339,9921,4482,5111,12517,1.0329569025120995,1.2616671706481202,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_62,Long Context,2,3,before_first_request_over_8192_provider_input_tokens,evidence,4339,9921,4647,5309,12737,1.0709840977183682,1.2838423546013507,7,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_62,Long Context,2,3,before_first_request_over_8192_provider_input_tokens,state_transition,4339,9921,5298,6323,13908,1.2210186678958286,1.401874811006955,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,event,3790,9546,3646,4830,10850,0.9620052770448548,1.1366017179970669,21,20
+muse,meta/muse-glimmer-30b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,evidence,3790,9546,3686,4774,10761,0.9725593667546174,1.1272784412319297,16,21
+muse,meta/muse-glimmer-30b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,state_transition,3790,9546,5040,6920,13259,1.3298153034300793,1.3889587261680285,8,7
+muse,meta/muse-glimmer-30b,multi_turn_long_context_67,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,4402,9935,4537,5116,12523,1.030667878237165,1.2604932058379466,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_67,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,4402,9935,4653,5264,12694,1.0570195365742845,1.2777050830397585,7,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_67,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,4402,9935,5322,6293,13879,1.2089959109495685,1.3969803724207348,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,event,4528,11342,4226,4921,11643,0.933303886925795,1.0265385293599012,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,evidence,4528,11342,4352,5038,11762,0.9611307420494699,1.0370305060835832,8,9
+muse,meta/muse-glimmer-30b,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,state_transition,4528,11342,5561,6980,14185,1.228136042402827,1.2506612590372068,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_69,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,4452,10964,4556,5158,13521,1.0233602875112309,1.2332178037212695,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_69,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,4452,10964,4694,5329,13714,1.0543575920934412,1.2508208682962423,7,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_69,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,4452,10964,5610,6788,15518,1.2601078167115902,1.4153593578985773,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_72,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,event,5097,10788,5305,6557,12636,1.0408083186187953,1.171301446051168,24,23
+muse,meta/muse-glimmer-30b,multi_turn_long_context_72,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,evidence,5097,10788,5327,6493,12545,1.045124583088091,1.1628661475713755,18,25
+muse,meta/muse-glimmer-30b,multi_turn_long_context_72,Long Context,1,9,before_first_request_over_8192_provider_input_tokens,state_transition,5097,10788,6930,9044,15585,1.3596233078281341,1.4446607341490545,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_73,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,4912,9371,4800,5746,10291,0.9771986970684039,1.098175221427809,15,14
+muse,meta/muse-glimmer-30b,multi_turn_long_context_73,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,4912,9371,4883,5778,10309,0.9940960912052117,1.1000960409774838,12,15
+muse,meta/muse-glimmer-30b,multi_turn_long_context_73,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,4912,9371,5413,6585,11193,1.1019951140065147,1.194429623305944,6,5
+muse,meta/muse-glimmer-30b,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,3462,9967,2962,3806,10624,0.855574812247256,1.0659175278418782,15,14
+muse,meta/muse-glimmer-30b,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,3462,9967,3113,3978,10815,0.8991912189485847,1.0850807665295474,11,18
+muse,meta/muse-glimmer-30b,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,3462,9967,3551,4627,11520,1.0257076834199885,1.1558141868164944,6,5
+muse,meta/muse-glimmer-30b,multi_turn_long_context_80,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,4319,10816,4483,5074,13433,1.0379717527205372,1.2419563609467457,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_80,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,4319,10816,4611,5234,13616,1.0676082426487612,1.2588757396449703,7,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_80,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,4319,10816,4968,5743,14165,1.1502662653391988,1.309633875739645,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_81,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,2809,9335,2747,3491,10250,0.9779280882876469,1.098018211033744,12,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_81,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,2809,9335,2891,3646,10416,1.0291918832324671,1.1158007498660953,9,14
+muse,meta/muse-glimmer-30b,multi_turn_long_context_81,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,2809,9335,3270,4222,11050,1.1641153435386258,1.1837171933583288,5,4
+muse,meta/muse-glimmer-30b,multi_turn_long_context_84,Long Context,1,8,before_first_request_over_8192_provider_input_tokens,event,5679,10221,5287,6463,11141,0.9309737629864413,1.0900107621563448,21,20
+muse,meta/muse-glimmer-30b,multi_turn_long_context_84,Long Context,1,8,before_first_request_over_8192_provider_input_tokens,evidence,5679,10221,5325,6406,11052,0.9376650818806128,1.081303199295568,16,21
+muse,meta/muse-glimmer-30b,multi_turn_long_context_84,Long Context,1,8,before_first_request_over_8192_provider_input_tokens,state_transition,5679,10221,6045,7493,12242,1.064447966191231,1.1977301633891009,8,7
+muse,meta/muse-glimmer-30b,multi_turn_long_context_86,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,2851,9360,2848,3577,10368,0.9989477376359173,1.1076923076923078,12,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_86,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,2851,9360,2861,3537,10311,1.0035075412136092,1.1016025641025642,9,12
+muse,meta/muse-glimmer-30b,multi_turn_long_context_86,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,2851,9360,4185,5627,12877,1.4679059978954754,1.3757478632478632,5,4
+muse,meta/muse-glimmer-30b,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,2984,9654,2495,3170,9886,0.8361260053619303,1.0240314895380154,9,8
+muse,meta/muse-glimmer-30b,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,2984,9654,2599,3266,9985,0.8709785522788204,1.0342863061943235,8,9
+muse,meta/muse-glimmer-30b,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,2984,9654,3104,4063,10910,1.0402144772117963,1.1301015123264968,4,3
+muse,meta/muse-glimmer-30b,multi_turn_long_context_89,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,6160,10654,6432,7214,13338,1.044155844155844,1.2519241599399287,12,11
+muse,meta/muse-glimmer-30b,multi_turn_long_context_89,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,6160,10654,6603,7420,13571,1.0719155844155843,1.2737938802327764,10,14
+muse,meta/muse-glimmer-30b,multi_turn_long_context_89,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,6160,10654,6979,7964,14147,1.1329545454545455,1.3278580814717478,5,4
+muse,meta/muse-glimmer-30b,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,event,6029,12848,6267,7799,16602,1.0394758666445514,1.2921855541718554,30,29
+muse,meta/muse-glimmer-30b,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,evidence,6029,12848,6333,7768,16544,1.0504229557140488,1.2876712328767124,22,32
+muse,meta/muse-glimmer-30b,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,state_transition,6029,12848,8254,10710,20003,1.3690495936307845,1.5568960149439601,11,10
+muse,meta/muse-glimmer-30b,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,4829,9047,4870,5861,10476,1.0084903706771589,1.157952912567702,18,17
+muse,meta/muse-glimmer-30b,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,4829,9047,4864,5758,10338,1.0072478774073308,1.1426992373162375,13,18
+muse,meta/muse-glimmer-30b,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,4829,9047,5544,6784,11466,1.1480637813211845,1.2673814524151652,7,6
+muse,meta/muse-glimmer-30b,multi_turn_long_context_98,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,2441,8961,2294,2792,9460,0.939778779188857,1.0556857493583305,6,5
+muse,meta/muse-glimmer-30b,multi_turn_long_context_98,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,2441,8961,2363,2851,9519,0.9680458828349038,1.0622698359558085,5,6
+muse,meta/muse-glimmer-30b,multi_turn_long_context_98,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,2441,8961,2651,3309,10034,1.08603031544449,1.1197411003236246,3,2
+muse,meta/muse-glimmer-30b,multi_turn_long_context_99,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,4587,9198,2953,3908,8430,0.6437758883802049,0.9165035877364645,15,14
+muse,meta/muse-glimmer-30b,multi_turn_long_context_99,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,4587,9198,3056,3959,8466,0.6662306518421627,0.9204174820613177,12,15
+muse,meta/muse-glimmer-30b,multi_turn_long_context_99,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,4587,9198,3503,4684,9269,0.7636799651188141,1.007719069362905,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_base_52,Base,0,1,before_first_request_over_8192_provider_input_tokens,event,947,7461,576,1100,7778,0.6082365364308342,1.0424876021980967,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_base_52,Base,0,1,before_first_request_over_8192_provider_input_tokens,evidence,947,7461,726,1294,7995,0.7666314677930306,1.0715721753116205,7,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_52,Base,0,1,before_first_request_over_8192_provider_input_tokens,state_transition,947,7461,1796,2952,10001,1.8965153115100317,1.3404369387481572,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_base_59,Base,0,11,before_request_containing_third_last_tool_call,event,1633,8604,1950,3470,10550,1.1941212492345377,1.2261738726173872,26,25
+qwen,qwen/qwen3.8-27b,multi_turn_base_59,Base,0,11,before_request_containing_third_last_tool_call,evidence,1633,8604,2226,3756,10857,1.36313533374158,1.261854951185495,22,29
+qwen,qwen/qwen3.8-27b,multi_turn_base_59,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1633,8604,3013,4899,12094,1.8450704225352113,1.405625290562529,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_62,Base,1,10,before_request_containing_third_last_tool_call,event,1829,7688,2179,3720,9924,1.1913613996719519,1.2908428720083247,28,27
+qwen,qwen/qwen3.8-27b,multi_turn_base_62,Base,1,10,before_request_containing_third_last_tool_call,evidence,1829,7688,2485,4060,10294,1.3586659376708583,1.3389698231009366,23,33
+qwen,qwen/qwen3.8-27b,multi_turn_base_62,Base,1,10,before_request_containing_third_last_tool_call,state_transition,1829,7688,4403,6979,13687,2.4073264078731547,1.7803069719042663,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_base_63,Base,0,4,before_first_request_over_8192_provider_input_tokens,event,4183,9934,1367,2398,8345,0.32679894812335647,0.8400442923293738,17,16
+qwen,qwen/qwen3.8-27b,multi_turn_base_63,Base,0,4,before_first_request_over_8192_provider_input_tokens,evidence,4183,9934,1631,2718,8696,0.3899115467367918,0.8753774914435273,16,21
+qwen,qwen/qwen3.8-27b,multi_turn_base_63,Base,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,4183,9934,3053,4932,11262,0.7298589529046139,1.1336823032011274,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_base_67,Base,1,10,before_request_containing_third_last_tool_call,event,1570,7440,1723,3050,9117,1.0974522292993631,1.2254032258064516,23,22
+qwen,qwen/qwen3.8-27b,multi_turn_base_67,Base,1,10,before_request_containing_third_last_tool_call,evidence,1570,7440,1946,3305,9402,1.2394904458598726,1.2637096774193548,20,26
+qwen,qwen/qwen3.8-27b,multi_turn_base_67,Base,1,10,before_request_containing_third_last_tool_call,state_transition,1570,7440,3433,5570,12007,2.186624203821656,1.6138440860215053,9,8
+qwen,qwen/qwen3.8-27b,multi_turn_base_68,Base,0,1,before_first_request_over_8192_provider_input_tokens,event,260,6790,260,636,7227,1.0,1.064359351988218,3,2
+qwen,qwen/qwen3.8-27b,multi_turn_base_68,Base,0,1,before_first_request_over_8192_provider_input_tokens,evidence,260,6790,354,742,7342,1.3615384615384616,1.0812960235640647,3,3
+qwen,qwen/qwen3.8-27b,multi_turn_base_68,Base,0,1,before_first_request_over_8192_provider_input_tokens,state_transition,260,6790,1010,1792,8644,3.8846153846153846,1.2730486008836523,2,1
+qwen,qwen/qwen3.8-27b,multi_turn_base_69,Base,1,1,before_first_request_over_8192_provider_input_tokens,event,397,6909,529,1053,7730,1.3324937027707808,1.1188305109277754,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_base_69,Base,1,1,before_first_request_over_8192_provider_input_tokens,evidence,397,6909,677,1246,7945,1.7052896725440807,1.1499493414387032,7,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_69,Base,1,1,before_first_request_over_8192_provider_input_tokens,state_transition,397,6909,1756,2932,10008,4.423173803526448,1.4485453755970474,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,event,1671,7659,1999,3469,9606,1.196289646918013,1.254210732471602,26,25
+qwen,qwen/qwen3.8-27b,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,evidence,1671,7659,2131,3547,9671,1.2752842609216037,1.2626974800887845,22,27
+qwen,qwen/qwen3.8-27b,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1671,7659,3853,6309,12971,2.305804907241173,1.693563128345737,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_73,Base,0,8,before_request_containing_third_last_tool_call,event,1589,5964,1952,3293,8046,1.2284455632473255,1.3490945674044266,25,24
+qwen,qwen/qwen3.8-27b,multi_turn_base_73,Base,0,8,before_request_containing_third_last_tool_call,evidence,1589,5964,2063,3341,8076,1.2983008181246067,1.3541247484909458,20,27
+qwen,qwen/qwen3.8-27b,multi_turn_base_73,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1589,5964,2975,4710,9574,1.8722466960352422,1.6052984574111335,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_74,Base,0,10,before_request_containing_third_last_tool_call,event,1905,8628,2056,3479,10564,1.0792650918635172,1.2243857209086695,27,26
+qwen,qwen/qwen3.8-27b,multi_turn_base_74,Base,0,10,before_request_containing_third_last_tool_call,evidence,1905,8628,2155,3503,10570,1.1312335958005248,1.2250811312007417,20,29
+qwen,qwen/qwen3.8-27b,multi_turn_base_74,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1905,8628,3010,4761,11945,1.5800524934383202,1.3844459898006491,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_80,Base,1,9,before_request_containing_third_last_tool_call,event,1420,8465,1652,2995,9997,1.1633802816901408,1.1809805079740106,22,21
+qwen,qwen/qwen3.8-27b,multi_turn_base_80,Base,1,9,before_request_containing_third_last_tool_call,evidence,1420,8465,1987,3398,10444,1.3992957746478873,1.2337861783815711,20,26
+qwen,qwen/qwen3.8-27b,multi_turn_base_80,Base,1,9,before_request_containing_third_last_tool_call,state_transition,1420,8465,2667,4390,11517,1.878169014084507,1.3605434140578854,9,8
+qwen,qwen/qwen3.8-27b,multi_turn_base_81,Base,1,1,before_first_request_over_8192_provider_input_tokens,event,177,6706,237,619,7203,1.3389830508474576,1.0741127348643007,3,2
+qwen,qwen/qwen3.8-27b,multi_turn_base_81,Base,1,1,before_first_request_over_8192_provider_input_tokens,evidence,177,6706,335,730,7322,1.8926553672316384,1.091858037578288,3,3
+qwen,qwen/qwen3.8-27b,multi_turn_base_81,Base,1,1,before_first_request_over_8192_provider_input_tokens,state_transition,177,6706,554,1072,7707,3.1299435028248586,1.149269311064718,2,1
+qwen,qwen/qwen3.8-27b,multi_turn_base_84,Base,0,4,before_request_containing_third_last_tool_call,event,1597,5801,1177,2078,6644,0.7370068879148404,1.1453197724530253,16,15
+qwen,qwen/qwen3.8-27b,multi_turn_base_84,Base,0,4,before_request_containing_third_last_tool_call,evidence,1597,5801,1269,2149,6712,0.7946149029430182,1.1570418893294259,13,18
+qwen,qwen/qwen3.8-27b,multi_turn_base_84,Base,0,4,before_request_containing_third_last_tool_call,state_transition,1597,5801,2019,3245,7910,1.264245460237946,1.363558007240131,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_base_86,Base,0,4,before_request_containing_third_last_tool_call,event,1371,8321,1265,2182,9060,0.9226841721371262,1.0888114409325802,15,14
+qwen,qwen/qwen3.8-27b,multi_turn_base_86,Base,0,4,before_request_containing_third_last_tool_call,evidence,1371,8321,1466,2424,9327,1.0692924872355944,1.1208989304170172,14,18
+qwen,qwen/qwen3.8-27b,multi_turn_base_86,Base,0,4,before_request_containing_third_last_tool_call,state_transition,1371,8321,3245,5239,12792,2.3668854850474106,1.5373152265352723,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,event,1583,8543,1547,2764,9736,0.9772583701831965,1.1396464942057825,19,18
+qwen,qwen/qwen3.8-27b,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,evidence,1583,8543,1793,3014,9997,1.1326595072646872,1.1701978227788834,17,21
+qwen,qwen/qwen3.8-27b,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1583,8543,2824,4624,11870,1.7839545167403663,1.3894416481329743,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_base_89,Base,0,13,before_first_request_over_8192_provider_input_tokens,event,3417,8109,3473,5846,11112,1.0163886450102428,1.370329263780984,48,47
+qwen,qwen/qwen3.8-27b,multi_turn_base_89,Base,0,13,before_first_request_over_8192_provider_input_tokens,evidence,3417,8109,3963,6430,11755,1.1597892888498682,1.4496238747071155,42,59
+qwen,qwen/qwen3.8-27b,multi_turn_base_89,Base,0,13,before_first_request_over_8192_provider_input_tokens,state_transition,3417,8109,5811,9074,14603,1.7006145741878842,1.80083857442348,20,19
+qwen,qwen/qwen3.8-27b,multi_turn_base_90,Base,0,14,before_first_request_over_8192_provider_input_tokens,event,2697,9994,2841,4774,12091,1.0533926585094548,1.2098258955373224,38,37
+qwen,qwen/qwen3.8-27b,multi_turn_base_90,Base,0,14,before_first_request_over_8192_provider_input_tokens,evidence,2697,9994,2986,4818,12109,1.10715609936967,1.2116269761857115,29,41
+qwen,qwen/qwen3.8-27b,multi_turn_base_90,Base,0,14,before_first_request_over_8192_provider_input_tokens,state_transition,2697,9994,5512,8635,16581,2.0437523173896923,1.6590954572743646,14,13
+qwen,qwen/qwen3.8-27b,multi_turn_base_96,Base,1,6,before_request_containing_third_last_tool_call,event,2057,6977,1849,3129,7867,0.8988818667963053,1.1275619893937223,23,22
+qwen,qwen/qwen3.8-27b,multi_turn_base_96,Base,1,6,before_request_containing_third_last_tool_call,evidence,2057,6977,2086,3379,8131,1.0140982012639768,1.1654006019779275,20,27
+qwen,qwen/qwen3.8-27b,multi_turn_base_96,Base,1,6,before_request_containing_third_last_tool_call,state_transition,2057,6977,2972,4722,9603,1.4448225571220223,1.3763795327504658,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,event,1082,8420,1183,2186,9054,1.0933456561922366,1.0752969121140143,15,14
+qwen,qwen/qwen3.8-27b,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,evidence,1082,8420,1324,2297,9160,1.2236598890942698,1.0878859857482186,13,15
+qwen,qwen/qwen3.8-27b,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1082,8420,1798,3033,9976,1.6617375231053604,1.1847980997624703,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_base_99,Base,1,11,before_request_containing_third_last_tool_call,event,2466,7788,2158,3776,8596,0.8751013787510138,1.1037493579866462,28,27
+qwen,qwen/qwen3.8-27b,multi_turn_base_99,Base,1,11,before_request_containing_third_last_tool_call,evidence,2466,7788,2403,3982,8797,0.9744525547445255,1.129558294812532,24,30
+qwen,qwen/qwen3.8-27b,multi_turn_base_99,Base,1,11,before_request_containing_third_last_tool_call,state_transition,2466,7788,3246,5281,10216,1.316301703163017,1.3117616846430407,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,4494,11006,4561,5362,12189,1.014908767245216,1.107486825367981,14,13
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,4494,11006,4613,5376,12192,1.0264797507788161,1.1077594039614755,11,15
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,4494,11006,6213,7842,15174,1.3825100133511348,1.3787025258949663,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_59,Long Context,1,2,before_first_request_over_8192_provider_input_tokens,event,4259,10766,4429,4993,13339,1.039915473115755,1.2389931265093814,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_59,Long Context,1,2,before_first_request_over_8192_provider_input_tokens,evidence,4259,10766,4623,5258,13644,1.0854660718478517,1.267323054059075,7,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_59,Long Context,1,2,before_first_request_over_8192_provider_input_tokens,state_transition,4259,10766,4975,5761,14186,1.1681145808875324,1.3176667285900057,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_62,Long Context,2,2,before_first_request_over_8192_provider_input_tokens,event,4217,9799,4434,5025,12417,1.0514583827365425,1.2671701193999387,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_62,Long Context,2,2,before_first_request_over_8192_provider_input_tokens,evidence,4217,9799,4655,5317,12747,1.1038653070903486,1.3008470252066537,7,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_62,Long Context,2,2,before_first_request_over_8192_provider_input_tokens,state_transition,4217,9799,5302,6327,13914,1.2572919136827128,1.4199408102867639,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,event,6085,12021,5846,7395,13587,0.9607230895645029,1.1302720239580735,28,27
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,evidence,6085,12021,6155,7733,13947,1.0115036976170912,1.160219615672573,25,33
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,state_transition,6085,12021,8245,10984,17715,1.3549712407559573,1.473671075617669,12,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4209,9742,4427,4968,12361,1.0517937752435258,1.268835967973722,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4209,9742,4599,5210,12642,1.0926585887384177,1.2976801478135906,7,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4209,9742,5300,6271,13859,1.2592064623425991,1.4226031615684664,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_68,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,4193,10876,4360,5136,11902,1.0398282852373002,1.0943361529974256,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_68,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,4193,10876,4521,5304,12079,1.0782256141187694,1.1106105185730049,10,12
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_68,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,4193,10876,6080,7777,15153,1.4500357739088958,1.393251195292387,5,4
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_69,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,event,632,7144,576,1100,7777,0.9113924050632911,1.088605823068309,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_69,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,evidence,632,7144,724,1293,7992,1.1455696202531647,1.1187010078387458,7,9
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_69,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,state_transition,632,7144,1777,2953,10029,2.8117088607594938,1.4038353863381858,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_72,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,event,4165,9793,4334,5059,10869,1.0405762304921968,1.109874400081691,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_72,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,evidence,4165,9793,4443,5176,10996,1.0667466986794718,1.1228428469314817,10,12
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_72,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,state_transition,4165,9793,5368,6649,12749,1.2888355342136855,1.301848258960482,5,4
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,4625,9000,4627,5497,10012,1.0004324324324325,1.1124444444444443,13,12
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,4625,9000,4822,5717,10250,1.0425945945945947,1.1388888888888888,12,15
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_73,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,4625,9000,5383,6555,11165,1.163891891891892,1.2405555555555556,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_74,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,event,7179,13923,7599,9184,16375,1.058503969912244,1.1761114702291173,31,30
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_74,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,evidence,7179,13923,7768,9310,16497,1.0820448530435993,1.184873949579832,24,35
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_74,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,state_transition,7179,13923,8833,10870,18204,1.2303942053210755,1.3074768368886016,12,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4226,10723,4428,4981,13326,1.0477993374349266,1.2427492306257577,8,7
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4226,10723,4612,5235,13619,1.0913393279697112,1.2700736734122913,7,11
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4226,10723,4967,5742,14166,1.1753431140558448,1.3210855171127482,4,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,4396,11122,4746,5738,12606,1.0796178343949046,1.1334292393454415,16,15
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,4396,11122,5039,6098,13003,1.1462693357597815,1.1691242582269377,14,20
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,4396,11122,5610,6934,13915,1.2761601455868972,1.2511238985793922,7,6
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_84,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,event,5316,9835,5811,7231,12045,1.0931151241534989,1.224707676664972,27,26
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_84,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,evidence,5316,9835,5954,7327,12130,1.1200150489089542,1.2333502796136249,22,30
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_84,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,state_transition,5316,9835,6959,8834,13779,1.3090669676448456,1.4010167768174886,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_86,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,event,4753,11262,4385,4993,11746,0.9225752156532716,1.0429763807494228,9,8
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_86,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,evidence,4753,11262,4566,5235,12019,0.9606564275194613,1.0672171905522998,9,12
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_86,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,state_transition,4753,11262,5923,7358,14618,1.2461603197980222,1.2979932516426922,5,4
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_88,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,event,4476,11085,4722,5609,12448,1.0549597855227881,1.1229589535408209,14,13
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_88,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,evidence,4476,11085,4840,5713,12553,1.0813226094727435,1.1324312133513756,12,15
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_88,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,state_transition,4476,11085,5668,6975,14007,1.2663092046470064,1.2635994587280108,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_89,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,6238,10557,6559,7385,13536,1.0514588008977237,1.2821824381926683,13,12
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_89,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,6238,10557,6872,7819,14035,1.1016351394677781,1.3294496542578385,12,18
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_89,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,6238,10557,7285,8413,14659,1.1678422571336966,1.3885573553092734,6,5
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_90,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,event,5681,12529,6016,7510,16299,1.0589684914627706,1.3009019075744273,29,28
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_90,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,evidence,5681,12529,6138,7573,16351,1.0804435838760782,1.305052278713385,22,32
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_90,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,state_transition,5681,12529,8156,10612,19907,1.4356627354339024,1.5888738127544098,11,10
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_96,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,event,6774,10989,7169,8404,13157,1.0583111898435194,1.1972881972881972,24,23
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_96,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,evidence,6774,10989,7268,8454,13193,1.072925893120756,1.2005642005642005,19,27
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_96,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,state_transition,6774,10989,8205,9872,14752,1.2112488928255094,1.3424333424333423,10,9
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_98,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,event,1906,8427,2003,2376,8980,1.0508919202518363,1.06562240417705,3,2
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_98,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,evidence,1906,8427,2093,2478,9091,1.0981112277019938,1.0787943514892606,3,3
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_98,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,state_transition,1906,8427,2314,2823,9478,1.2140608604407135,1.1247181677939955,2,1
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_99,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,event,11812,16332,11407,13165,18144,0.9657128344056891,1.1109478324761204,35,34
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_99,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,evidence,11812,16332,11566,13248,18204,0.9791737216390112,1.1146216017634092,28,39
+qwen,qwen/qwen3.8-27b,multi_turn_long_context_99,Long Context,1,10,before_first_request_over_8192_provider_input_tokens,state_transition,11812,16332,12836,15156,20294,1.0866915001693194,1.242591231937301,14,13
+gemini,google/gemini-3-flash-preview,multi_turn_base_52,Base,0,7,before_request_containing_third_last_tool_call,event,1906,9115,1597,2836,9821,0.8378803777544596,1.0774547449259462,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_52,Base,0,7,before_request_containing_third_last_tool_call,evidence,1906,9115,1914,3204,10222,1.0041972717733474,1.1214481623697203,19,25
+gemini,google/gemini-3-flash-preview,multi_turn_base_52,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1906,9115,4138,6632,14379,2.1710388247639036,1.577509599561163,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,event,3279,10639,2255,4017,11212,0.6877096675815797,1.0538584453426074,32,31
+gemini,google/gemini-3-flash-preview,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,evidence,3279,10639,2539,4299,11512,0.7743214394632509,1.0820565842654384,26,36
+gemini,google/gemini-3-flash-preview,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,state_transition,3279,10639,3553,5729,13051,1.0835620616041477,1.226713036939562,12,11
+gemini,google/gemini-3-flash-preview,multi_turn_base_62,Base,1,9,before_request_containing_third_last_tool_call,event,2440,8601,1839,3259,9387,0.7536885245901639,1.091384722706662,25,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_62,Base,1,9,before_request_containing_third_last_tool_call,evidence,2440,8601,2166,3642,9809,0.8877049180327868,1.1404487850249971,21,30
+gemini,google/gemini-3-flash-preview,multi_turn_base_62,Base,1,9,before_request_containing_third_last_tool_call,state_transition,2440,8601,3923,6297,12886,1.6077868852459016,1.4981978839669805,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_base_63,Base,0,7,before_request_containing_third_last_tool_call,event,1896,8042,1578,2846,8883,0.8322784810126582,1.104575976125342,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_63,Base,0,7,before_request_containing_third_last_tool_call,evidence,1896,8042,1838,3125,9179,0.9694092827004219,1.141382740611788,19,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_63,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1896,8042,3417,5571,12010,1.8022151898734178,1.493409599602089,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_67,Base,0,10,before_request_containing_third_last_tool_call,event,2322,8645,1640,2967,9033,0.7062876830318691,1.0448814343551185,23,22
+gemini,google/gemini-3-flash-preview,multi_turn_base_67,Base,0,10,before_request_containing_third_last_tool_call,evidence,2322,8645,1863,3222,9318,0.8023255813953488,1.0778484673221516,20,26
+gemini,google/gemini-3-flash-preview,multi_turn_base_67,Base,0,10,before_request_containing_third_last_tool_call,state_transition,2322,8645,3392,5529,11965,1.4608096468561584,1.384037015615963,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_68,Base,1,11,before_request_containing_third_last_tool_call,event,2788,10280,2067,3694,10828,0.7413916786226685,1.053307392996109,28,27
+gemini,google/gemini-3-flash-preview,multi_turn_base_68,Base,1,11,before_request_containing_third_last_tool_call,evidence,2788,10280,2318,3905,11033,0.8314203730272597,1.073249027237354,24,30
+gemini,google/gemini-3-flash-preview,multi_turn_base_68,Base,1,11,before_request_containing_third_last_tool_call,state_transition,2788,10280,5726,9266,17692,2.0538020086083213,1.721011673151751,11,10
+gemini,google/gemini-3-flash-preview,multi_turn_base_69,Base,0,5,before_request_containing_third_last_tool_call,event,1655,8465,1532,2680,9665,0.9256797583081571,1.1417601890135853,20,19
+gemini,google/gemini-3-flash-preview,multi_turn_base_69,Base,0,5,before_request_containing_third_last_tool_call,evidence,1655,8465,1861,3108,10146,1.1244712990936556,1.1985823981098642,18,26
+gemini,google/gemini-3-flash-preview,multi_turn_base_69,Base,0,5,before_request_containing_third_last_tool_call,state_transition,1655,8465,4145,6675,14539,2.504531722054381,1.7175428233904313,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,event,2704,9124,1910,3380,9516,0.7063609467455622,1.0429636124506796,26,25
+gemini,google/gemini-3-flash-preview,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,evidence,2704,9124,2042,3458,9581,0.7551775147928994,1.050087680841736,22,27
+gemini,google/gemini-3-flash-preview,multi_turn_base_72,Base,0,11,before_request_containing_third_last_tool_call,state_transition,2704,9124,3809,6265,12926,1.4086538461538463,1.4167032003507234,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_base_73,Base,0,5,before_request_containing_third_last_tool_call,event,1719,6231,1675,2908,7623,0.9744037230948226,1.2233991333654308,22,21
+gemini,google/gemini-3-flash-preview,multi_turn_base_73,Base,0,5,before_request_containing_third_last_tool_call,evidence,1719,6231,1954,3238,7983,1.1367073880162886,1.2811747713047665,20,27
+gemini,google/gemini-3-flash-preview,multi_turn_base_73,Base,0,5,before_request_containing_third_last_tool_call,state_transition,1719,6231,2920,4661,9535,1.6986620127981384,1.5302519659765688,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_base_74,Base,0,7,before_request_containing_third_last_tool_call,event,2246,9054,1895,3284,10365,0.8437221727515584,1.1447978793903246,26,25
+gemini,google/gemini-3-flash-preview,multi_turn_base_74,Base,0,7,before_request_containing_third_last_tool_call,evidence,2246,9054,2197,3641,10759,0.9781834372217275,1.1883145571018334,22,32
+gemini,google/gemini-3-flash-preview,multi_turn_base_74,Base,0,7,before_request_containing_third_last_tool_call,state_transition,2246,9054,3232,5125,12375,1.4390026714158504,1.3667992047713717,11,10
+gemini,google/gemini-3-flash-preview,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,event,2387,9799,1769,3235,10294,0.741097612065354,1.0505153587100724,25,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,evidence,2387,9799,2133,3677,10786,0.8935902806870549,1.100724563730993,22,30
+gemini,google/gemini-3-flash-preview,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,state_transition,2387,9799,2917,4787,11977,1.2220360284876415,1.2222675783243189,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_base_81,Base,0,6,before_request_containing_third_last_tool_call,event,1875,8716,1562,2766,9739,0.8330666666666666,1.117370353373107,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_81,Base,0,6,before_request_containing_third_last_tool_call,evidence,1875,8716,1812,3045,10038,0.9664,1.1516750803120697,18,25
+gemini,google/gemini-3-flash-preview,multi_turn_base_81,Base,0,6,before_request_containing_third_last_tool_call,state_transition,1875,8716,2690,4312,11426,1.4346666666666668,1.3109224414869205,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,event,905,5110,944,1687,6171,1.0430939226519338,1.2076320939334637,12,11
+gemini,google/gemini-3-flash-preview,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,evidence,905,5110,1113,1895,6401,1.2298342541436464,1.252641878669276,11,15
+gemini,google/gemini-3-flash-preview,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,state_transition,905,5110,1746,2829,7424,1.9292817679558012,1.4528375733855186,6,5
+gemini,google/gemini-3-flash-preview,multi_turn_base_86,Base,0,2,before_request_containing_third_last_tool_call,event,1028,7535,1144,1948,8794,1.11284046692607,1.1670869276708693,14,13
+gemini,google/gemini-3-flash-preview,multi_turn_base_86,Base,0,2,before_request_containing_third_last_tool_call,evidence,1028,7535,1339,2198,9073,1.3025291828793775,1.2041141340411414,13,18
+gemini,google/gemini-3-flash-preview,multi_turn_base_86,Base,0,2,before_request_containing_third_last_tool_call,state_transition,1028,7535,3214,5133,12670,3.1264591439688716,1.681486396814864,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,event,1839,8976,1526,2809,9791,0.8297988036976618,1.0907976827094474,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,evidence,1839,8976,1807,3110,10110,0.9825992387166939,1.1263368983957218,19,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_88,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1839,8976,2991,4917,12193,1.6264274061990212,1.3584001782531194,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_89,Base,0,8,before_request_containing_third_last_tool_call,event,1667,6499,1198,2325,6907,0.7186562687462508,1.0627788890598553,17,16
+gemini,google/gemini-3-flash-preview,multi_turn_base_89,Base,0,8,before_request_containing_third_last_tool_call,evidence,1667,6499,1513,2716,7346,0.907618476304739,1.1303277427296508,16,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_89,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1667,6499,1990,3404,8069,1.19376124775045,1.2415756270195415,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_base_90,Base,1,10,before_request_containing_third_last_tool_call,event,2787,9910,2026,3575,10702,0.7269465374955149,1.0799192734611505,28,27
+gemini,google/gemini-3-flash-preview,multi_turn_base_90,Base,1,10,before_request_containing_third_last_tool_call,evidence,2787,9910,2290,3842,10986,0.8216720487979907,1.108577194752775,23,32
+gemini,google/gemini-3-flash-preview,multi_turn_base_90,Base,1,10,before_request_containing_third_last_tool_call,state_transition,2787,9910,4286,6835,14484,1.537854323645497,1.4615539858728557,11,10
+gemini,google/gemini-3-flash-preview,multi_turn_base_96,Base,0,3,before_request_containing_third_last_tool_call,event,833,5408,790,1555,6008,0.9483793517406963,1.1109467455621302,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_base_96,Base,0,3,before_request_containing_third_last_tool_call,evidence,833,5408,1020,1832,6312,1.2244897959183674,1.1671597633136095,10,12
+gemini,google/gemini-3-flash-preview,multi_turn_base_96,Base,0,3,before_request_containing_third_last_tool_call,state_transition,833,5408,1444,2488,7032,1.7334933973589435,1.3002958579881656,5,4
+gemini,google/gemini-3-flash-preview,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,event,1917,9035,1596,2842,9850,0.8325508607198748,1.0902047592695074,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,evidence,1917,9035,1842,3106,10130,0.9608763693270735,1.1211953514111788,19,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,state_transition,1917,9035,2677,4341,11490,1.396452790818988,1.271721084670725,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_base_99,Base,0,5,before_request_containing_third_last_tool_call,event,1606,6162,1474,2634,7288,0.9178082191780822,1.1827328789354106,20,19
+gemini,google/gemini-3-flash-preview,multi_turn_base_99,Base,0,5,before_request_containing_third_last_tool_call,evidence,1606,6162,1738,2932,7608,1.082191780821918,1.234664070107108,18,24
+gemini,google/gemini-3-flash-preview,multi_turn_base_99,Base,0,5,before_request_containing_third_last_tool_call,state_transition,1606,6162,2570,4177,8970,1.6002490660024906,1.4556962025316456,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,6466,13353,6395,7323,14195,0.9890194865450046,1.0630569909383658,15,14
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,6466,13353,6621,7589,14485,1.0239715434580885,1.0847749569385157,14,18
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_52,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,6466,13353,8431,10380,17864,1.303897309000928,1.3378267056092263,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_59,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,event,8948,16091,8487,9554,18097,0.9484801072865445,1.124665962339196,17,16
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_59,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,evidence,8948,16091,8750,9869,18448,0.9778721502011622,1.1464793984214778,15,20
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_59,Long Context,0,7,before_first_request_over_8192_provider_input_tokens,state_transition,8948,16091,9328,10689,19329,1.0424675905230218,1.2012305015225904,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_62,Long Context,0,8,before_request_containing_third_last_tool_call,event,7616,13768,7032,8252,15935,0.9233193277310925,1.157393957001743,20,19
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_62,Long Context,0,8,before_request_containing_third_last_tool_call,evidence,7616,13768,7345,8627,16351,0.9644170168067226,1.1876089482858803,17,24
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_62,Long Context,0,8,before_request_containing_third_last_tool_call,state_transition,7616,13768,8676,10650,18692,1.1391806722689075,1.3576409064497386,8,7
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_63,Long Context,0,6,before_request_containing_third_last_tool_call,event,3565,9708,3430,4660,10685,0.9621318373071529,1.1006386485372888,20,19
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_63,Long Context,0,6,before_request_containing_third_last_tool_call,evidence,3565,9708,3746,5033,11091,1.0507713884992986,1.142459826946848,19,24
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_63,Long Context,0,6,before_request_containing_third_last_tool_call,state_transition,3565,9708,5325,7479,13922,1.4936886395511921,1.434074989699217,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_67,Long Context,0,10,before_request_containing_third_last_tool_call,event,7881,14236,7177,8504,16228,0.9106712346148966,1.1399269457712842,23,22
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_67,Long Context,0,10,before_request_containing_third_last_tool_call,evidence,7881,14236,7400,8759,16513,0.9389671361502347,1.1599466142174768,20,26
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_67,Long Context,0,10,before_request_containing_third_last_tool_call,state_transition,7881,14236,8931,11068,19162,1.1332318233726684,1.3460241640910369,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,event,6242,13072,6015,6791,13560,0.9636334508170458,1.0373317013463892,11,10
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,evidence,6242,13072,6176,6959,13737,0.9894264658763217,1.0508720930232558,10,12
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_68,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,state_transition,6242,13072,7766,9463,16842,1.244152515219481,1.2884026927784578,5,4
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,event,5700,12514,5388,6574,15229,0.9452631578947368,1.216957008150871,21,20
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,evidence,5700,12514,5661,6908,15600,0.9931578947368421,1.2466038037398115,18,26
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_69,Long Context,0,6,before_request_containing_third_last_tool_call,state_transition,5700,12514,7945,10475,19993,1.393859649122807,1.597650631292952,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_72,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,event,7469,13570,7034,8344,14454,0.9417592716561789,1.0651436993367722,24,23
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_72,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,evidence,7469,13570,7202,8510,14629,0.9642522426027581,1.0780397936624908,21,27
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_72,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,state_transition,7469,13570,9045,11417,18084,1.2110054893560047,1.3326455416359617,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_73,Long Context,0,5,before_request_containing_third_last_tool_call,event,5100,9611,4846,5835,10410,0.9501960784313725,1.0831339090625325,16,15
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_73,Long Context,0,5,before_request_containing_third_last_tool_call,evidence,5100,9611,5020,6012,10596,0.984313725490196,1.1024867339506814,14,18
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_73,Long Context,0,5,before_request_containing_third_last_tool_call,state_transition,5100,9611,5677,6991,11665,1.1131372549019607,1.2137134533347207,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,6763,13565,6566,7624,14543,0.9708709152742866,1.0720973092517507,18,17
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,6763,13565,6875,8016,14983,1.0165606979151265,1.1045337265020272,16,23
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_74,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,6763,13565,7588,9040,16094,1.1219872837498153,1.1864356800589753,8,7
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_80,Long Context,0,10,before_request_containing_third_last_tool_call,event,7952,15323,7305,8771,17488,0.9186368209255533,1.141290869934086,25,24
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_80,Long Context,0,10,before_request_containing_third_last_tool_call,evidence,7952,15323,7669,9213,17980,0.9644114688128773,1.1733994648567514,22,30
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_80,Long Context,0,10,before_request_containing_third_last_tool_call,state_transition,7952,15323,8455,10325,19173,1.0632545271629779,1.2512562814070352,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_81,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,event,8374,15549,7534,9210,16409,0.8996895151659899,1.0553090230883015,31,30
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_81,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,evidence,8374,15549,7741,9365,16552,0.9244088846429425,1.0645057559971702,25,34
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_81,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,state_transition,8374,15549,8874,11002,18344,1.059708621925006,1.17975432503698,12,11
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_84,Long Context,0,1,before_request_containing_third_last_tool_call,event,2476,6682,2617,3241,7669,1.056946688206785,1.147710266387309,9,8
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_84,Long Context,0,1,before_request_containing_third_last_tool_call,evidence,2476,6682,2807,3492,7951,1.1336833602584815,1.189913199640826,9,12
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_84,Long Context,0,1,before_request_containing_third_last_tool_call,state_transition,2476,6682,3334,4275,8810,1.3465266558966074,1.3184675246932056,5,4
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_86,Long Context,0,3,before_request_containing_third_last_tool_call,event,4682,11532,4789,5667,12537,1.0228534814181973,1.0871488033298646,14,13
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_86,Long Context,0,3,before_request_containing_third_last_tool_call,evidence,4682,11532,5046,6003,12914,1.0777445536095687,1.1198404439819631,14,18
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_86,Long Context,0,3,before_request_containing_third_last_tool_call,state_transition,4682,11532,6858,8851,16412,1.4647586501495087,1.4231703087062089,7,6
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_88,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,6049,12835,6014,6732,13504,0.9942139196561415,1.0521231008959875,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_88,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,6049,12835,6209,6973,13771,1.026450653000496,1.072925594078691,10,12
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_88,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,6049,12835,6915,8042,15000,1.1431641593651842,1.168679392286716,5,4
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,event,9600,14519,9187,10596,16993,0.9569791666666667,1.1703974102899648,24,23
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,evidence,9600,14519,9551,11046,17496,0.9948958333333333,1.2050416695364694,22,29
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_89,Long Context,0,9,before_first_request_over_8192_provider_input_tokens,state_transition,9600,14519,10355,12196,18720,1.0786458333333333,1.2893449962118604,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,event,6572,13697,5828,7377,16158,0.8867924528301887,1.1796743812513688,28,27
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,evidence,6572,13697,6092,7644,16442,0.9269628727936701,1.2004088486529898,23,32
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_90,Long Context,0,10,before_request_containing_third_last_tool_call,state_transition,6572,13697,8088,10637,19940,1.2306755934266584,1.455793239395488,11,10
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_96,Long Context,0,3,before_request_containing_third_last_tool_call,event,838,5501,782,1547,6000,0.9331742243436754,1.0907107798582076,10,9
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_96,Long Context,0,3,before_request_containing_third_last_tool_call,evidence,838,5501,1012,1824,6304,1.20763723150358,1.1459734593710234,10,12
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_96,Long Context,0,3,before_request_containing_third_last_tool_call,state_transition,838,5501,1436,2480,7024,1.7136038186157518,1.2768587529540083,5,4
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,8127,14949,7976,8831,15674,0.9814199581641442,1.0484982273061743,13,12
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,8127,14949,8164,9042,15901,1.004552725482958,1.0636831895110042,12,15
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_98,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,8127,14949,8740,9903,16853,1.0754275870554941,1.127366379022008,6,5
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_99,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,event,10324,14897,10203,11363,16037,0.9882797365362262,1.076525474927838,20,19
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_99,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,evidence,10324,14897,10467,11661,16357,1.0138512204571872,1.098006309995301,18,24
+gemini,google/gemini-3-flash-preview,multi_turn_long_context_99,Long Context,1,5,before_first_request_over_8192_provider_input_tokens,state_transition,10324,14897,11299,12906,17719,1.0944401394808214,1.1894341142511915,9,8
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_52,Base,0,10,before_request_containing_third_last_tool_call,event,1255,8047,2090,3525,10606,1.6653386454183268,1.3180067105753697,26,25
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_52,Base,0,10,before_request_containing_third_last_tool_call,evidence,1255,8047,2213,3569,10626,1.7633466135458167,1.3204921088604449,21,27
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_52,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1255,8047,4665,7396,15282,3.7171314741035855,1.8990928296259475,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,event,1405,8259,2496,4255,11458,1.7765124555160143,1.387335028453808,32,31
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,evidence,1405,8259,2783,4540,11761,1.9807829181494663,1.424022278726238,26,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_59,Base,0,13,before_request_containing_third_last_tool_call,state_transition,1405,8259,3677,5850,13180,2.617081850533808,1.595834846833757,12,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_62,Base,0,9,before_request_containing_third_last_tool_call,event,1280,7061,2214,3716,9894,1.7296875,1.4012179577963462,27,26
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_62,Base,0,9,before_request_containing_third_last_tool_call,evidence,1280,7061,2576,4150,10374,2.0125,1.469196997592409,23,33
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_62,Base,0,9,before_request_containing_third_last_tool_call,state_transition,1280,7061,4441,7016,13714,3.46953125,1.9422178161733465,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,event,1441,7262,2522,4154,10403,1.7501734906315058,1.4325254750757368,30,29
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,evidence,1441,7262,2866,4543,10821,1.9888965995836225,1.490085375929496,27,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_63,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1441,7262,5099,8035,14874,3.5385149201943094,2.0481960892316167,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_67,Base,0,5,before_request_containing_third_last_tool_call,event,479,6142,874,1655,7470,1.8246346555323592,1.2162162162162162,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_67,Base,0,5,before_request_containing_third_last_tool_call,evidence,479,6142,1182,2091,7975,2.4676409185803756,1.2984369912080755,11,15
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_67,Base,0,5,before_request_containing_third_last_tool_call,state_transition,479,6142,1896,3183,9228,3.9582463465553235,1.502442201237382,5,4
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_68,Base,0,11,before_request_containing_third_last_tool_call,event,1339,8134,2296,3896,11041,1.7147124719940254,1.3573887386279813,29,28
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_68,Base,0,11,before_request_containing_third_last_tool_call,evidence,1339,8134,2420,3919,11031,1.8073188946975354,1.3561593312023605,23,30
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_68,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1339,8134,5792,9267,17688,4.325616131441374,2.1745758544381606,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_69,Base,0,1,before_request_containing_third_last_tool_call,event,330,6842,594,1118,7796,1.8,1.1394329143525286,7,6
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_69,Base,0,1,before_request_containing_third_last_tool_call,evidence,330,6842,742,1311,8011,2.2484848484848485,1.1708564747149957,7,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_69,Base,0,1,before_request_containing_third_last_tool_call,state_transition,330,6842,1785,2961,10038,5.409090909090909,1.4671148786904413,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_72,Base,2,13,before_request_containing_third_last_tool_call,event,1500,7460,2562,4271,10531,1.708,1.4116621983914208,32,31
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_72,Base,2,13,before_request_containing_third_last_tool_call,evidence,1500,7460,2705,4348,10592,1.8033333333333332,1.419839142091153,26,34
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_72,Base,2,13,before_request_containing_third_last_tool_call,state_transition,1500,7460,4689,7556,14435,3.126,1.9349865951742626,12,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_73,Base,1,8,before_request_containing_third_last_tool_call,event,1284,5589,2223,3652,8463,1.7313084112149533,1.5142243692968331,27,26
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_73,Base,1,8,before_request_containing_third_last_tool_call,evidence,1284,5589,2369,3751,8551,1.8450155763239875,1.5299695831096798,22,30
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_73,Base,1,8,before_request_containing_third_last_tool_call,state_transition,1284,5589,3343,5227,10169,2.603582554517134,1.819466809804974,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_74,Base,0,11,before_request_containing_third_last_tool_call,event,1274,7869,2354,3897,11047,1.847723704866562,1.4038632608971915,30,29
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_74,Base,0,11,before_request_containing_third_last_tool_call,evidence,1274,7869,2432,3878,11001,1.9089481946624804,1.398017537171178,22,32
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_74,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1274,7869,3353,5248,12503,2.631868131868132,1.5888931249205744,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,event,1240,8086,2127,3671,10780,1.7153225806451613,1.333168439277764,27,26
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,evidence,1240,8086,2527,4165,11331,2.037903225806452,1.4013109077417758,24,33
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_80,Base,0,10,before_request_containing_third_last_tool_call,state_transition,1240,8086,3321,5331,12593,2.678225806451613,1.5573831313381152,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_81,Base,0,8,before_request_containing_third_last_tool_call,event,1209,7834,2179,3622,10719,1.8023159636062862,1.368266530508042,27,26
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_81,Base,0,8,before_request_containing_third_last_tool_call,evidence,1209,7834,2444,3904,11018,2.021505376344086,1.4064334950217003,22,32
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_81,Base,0,8,before_request_containing_third_last_tool_call,state_transition,1209,7834,3393,5302,12552,2.806451612903226,1.6022466173091652,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,event,689,4893,1206,2031,6563,1.7503628447024673,1.341303903535663,14,13
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,evidence,689,4893,1410,2290,6851,2.04644412191582,1.4001634988759453,13,18
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_84,Base,0,2,before_request_containing_third_last_tool_call,state_transition,689,4893,2086,3312,7975,3.027576197387518,1.6298794195789903,7,6
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_86,Base,0,5,before_request_containing_third_last_tool_call,event,1164,7910,1907,3100,10127,1.638316151202749,1.2802781289506953,22,21
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_86,Base,0,5,before_request_containing_third_last_tool_call,evidence,1164,7910,2157,3401,10458,1.8530927835051547,1.3221238938053097,20,27
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_86,Base,0,5,before_request_containing_third_last_tool_call,state_transition,1164,7910,4673,7394,15380,4.0146048109965635,1.9443742098609356,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_88,Base,0,5,before_request_containing_third_last_tool_call,event,883,7675,1480,2621,9562,1.6761041902604756,1.2458631921824104,17,16
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_88,Base,0,5,before_request_containing_third_last_tool_call,evidence,883,7675,1838,3059,10043,2.0815402038505098,1.3085342019543973,17,21
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_88,Base,0,5,before_request_containing_third_last_tool_call,state_transition,883,7675,2842,4642,11889,3.218573046432616,1.549055374592834,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_89,Base,0,12,before_request_containing_third_last_tool_call,event,1693,6199,2965,4907,9931,1.7513290017720025,1.6020325859009517,37,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_89,Base,0,12,before_request_containing_third_last_tool_call,evidence,1693,6199,3387,5413,10492,2.0005906674542233,1.692531053395709,32,45
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_89,Base,0,12,before_request_containing_third_last_tool_call,state_transition,1693,6199,4521,7086,12289,2.670407560543414,1.9824165187933538,15,14
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_90,Base,0,11,before_request_containing_third_last_tool_call,event,1532,8209,2705,4400,11642,1.7656657963446476,1.418199537093434,34,33
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_90,Base,0,11,before_request_containing_third_last_tool_call,evidence,1532,8209,2841,4471,11700,1.8544386422976502,1.425264953100256,26,38
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_90,Base,0,11,before_request_containing_third_last_tool_call,state_transition,1532,8209,5204,8051,15897,3.3968668407310707,1.936533073455963,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_96,Base,0,4,before_request_containing_third_last_tool_call,event,786,5414,1282,2248,6809,1.6310432569974556,1.2576653121536756,15,14
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_96,Base,0,4,before_request_containing_third_last_tool_call,evidence,786,5414,1526,2533,7119,1.9414758269720103,1.3149242704100481,14,18
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_96,Base,0,4,before_request_containing_third_last_tool_call,state_transition,786,5414,2089,3418,8094,2.657760814249364,1.495012929442187,7,6
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,event,927,7682,1571,2737,9696,1.6947141316073355,1.2621713095548035,19,18
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,evidence,927,7682,1782,2950,9918,1.9223300970873787,1.2910700338453527,17,21
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_98,Base,0,7,before_request_containing_third_last_tool_call,state_transition,927,7682,2434,3956,11034,2.6256742179072274,1.4363447019005466,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_99,Base,0,6,before_request_containing_third_last_tool_call,event,1503,5824,2414,3938,8793,1.6061210911510313,1.5097870879120878,29,28
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_99,Base,0,6,before_request_containing_third_last_tool_call,evidence,1503,5824,2762,4346,9235,1.8376580172987358,1.585679945054945,26,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_base_99,Base,0,6,before_request_containing_third_last_tool_call,state_transition,1503,5824,3882,6059,11117,2.582834331337325,1.9088255494505495,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_52,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,event,4350,10860,5082,6122,13072,1.1682758620689655,1.203683241252302,20,19
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_52,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,evidence,4350,10860,5092,6050,12971,1.170574712643678,1.1943830570902394,15,21
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_52,Long Context,1,6,before_first_request_over_8192_provider_input_tokens,state_transition,4350,10860,7183,9285,16890,1.6512643678160919,1.5552486187845305,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_59,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4152,10659,4458,5022,13369,1.073699421965318,1.2542452387653626,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_59,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4152,10659,4652,5287,13674,1.1204238921001928,1.2828595553053757,7,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_59,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4152,10659,4991,5777,14203,1.2020712909441233,1.3324889764518248,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_62,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4161,9743,4462,5053,12446,1.072338380197068,1.2774299497074824,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_62,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4161,9743,4683,5345,12776,1.1254506128334536,1.3113004208149441,7,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_62,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4161,9743,5318,6343,13931,1.278058159096371,1.4298470696910603,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,event,3385,9223,4407,6038,12275,1.30192023633678,1.3309118508077633,30,29
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,evidence,3385,9223,4751,6427,12693,1.4035450516986705,1.3762333297191802,27,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_63,Long Context,0,8,before_first_request_over_8192_provider_input_tokens,state_transition,3385,9223,6964,9899,16726,2.057311669128508,1.8135097040008674,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4169,9702,4466,5007,12401,1.071240105540897,1.2781900639043495,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4169,9702,4638,5249,12682,1.1124970016790596,1.3071531642960215,7,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_67,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4169,9702,5317,6288,13877,1.2753657951547133,1.4303236446093588,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_68,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,event,2043,8690,2217,2793,9454,1.0851688693098385,1.0879171461449944,6,5
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_68,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,evidence,2043,8690,2364,2953,9625,1.15712187958884,1.1075949367088607,6,6
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_68,Long Context,0,3,before_first_request_over_8192_provider_input_tokens,state_transition,2043,8690,3271,4412,11445,1.601076847772883,1.3170310701956272,3,2
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_69,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4260,10771,4622,5268,13659,1.0849765258215962,1.268127379073438,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_69,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4260,10771,4851,5584,14020,1.138732394366197,1.3016433014576176,9,14
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_69,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4260,10771,6044,7464,16336,1.4187793427230047,1.516665119301829,5,4
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_72,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,4020,9628,4374,5099,10910,1.0880597014925373,1.133153302866639,11,10
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_72,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,4020,9628,4536,5301,11137,1.128358208955224,1.1567303697548816,10,13
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_72,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,4020,9628,5389,6670,12771,1.340547263681592,1.3264437058579144,5,4
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_73,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,event,5898,10201,6334,7193,11716,1.0739233638521533,1.1485148514851484,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_73,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,evidence,5898,10201,6529,7413,11954,1.106985418786029,1.1718458974610333,12,15
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_73,Long Context,1,4,before_first_request_over_8192_provider_input_tokens,state_transition,5898,10201,7039,8200,12818,1.193455408613089,1.2565434761297911,6,5
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_74,Long Context,0,12,before_first_request_over_8192_provider_input_tokens,event,6840,13432,8160,9984,17298,1.1929824561403508,1.2878201310303752,37,36
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_74,Long Context,0,12,before_first_request_over_8192_provider_input_tokens,evidence,6840,13432,8287,10024,17316,1.2115497076023392,1.2891602144133412,28,41
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_74,Long Context,0,12,before_first_request_over_8192_provider_input_tokens,state_transition,6840,13432,9497,11821,19290,1.3884502923976607,1.4361226920786183,14,13
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4171,10668,4465,5018,13364,1.070486693838408,1.2527184101987252,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4171,10668,4649,5272,13657,1.1146008151522417,1.2801837270341208,7,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_80,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4171,10668,4985,5760,14185,1.195157036681851,1.3296775403074617,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,4209,10838,4810,5802,12671,1.1427892611071513,1.1691271452297471,16,15
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,4209,10838,5103,6162,13068,1.2124019957234498,1.2057575198376085,14,20
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_81,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,4209,10838,5642,6966,13948,1.3404609170824424,1.2869533124192656,7,6
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_84,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,event,4807,9184,5538,6763,11486,1.1520698980653215,1.2506533101045296,22,21
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_84,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,evidence,4807,9184,5814,7090,11843,1.209486166007905,1.2895252613240418,20,27
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_84,Long Context,0,5,before_first_request_over_8192_provider_input_tokens,state_transition,4807,9184,6687,8420,13302,1.3910963178697733,1.4483885017421603,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_86,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,event,4143,10652,4493,5101,11855,1.0844798455225682,1.1129365377393916,9,8
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_86,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,evidence,4143,10652,4674,5343,12128,1.1281679942070963,1.1385655276004507,9,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_86,Long Context,1,1,before_first_request_over_8192_provider_input_tokens,state_transition,4143,10652,5978,7413,14674,1.4429157615254646,1.377581674802854,5,4
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,2407,9190,2767,3618,10389,1.1495637723307022,1.1304678998911861,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,2407,9190,3076,3997,10806,1.2779393435812214,1.1758433079434167,11,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_88,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,2407,9190,3617,4877,11834,1.5027004570004154,1.2877040261153427,5,4
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_89,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,event,4160,8349,4459,5012,11052,1.071875,1.3237513474667626,8,7
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_89,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,evidence,4160,8349,4642,5266,11346,1.1158653846153845,1.3589651455264105,7,11
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_89,Long Context,0,2,before_first_request_over_8192_provider_input_tokens,state_transition,4160,8349,4961,5732,11843,1.192548076923077,1.4184932327224817,4,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,event,5314,11991,6483,8178,17074,1.2199849454271734,1.4239012592777918,34,33
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,evidence,5314,11991,6619,8249,17132,1.2455777192322168,1.4287382203319157,26,38
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_90,Long Context,0,11,before_first_request_over_8192_provider_input_tokens,state_transition,5314,11991,8991,11838,21338,1.6919458035378245,1.7795012926361438,13,12
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,event,4929,9524,5694,6982,13360,1.155203895313451,1.4027719445611089,23,22
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,evidence,4929,9524,6033,7398,13822,1.223980523432745,1.4512809743805124,20,29
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_96,Long Context,0,6,before_first_request_over_8192_provider_input_tokens,state_transition,4929,9524,6772,8530,15051,1.3739095151146277,1.5803233935321293,10,9
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_98,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,event,1911,8432,2029,2402,9007,1.0617477760334904,1.0681925996204933,3,2
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_98,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,evidence,1911,8432,2119,2504,9118,1.1088435374149659,1.0813567362428842,3,3
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_98,Long Context,0,1,before_first_request_over_8192_provider_input_tokens,state_transition,1911,8432,2326,2835,9491,1.21716378859236,1.1255929791271346,2,1
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_99,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,event,9681,14125,10311,11433,16093,1.0650759219088937,1.1393274336283186,19,18
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_99,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,evidence,9681,14125,10631,11825,16523,1.098130358434046,1.1697699115044249,18,24
+claude,anthropic/claude-sonnet-4.5,multi_turn_long_context_99,Long Context,0,4,before_first_request_over_8192_provider_input_tokens,state_transition,9681,14125,11382,12989,17804,1.175704989154013,1.2604601769911505,9,8

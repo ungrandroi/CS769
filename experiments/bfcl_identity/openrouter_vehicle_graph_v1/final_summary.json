@@ -1,0 +1,326 @@
+{
+  "complete": true,
+  "new_identity_trajectories": 480,
+  "existing_gpt_trajectories": 120,
+  "new_gpt_api_calls": 0,
+  "new_graph_artifacts": 480,
+  "protocol_steps": [
+    1,
+    2,
+    3
+  ],
+  "training_scenario_families": 20,
+  "inputs_per_model": 40,
+  "repetitions_per_input": 3,
+  "heldout_scenario_families_used": 0,
+  "models": [
+    {
+      "alias": "muse",
+      "model": "meta/muse-glimmer-30b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 40,
+      "base_scored": 60,
+      "long_context_passes": 36,
+      "long_context_scored": 60,
+      "official_passes": 76,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1897,
+      "input_tokens": 16309879,
+      "output_tokens": 321936,
+      "estimated_cost_usd": 5.2792869,
+      "api_reported_cost_usd": 1.62736208,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3603,
+        "median": 7500,
+        "max": 22135
+      },
+      "official_pass_rate": 0.6333333333333333,
+      "http_status_counts": {
+        "200": 1895,
+        "503": 2
+      },
+      "correction_api_calls": 0,
+      "correction_actual_cost_usd": 0,
+      "sample_api_calls": 2,
+      "sample_actual_cost_usd": 0.0018197999999999999,
+      "all_actual_cost_usd": 1.62918188
+    },
+    {
+      "alias": "qwen",
+      "model": "qwen/qwen3.8-27b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 108,
+        "model_failure": 12
+      },
+      "scored_repetitions": 120,
+      "base_passes": 32,
+      "base_scored": 60,
+      "long_context_passes": 25,
+      "long_context_scored": 60,
+      "official_passes": 57,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1620,
+      "input_tokens": 13983207,
+      "output_tokens": 330344,
+      "estimated_cost_usd": 0.9849282450000001,
+      "api_reported_cost_usd": 1.396115572,
+      "failed_requests": 12,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3301,
+        "median": 7374.0,
+        "max": 31380
+      },
+      "official_pass_rate": 0.475,
+      "http_status_counts": {
+        "200": 1620
+      },
+      "correction_api_calls": 8,
+      "correction_actual_cost_usd": 0.017172536000000002,
+      "sample_api_calls": 2,
+      "sample_actual_cost_usd": 0.00050313,
+      "all_actual_cost_usd": 1.396618702
+    },
+    {
+      "alias": "gemini",
+      "model": "google/gemini-3-flash-preview",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 43,
+      "base_scored": 60,
+      "long_context_passes": 45,
+      "long_context_scored": 60,
+      "official_passes": 88,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1426,
+      "input_tokens": 7184522,
+      "output_tokens": 53655,
+      "estimated_cost_usd": 3.753226,
+      "api_reported_cost_usd": 2.14731775,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 2158,
+        "median": 3898.5,
+        "max": 15311
+      },
+      "official_pass_rate": 0.7333333333333333,
+      "http_status_counts": {
+        "200": 1426
+      },
+      "correction_api_calls": 33,
+      "correction_actual_cost_usd": 0.07917054999999999,
+      "sample_api_calls": 2,
+      "sample_actual_cost_usd": 0.0018484999999999999,
+      "all_actual_cost_usd": 2.14916625
+    },
+    {
+      "alias": "claude",
+      "model": "anthropic/claude-sonnet-4.5",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 37,
+      "base_scored": 60,
+      "long_context_passes": 43,
+      "long_context_scored": 60,
+      "official_passes": 80,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1501,
+      "input_tokens": 12576759,
+      "output_tokens": 167239,
+      "estimated_cost_usd": 40.238862,
+      "api_reported_cost_usd": 9.03984945,
+      "failed_requests": 1,
+      "requests_without_usage": 1,
+      "input_tokens_per_call": {
+        "min": 3626,
+        "median": 6796,
+        "max": 23292
+      },
+      "official_pass_rate": 0.6666666666666666,
+      "http_status_counts": {
+        "200": 1497,
+        "429": 4
+      },
+      "correction_api_calls": 0,
+      "correction_actual_cost_usd": 0,
+      "sample_api_calls": 2,
+      "sample_actual_cost_usd": 0.017328,
+      "all_actual_cost_usd": 9.05717745
+    }
+  ],
+  "gpt_baseline": {
+    "alias": "gpt_baseline",
+    "model": "gpt-5.1",
+    "base_passes": 28,
+    "base_scored": 60,
+    "long_context_passes": 19,
+    "long_context_scored": 60,
+    "official_passes": 47,
+    "scored_repetitions": 120
+  },
+  "actual_total_usd": 14.232144282,
+  "actual_test_cost_usd": 0.02149943,
+  "given_rate_formal_cost_usd": 50.256303145,
+  "total_actual_http_attempts": 6452,
+  "simulator_correction": {
+    "trajectories": 28,
+    "api_calls": 41,
+    "actual_cost_usd": 0.096343086,
+    "original_run_preserved": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1"
+  },
+  "audit": {
+    "assertions": 53722,
+    "trajectories": 480,
+    "full_trajectory_replays": 600,
+    "provider_requests": 6386,
+    "boundary_replays": 160,
+    "graphs": 480,
+    "gpt_baseline_offline_rescores": 120,
+    "credential_scan_performed": 1
+  },
+  "graph_size_summary": [
+    {
+      "alias": "gpt_baseline",
+      "graph": "event",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.4681700741954038,
+      "median_rendered_to_original_full_request_ratio": 1.2375027784879578
+    },
+    {
+      "alias": "gpt_baseline",
+      "graph": "evidence",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.6984619557689644,
+      "median_rendered_to_original_full_request_ratio": 1.258829245417611
+    },
+    {
+      "alias": "gpt_baseline",
+      "graph": "state_transition",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 2.3629712178467583,
+      "median_rendered_to_original_full_request_ratio": 1.4758427793975235
+    },
+    {
+      "alias": "muse",
+      "graph": "event",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.0107918301830967,
+      "median_rendered_to_original_full_request_ratio": 1.1841202517029772
+    },
+    {
+      "alias": "muse",
+      "graph": "evidence",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.039901001221465,
+      "median_rendered_to_original_full_request_ratio": 1.1939152590718132
+    },
+    {
+      "alias": "muse",
+      "graph": "state_transition",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.3144321321659027,
+      "median_rendered_to_original_full_request_ratio": 1.3873507123983657
+    },
+    {
+      "alias": "qwen",
+      "graph": "event",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.0511751514941894,
+      "median_rendered_to_original_full_request_ratio": 1.1365378667756119
+    },
+    {
+      "alias": "qwen",
+      "graph": "evidence",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.0953849082202058,
+      "median_rendered_to_original_full_request_ratio": 1.1672624301024326
+    },
+    {
+      "alias": "qwen",
+      "graph": "state_transition",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.4090863743925186,
+      "median_rendered_to_original_full_request_ratio": 1.3775410293227162
+    },
+    {
+      "alias": "gemini",
+      "graph": "event",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 0.9244995430196248,
+      "median_rendered_to_original_full_request_ratio": 1.0907542312838276
+    },
+    {
+      "alias": "gemini",
+      "graph": "evidence",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 0.9834564821034449,
+      "median_rendered_to_original_full_request_ratio": 1.1353882638773238
+    },
+    {
+      "alias": "gemini",
+      "graph": "state_transition",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.3951562199708976,
+      "median_rendered_to_original_full_request_ratio": 1.3419254348501317
+    },
+    {
+      "alias": "claude",
+      "graph": "event",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.4540206637439055,
+      "median_rendered_to_original_full_request_ratio": 1.2792340964275224
+    },
+    {
+      "alias": "claude",
+      "graph": "evidence",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 1.5834458326222436,
+      "median_rendered_to_original_full_request_ratio": 1.3131123456124962
+    },
+    {
+      "alias": "claude",
+      "graph": "state_transition",
+      "use_cases": 40,
+      "median_graph_json_to_tool_history_ratio": 2.3200730002329166,
+      "median_rendered_to_original_full_request_ratio": 1.5328602469473314
+    }
+  ],
+  "comparison_limitations": [
+    "GPT used Responses; these four models use Chat Completions as requested.",
+    "GPT left temperature/output limit unspecified; OpenRouter uses temperature=0 and a 4096 output cap.",
+    "Component and graph counts use the same o200k_base proxy as GPT; these are not native model tokenizer counts.",
+    "No fresh model-dependent ranking; all models reuse the frozen GPT task selection.",
+    "No GPT trajectories or tool outputs are reused as other models' generated Identity histories.",
+    "Each model generates its own histories; inputs necessarily diverge after its own tool calls.",
+    "20 training scenario families only; repetitions and Base/Long variants are correlated.",
+    "Unedited graph construction and token size were evaluated; graph continuations and task retention were not.",
+    "Graph token counts use the same o200k_base proxy as GPT, rather than provider billing tokens.",
+    "All original and correction API charges are included, including superseded suffixes and failures.",
+    "Twitter simulator optional mutable defaults were isolated; original GPT traces replay exactly and their scores are unchanged.",
+    "Two Muse HTTP 503 retries omitted temperature as explicitly requested by the user; all attempts are recorded."
+  ],
+  "provider_key_usage_usd": 14.23214425,
+  "cost_reconciliation_difference_usd": 3.200000087133503e-08
+}

@@ -1,0 +1,9 @@
+alias,model,variant,available_trajectories,plotted_trajectories,excluded_model_failure,p0,p25,p50,p75,p90,p95,p100
+muse,meta/muse-glimmer-30b,Base,60,60,0,1926.0,2492.5,2774.5,3326.0,3576.1,3740.9999999999986,5249.0
+muse,meta/muse-glimmer-30b,Long Context,60,60,0,5762.0,7799.25,9227.0,11597.5,14578.6,15086.999999999998,16066.0
+qwen,qwen/qwen3.8-27b,Base,60,55,5,1569.0,2100.0,2370.0,2928.5,3995.0,4749.0,7154.0
+qwen,qwen/qwen3.8-27b,Long Context,60,53,7,5614.0,7329.0,7889.0,9984.0,13217.000000000002,15297.799999999997,26848.0
+gemini,google/gemini-3-flash-preview,Base,60,60,0,1524.0,2626.0,2904.0,3464.75,3863.3,4259.45,4422.0
+gemini,google/gemini-3-flash-preview,Long Context,60,60,0,5325.0,7592.0,8553.5,10924.75,13039.2,13156.75,15172.0
+claude,anthropic/claude-sonnet-4.5,Base,60,60,0,831.0,1317.0,1637.0,1816.0,2006.6000000000001,2049.35,2061.0
+claude,anthropic/claude-sonnet-4.5,Long Context,60,60,0,4528.0,5382.75,7108.0,7367.5,9379.600000000004,12715.0,14271.0

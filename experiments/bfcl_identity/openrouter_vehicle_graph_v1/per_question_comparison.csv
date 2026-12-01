@@ -1,0 +1,41 @@
+entry_id,scenario_id,variant,repetitions_per_model,gpt_baseline_passes,gpt_baseline_status,muse_passes,muse_status,qwen_passes,qwen_status,gemini_passes,gemini_status,claude_passes,claude_status
+multi_turn_base_52,52,Base,3,2,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_59,59,Base,3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_62,62,Base,3,0,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_base_63,63,Base,3,2,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_67,67,Base,3,0,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_base_68,68,Base,3,0,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,2,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_base_69,69,Base,3,3,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_base_72,72,Base,3,0,complete_steps_1_3,0,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3
+multi_turn_base_73,73,Base,3,1,complete_steps_1_3,0,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3
+multi_turn_base_74,74,Base,3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_80,80,Base,3,0,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_81,81,Base,3,1,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_84,84,Base,3,3,complete_steps_1_3,2,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_86,86,Base,3,2,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_88,88,Base,3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_base_89,89,Base,3,0,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_90,90,Base,3,2,complete_steps_1_3,2,complete_steps_1_3,0,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3
+multi_turn_base_96,96,Base,3,1,complete_steps_1_3,0,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_98,98,Base,3,2,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_base_99,99,Base,3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_long_context_52,52,Long Context,3,2,complete_steps_1_3,0,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,2,complete_steps_1_3
+multi_turn_long_context_59,59,Long Context,3,3,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_62,62,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_63,63,Long Context,3,1,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_67,67,Long Context,3,0,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_68,68,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_long_context_69,69,Long Context,3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_long_context_72,72,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_73,73,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3
+multi_turn_long_context_74,74,Long Context,3,2,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_80,80,Long Context,3,0,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_81,81,Long Context,3,0,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_84,84,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_86,86,Long Context,3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3,2,complete_steps_1_3
+multi_turn_long_context_88,88,Long Context,3,2,complete_steps_1_3,3,complete_steps_1_3,1,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3
+multi_turn_long_context_89,89,Long Context,3,0,complete_steps_1_3,3,complete_steps_1_3,0,complete_steps_1_3,0,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_90,90,Long Context,3,2,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3,2,complete_steps_1_3
+multi_turn_long_context_96,96,Long Context,3,1,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_98,98,Long Context,3,0,complete_steps_1_3,1,complete_steps_1_3,2,complete_steps_1_3,3,complete_steps_1_3,3,complete_steps_1_3
+multi_turn_long_context_99,99,Long Context,3,0,complete_steps_1_3,0,complete_steps_1_3,1,complete_steps_1_3,1,complete_steps_1_3,0,complete_steps_1_3

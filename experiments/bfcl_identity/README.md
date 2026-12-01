@@ -39,6 +39,19 @@ calls report snapshot `gpt-5.1-2025-11-13`. It does not yet contain graph edits,
 continuation rewards, risk-model training, or held-out evaluation, so it should
 not be cited as evidence that compression preserves task performance.
 
+## Four-model OpenRouter vehicle comparison
+
+The separate [four-model OpenRouter vehicle comparison](openrouter_vehicle_graph_v1/README.md)
+has completed the same 40 vehicle inputs and three repetitions per model as the
+GPT preparation study above. Official passes out of 120 are Muse 76, Qwen 57,
+Gemini 88 and Claude 80, compared with the existing GPT 47/120. Reports, token
+figures, request-level usage/cost tables, simulator-correction provenance and a
+passing final audit are published there. The 480 new Identity traces, 160
+boundaries, 480 unedited graphs and complete API logs remain local pending a
+separate data destination; their checksums are retained in the publication.
+No new GPT inference or held-out evaluation was performed. This is distinct
+from the local Muse transfer study below and does not include graph continuations.
+
 ## Muse cross-model replication
 
 *In progress: this study is still running, so `muse_transfer_v1/` and its `muse_*` scripts are kept local and not yet committed to the repository.*

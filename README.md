@@ -12,6 +12,8 @@ Graph conversion optimization is frozen as of 2026-11-20. The final Qwen/Muse va
 
 - [GPT-5.1 vehicle graph-edit preparation](experiments/bfcl_identity/gpt51_vehicle_graph_v1/README.md): complete 100-trajectory length screening and frozen steps 1–3 evidence for 20 paired training families; five paired families remain held out.
 
+- [Four-model OpenRouter vehicle comparison](experiments/bfcl_identity/openrouter_vehicle_graph_v1/README.md): the same 40 frozen inputs and three repetitions per model; official results, token distributions, request-level usage/cost tables and a passing final replay audit. The completed trajectories and graph payloads remain local pending a separate data destination. Existing GPT results are compared without new GPT calls.
+
 - [Experiment index](experiments/bfcl_identity/README.md): main results, historical baselines, development evidence, and exact record locations.
 - [Combined 417-prefix results](experiments/bfcl_identity/combined_work1000/README.md): seven paired methods, source-study strata, input metrics, and links to original runs.
 - [Filesystem optimization results](experiments/bfcl_identity/lossless_encoding_v1/RESULTS.md): completed and independently audited.
@@ -43,6 +45,7 @@ The graph methods use compact serialization. “Compact” means a more concise 
 | Lossless encoding optimization | Share Identity history; convert once when native working input exceeds 1,000 tokens, excluding fixed system/tool overhead | **Completed and independently audited.** Of 156 Identity repetitions, 120 trigger conversion. Paired successes: Identity **51/120**, optimized State **51/120**, Event **51/120**, Dedup **49/120**. [Results and limitations](experiments/bfcl_identity/lossless_encoding_v1/RESULTS.md) |
 | Mixed-tool expansion | Freeze selected encodings; compare original and optimized formats over the same adapted semantic graphs | **Completed and independently audited.** 37 additional families, 148 conditions, 444 Identity repetitions, 297 triggered prefixes. Identity **120/297**; original → optimized: State **119 → 117**, Event **120 → 125**, Dedup **117 → 101**. [Audit and subgroup results](experiments/bfcl_identity/mixed_tool_expansion/independent_audit/final.md) |
 | GPT-5.1 vehicle graph-edit preparation | Screen 50 vehicle families in Base and Long Context forms; freeze a paired 20/5 split; run Identity and construct three unedited graphs | **Steps 1–3 complete and independently checked.** 100 screening trajectories, 120 training Identity repetitions, 40 boundaries, 120 unedited graphs, and 120 rendered requests. Held-out families and steps 4–7 remain unrun. [Evidence and limitations](experiments/bfcl_identity/gpt51_vehicle_graph_v1/README.md) |
+| Four-model OpenRouter vehicle comparison | Reuse the frozen GPT training split and steps 1–3; three fresh Identity repetitions per model/input | **Completed and audited.** Identity passes out of 120: Muse **76**, Qwen **57**, Gemini **88**, Claude **80**; historical GPT **47**. 480 new unedited graphs; $14.232144 total API expense including tests and simulator-correction calls. [Results, data availability and limitations](experiments/bfcl_identity/openrouter_vehicle_graph_v1/README.md) |
 
 The early baseline and deduplication continuation have one run per task condition. The newer lossless study uses repeated seeds and exact payload restoration, without pruning, semantic merging or summarization. Its optimized per-request inputs remain larger than Identity; equal aggregate successes do not prove equivalent ability. Graph construction and serialization are implemented; a learned compressor and risk model are not yet implemented.
 
@@ -61,6 +64,7 @@ Only 81 of the expansion's 297 converted prefixes actually contain non-filesyste
 - `experiments/bfcl_identity/lossless_encoding_v1/`: completed repeated-seed encoding study, frozen candidates, request-level reports and independent audit.
 - `experiments/bfcl_identity/mixed_tool_expansion/`: completed mixed-tool evaluation, semantic adapters, frozen records and independent final audit.
 - `experiments/bfcl_identity/gpt51_vehicle_graph_v1/`: GPT-5.1 vehicle length screening, frozen paired split, complete steps 1–3 records, and independent integrity audit.
+- `experiments/bfcl_identity/openrouter_vehicle_graph_v1/`: matched four-model vehicle results, token figures, data checksums, request-level costs, frozen code and a portable publication verifier; full data awaits a separate destination.
 - `experiments/bfcl_identity/reports/`: historical-baseline reports using the current method names; newer studies keep their own `reports/` directories.
 - `visualization/`: user-maintained memory replay interface, including source files and a standalone `index.html`.
 

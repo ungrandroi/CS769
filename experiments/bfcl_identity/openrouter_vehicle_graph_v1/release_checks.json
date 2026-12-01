@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "audit_passed": true,
+  "exports": {
+    "muse": 120,
+    "qwen": 120,
+    "gemini": 120,
+    "claude": 120
+  },
+  "csv_rows": {
+    "per_question_comparison.csv": 40,
+    "per_run_results.csv": 600,
+    "graph_metrics.csv": 600,
+    "graph_size_summary.csv": 15
+  },
+  "credential_scan_files": 2053,
+  "source_snapshot_files": 16,
+  "cost_reconciled": true,
+  "actual_total_usd": 14.232144282,
+  "new_gpt_api_calls": 0,
+  "tests_passed": 17
+}

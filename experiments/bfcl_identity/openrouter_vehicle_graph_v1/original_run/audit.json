@@ -1,0 +1,169 @@
+{
+  "complete": false,
+  "errors": [
+    "Boundary environment replay differs: claude multi_turn_base_88",
+    "GPT baseline saved score differs from current official checker: multi_turn_base_86",
+    "GPT baseline saved score differs from current official checker: multi_turn_base_88",
+    "GPT baseline saved score differs from current official checker: multi_turn_long_context_86",
+    "GPT baseline saved score differs from current official checker: multi_turn_long_context_88"
+  ],
+  "missing": [],
+  "checks": {
+    "assertions": 45653,
+    "trajectories": 480,
+    "provider_requests": 6385,
+    "boundary_replays": 160,
+    "graphs": 480,
+    "gpt_baseline_offline_rescores": 120,
+    "credential_scan_performed": 1
+  },
+  "models": [
+    {
+      "alias": "muse",
+      "model": "meta/muse-glimmer-30b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 40,
+      "base_scored": 60,
+      "long_context_passes": 36,
+      "long_context_scored": 60,
+      "official_passes": 76,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1897,
+      "input_tokens": 16309879,
+      "output_tokens": 321936,
+      "estimated_cost_usd": 5.2792869,
+      "api_reported_cost_usd": 1.62736208,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3603,
+        "median": 7500,
+        "max": 22135
+      }
+    },
+    {
+      "alias": "qwen",
+      "model": "qwen/qwen3.8-27b",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 108,
+        "model_failure": 12
+      },
+      "scored_repetitions": 120,
+      "base_passes": 32,
+      "base_scored": 60,
+      "long_context_passes": 26,
+      "long_context_scored": 60,
+      "official_passes": 58,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1612,
+      "input_tokens": 13872561,
+      "output_tokens": 326281,
+      "estimated_cost_usd": 0.974961135,
+      "api_reported_cost_usd": 1.378943036,
+      "failed_requests": 12,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 3301,
+        "median": 7337.5,
+        "max": 31380
+      }
+    },
+    {
+      "alias": "gemini",
+      "model": "google/gemini-3-flash-preview",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 43,
+      "base_scored": 60,
+      "long_context_passes": 45,
+      "long_context_scored": 60,
+      "official_passes": 88,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1393,
+      "input_tokens": 6970941,
+      "output_tokens": 51910,
+      "estimated_cost_usd": 3.6412005,
+      "api_reported_cost_usd": 2.0681472,
+      "failed_requests": 0,
+      "requests_without_usage": 0,
+      "input_tokens_per_call": {
+        "min": 2158,
+        "median": 3878,
+        "max": 15311
+      }
+    },
+    {
+      "alias": "claude",
+      "model": "anthropic/claude-sonnet-4.5",
+      "trajectories_found": 120,
+      "trajectory_statuses": {
+        "complete": 120
+      },
+      "scored_repetitions": 120,
+      "base_passes": 37,
+      "base_scored": 60,
+      "long_context_passes": 43,
+      "long_context_scored": 60,
+      "official_passes": 80,
+      "eligible_boundaries": 40,
+      "no_eligible_boundary": 0,
+      "graphs": 120,
+      "api_calls": 1501,
+      "input_tokens": 12576759,
+      "output_tokens": 167239,
+      "estimated_cost_usd": 40.238862,
+      "api_reported_cost_usd": 9.03984945,
+      "failed_requests": 1,
+      "requests_without_usage": 1,
+      "input_tokens_per_call": {
+        "min": 3626,
+        "median": 6796,
+        "max": 23292
+      }
+    }
+  ],
+  "gpt_baseline": {
+    "alias": "gpt_baseline",
+    "model": "gpt-5.1",
+    "base_passes": 28,
+    "base_scored": 60,
+    "long_context_passes": 19,
+    "long_context_scored": 60,
+    "official_passes": 47,
+    "scored_repetitions": 120
+  },
+  "budget": {
+    "spent_usd": 14.17138479600006,
+    "pending": {},
+    "completed_attempts": 6407,
+    "uncertain_attempts": [
+      "419bda35dcc9433d9e5bbdc68fd0aecb",
+      "76951560ecd34db3a5f252cd0df3b792"
+    ],
+    "prior_greeting_cost_usd": 0.00028987,
+    "documented_service_discount_usd": 36.59648127899994,
+    "priced_rows_checked": 6405
+  },
+  "notes": [
+    "GPT used Responses; these four models use Chat Completions as requested.",
+    "GPT left temperature/output limit unspecified; OpenRouter uses temperature=0 and a 4096 output cap.",
+    "Component and graph counts use the same o200k_base proxy as GPT; these are not native model tokenizer counts.",
+    "No fresh model-dependent ranking; all models reuse the frozen GPT task selection.",
+    "No GPT trajectories or tool outputs are reused as other models' generated Identity histories.",
+    "Each model generates its own histories; inputs necessarily diverge after its own tool calls."
+  ]
+}

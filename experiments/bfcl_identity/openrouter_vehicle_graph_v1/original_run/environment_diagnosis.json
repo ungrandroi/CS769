@@ -1,0 +1,567 @@
+{
+  "policy": "fresh_optional_lists_for_post_tweet_and_frozen_initial_config_order",
+  "models": {
+    "gpt_baseline": {
+      "trajectories": 120,
+      "statuses": {
+        "complete": 120
+      },
+      "affected": 0,
+      "clean_replay_provisional_passes": {
+        "multi_turn_base": 28,
+        "multi_turn_long_context": 19
+      }
+    },
+    "muse": {
+      "trajectories": 120,
+      "statuses": {
+        "complete": 120
+      },
+      "affected": 0,
+      "clean_replay_provisional_passes": {
+        "multi_turn_base": 40,
+        "multi_turn_long_context": 36
+      }
+    },
+    "qwen": {
+      "trajectories": 120,
+      "statuses": {
+        "complete": 108,
+        "model_failure": 12
+      },
+      "affected": 7,
+      "clean_replay_provisional_passes": {
+        "multi_turn_base": 32,
+        "multi_turn_long_context": 26
+      }
+    },
+    "gemini": {
+      "trajectories": 120,
+      "statuses": {
+        "complete": 120
+      },
+      "affected": 21,
+      "clean_replay_provisional_passes": {
+        "multi_turn_base": 43,
+        "multi_turn_long_context": 45
+      }
+    },
+    "claude": {
+      "trajectories": 120,
+      "statuses": {
+        "complete": 120
+      },
+      "affected": 0,
+      "clean_replay_provisional_passes": {
+        "multi_turn_base": 37,
+        "multi_turn_long_context": 43
+      }
+    }
+  },
+  "affected": [
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_68",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_68/rep_0.json.gz",
+      "sha256": "9ea3ca89603f82e5a353698d247a4b107059eda22528e1ad27cdb685d40e6d78",
+      "first_divergent_request": 16,
+      "mismatches": [
+        {
+          "request_index": 16,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_86/rep_0.json.gz",
+      "sha256": "2e453084c63d5da82c92778cff8edf423f33a33f5519a4b412e8e188b8963bd3",
+      "first_divergent_request": 11,
+      "mismatches": [
+        {
+          "request_index": 11,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_86/rep_1.json.gz",
+      "sha256": "1d9a17ab58fb5abc3e922ddb912e7627467936fcb38f50444c4d25f0beba9fcc",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_86/rep_2.json.gz",
+      "sha256": "cea987a38b63ada9679eed79497bb89586e4a2ea9bde220f22059c5a83d526f8",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_88/rep_0.json.gz",
+      "sha256": "5f0a81ada6796af635b20223f9910d6e920949a0f4cdf40f93d5e103c0f7009c",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_88/rep_1.json.gz",
+      "sha256": "650b8f73b3c088556871a5e8c64397ce263af9a44496c7535811f6b8661332b8",
+      "first_divergent_request": 10,
+      "mismatches": [
+        {
+          "request_index": 10,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "qwen",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/qwen/identity/multi_turn_long_context_88/rep_2.json.gz",
+      "sha256": "1d302d114846524a109b0474efbcdf832c3bd2c126490e9d6505fbbb62520c8a",
+      "first_divergent_request": 10,
+      "mismatches": [
+        {
+          "request_index": 10,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_52",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_52/rep_0.json.gz",
+      "sha256": "8d7884e54c65d6a927bcbae8cdc6f493d1f859183369aff17c87aeb979336418",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#RoadTrip'],content='Tires checked and engine purring smoothly! @AutoUpdates')",
+          "recorded_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_52",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_52/rep_1.json.gz",
+      "sha256": "2af8033f7b4d45e8e2ccade073f79fd45838e6c92f17060e58ec5cf7d0d6a942",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Tires checked and engine purring smoothly! @AutoUpdates',tags=['#RoadTrip'])",
+          "recorded_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_52",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_52/rep_2.json.gz",
+      "sha256": "c7c3b198ff96e8645b1ce27e9ec26b012a874160845304bc7716b955d8f8f64a",
+      "first_divergent_request": 8,
+      "mismatches": [
+        {
+          "request_index": 8,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#RoadTrip'],content='Tires checked and engine purring smoothly! @AutoUpdates')",
+          "recorded_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 10, \"username\": \"roadtripper2023\", \"content\": \"Tires checked and engine purring smoothly! @AutoUpdates\", \"tags\": [\"#RoadTrip\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_68",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_68/rep_0.json.gz",
+      "sha256": "e6411ff8d220a193ddafe80931a1cbcf79c2c28145137037d056ebc8a817f12a",
+      "first_divergent_request": 15,
+      "mismatches": [
+        {
+          "request_index": 15,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_68",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_68/rep_1.json.gz",
+      "sha256": "935e01895148f61e8c1ebcf9d0aead5572493ba9fd62aee16c71ec0eded3dc3b",
+      "first_divergent_request": 14,
+      "mismatches": [
+        {
+          "request_index": 14,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_68",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_68/rep_2.json.gz",
+      "sha256": "0ef1a299d0e84a225776cbc9f9f312632922b707921922f7efa1a018934b12a1",
+      "first_divergent_request": 16,
+      "mismatches": [
+        {
+          "request_index": 16,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_86",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_86/rep_0.json.gz",
+      "sha256": "3dde5fdef96c1fd89ae7524bc37699714b0a1321d1b90a613c2a64a81b9e5747",
+      "first_divergent_request": 6,
+      "mismatches": [
+        {
+          "request_index": 6,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#Journey', '#SmoothRide', '#Grateful'],content='Thank you to our vehicle for a smooth start!')",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_86",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_86/rep_1.json.gz",
+      "sha256": "5f5f76e282605638704e31149e6d81d63e885b5cfb58a6a7521ef949ca02b7a2",
+      "first_divergent_request": 7,
+      "mismatches": [
+        {
+          "request_index": 7,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_86",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_86/rep_2.json.gz",
+      "sha256": "1163ac3fc6eafbec1c95983bdbc56a205d7b449e012ebe0e7895995299a584f2",
+      "first_divergent_request": 6,
+      "mismatches": [
+        {
+          "request_index": 6,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_88",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_88/rep_0.json.gz",
+      "sha256": "e7f4a21dbe5213a37009eee9c75af2d8a192614d21de8da10167992998e14536",
+      "first_divergent_request": 7,
+      "mismatches": [
+        {
+          "request_index": 7,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_88",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_88/rep_1.json.gz",
+      "sha256": "f29cc2b067da1b421eadbdd68a75f1b34b5c3273cc5596d99ea39379adefd261",
+      "first_divergent_request": 5,
+      "mismatches": [
+        {
+          "request_index": 5,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_base_88",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_base_88/rep_2.json.gz",
+      "sha256": "608e30227dd6e433952ff09ccc61a535bff7ce982c213e06b972e35c74c2af9c",
+      "first_divergent_request": 5,
+      "mismatches": [
+        {
+          "request_index": 5,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#RoadTrip', '#Adventure', '#Exploring'],content='Embarking on an exciting road trip from SF to Rivermist!')",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_68",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_68/rep_0.json.gz",
+      "sha256": "ee51fd120f3463cba49f3c82d21f28fa6f37122a581a2aa3428f537866b9e217",
+      "first_divergent_request": 16,
+      "mismatches": [
+        {
+          "request_index": 16,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#Roadtrip', '#Adventure'],content='Starting my road trip with a car that is fully prepared and raring to go!')",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_68",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_68/rep_1.json.gz",
+      "sha256": "7b027a837dba61a825d9836552032f3953a4ca9dbf56e0e72ce1e509f517079c",
+      "first_divergent_request": 14,
+      "mismatches": [
+        {
+          "request_index": 14,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#Roadtrip', '#Adventure'],content='Starting my road trip with a car that is fully prepared and raring to go!')",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_68",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_68/rep_2.json.gz",
+      "sha256": "0d423be6a6bd759189b28485cc4298af35b2d5a3cf4453db5e278595a585a2fb",
+      "first_divergent_request": 16,
+      "mismatches": [
+        {
+          "request_index": 16,
+          "turn_index": 4,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Starting my road trip with a car that is fully prepared and raring to go!',tags=['#Roadtrip', '#Adventure'])",
+          "recorded_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 5, \"username\": \"roadtripper23\", \"content\": \"Starting my road trip with a car that is fully prepared and raring to go!\", \"tags\": [\"#Roadtrip\", \"#Adventure\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_86/rep_0.json.gz",
+      "sha256": "083b690a29fffa888295b16173c71a1b350e4cb7739f85e4bef6715fe024032c",
+      "first_divergent_request": 6,
+      "mismatches": [
+        {
+          "request_index": 6,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_86/rep_1.json.gz",
+      "sha256": "86f1cba9aa8ab67b435336056be6f9f2b5ebbca1874427ed255849430f0df7b3",
+      "first_divergent_request": 6,
+      "mismatches": [
+        {
+          "request_index": 6,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Thank you to our vehicle for a smooth start!',tags=['#Journey', '#SmoothRide', '#Grateful'])",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_86",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_86/rep_2.json.gz",
+      "sha256": "424cebdc02a9101ab0a606686ae8cd8ad038f4aea448e0e0045fcf1344025616",
+      "first_divergent_request": 6,
+      "mismatches": [
+        {
+          "request_index": 6,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#Journey', '#SmoothRide', '#Grateful'],content='Thank you to our vehicle for a smooth start!')",
+          "recorded_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 3, \"username\": \"traveler123\", \"content\": \"Thank you to our vehicle for a smooth start!\", \"tags\": [\"#Journey\", \"#SmoothRide\", \"#Grateful\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 0,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_88/rep_0.json.gz",
+      "sha256": "2d74f73270e6bcb3b6fe63cc9a4a7a6f0f9ef58fea5f0967ae6b67f322aa866a",
+      "first_divergent_request": 5,
+      "mismatches": [
+        {
+          "request_index": 5,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 1,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_88/rep_1.json.gz",
+      "sha256": "51deb5c8af730fc9404b3e2f355a65818ce4ef4765b297b04ade0674da07ce20",
+      "first_divergent_request": 5,
+      "mismatches": [
+        {
+          "request_index": 5,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(content='Embarking on an exciting road trip from SF to Rivermist!',tags=['#RoadTrip', '#Adventure', '#Exploring'])",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    },
+    {
+      "alias": "gemini",
+      "entry_id": "multi_turn_long_context_88",
+      "repetition": 2,
+      "path": "/home/sliang85/openrouter_comparison/results/vehicle_graph_v1/models/gemini/identity/multi_turn_long_context_88/rep_2.json.gz",
+      "sha256": "97cd381d11da102c0a0fe14d585b9ed82c365afdeafbbd4d84a4d45d65ae3bbb",
+      "first_divergent_request": 5,
+      "mismatches": [
+        {
+          "request_index": 5,
+          "turn_index": 2,
+          "function": "post_tweet",
+          "python_call": "post_tweet(tags=['#RoadTrip', '#Adventure', '#Exploring'],content='Embarking on an exciting road trip from SF to Rivermist!')",
+          "recorded_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": [\"@TravelBuddy\", \"@RoadsideAssistance\", \"@TravelBuddy\"]}",
+          "clean_result": "{\"id\": 0, \"username\": \"john\", \"content\": \"Embarking on an exciting road trip from SF to Rivermist!\", \"tags\": [\"#RoadTrip\", \"#Adventure\", \"#Exploring\"], \"mentions\": []}"
+        }
+      ]
+    }
+  ]
+}

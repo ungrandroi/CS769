@@ -1,0 +1,26 @@
+Four existing OpenRouter models: tool-history histograms and empirical CDFs.
+No new inference or GitHub publication. Frozen source records are unchanged.
+
+Each model has 20 frozen training scenario families, Base/Long Context,
+three repetitions: 60 available runs per form. The supplied GPT figure
+instead uses 50 screening families, one run per form. Cohorts differ.
+
+As in the GPT source chart, only complete/complete_step_limit runs are
+plotted. Qwen excludes 5 Base and 7 Long Context model-failure runs;
+the other three models include all 60 runs per form. All 480 source
+runs, including exclusions, are listed in trajectory_token_maxima.csv.
+
+Metric: the maximum recorded per-request tool_history_json_tokens.
+The frozen counter sums canonical JSON tokens in assistant tool-call
+messages and tool-result messages, using o200k_base. User tasks and tool
+schemas are excluded. Counts are local proxies, not native billed tokens.
+Retained message metadata and API message formats can differ by model.
+No success-score filter is applied to complete trajectories.
+
+Charts follow the GPT rule of 17 bins spanning zero to each model
+cohort's maximum. The panels therefore have different x ranges/bin widths.
+Each panel overlays Base and Long Context with the same bins.
+CDF grey markers: 1000, 2000, 4000 and 8192 local tokens.
+
+Reproduce: python plot_history_token_distributions.py --source-root
+PATH_TO_vehicle_graph_v1_corrected --output-dir PATH_TO_NEW_OUTPUT
