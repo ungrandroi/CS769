@@ -37,7 +37,8 @@
     "rule": "last_call_fallback",
     "penultimate_history_tokens": 886,
     "history_tokens": 954,
-    "remaining_actual_calls": 1
+    "remaining_actual_calls": 1,
+    "position": "before_model_request"
   },
   "repeat_results": [
     {
@@ -13837,6 +13838,7 @@
       "executed_calls": 1
     },
     {
+      "compaction_before": true,
       "request": {
         "input": [
           {

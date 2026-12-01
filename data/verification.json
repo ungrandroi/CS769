@@ -47,7 +47,7 @@
     "BFCL/end_of_user_turns": 75
   },
   "cp_history_at_most_1000": 4,
-  "json_bytes": 339181447,
+  "json_bytes": 339190572,
   "checks": [
     "source file SHA-256",
     "exported records match sources",
@@ -56,6 +56,10 @@
     "exact quotas and unique filenames",
     "tokenizer remeasurement at compaction point",
     "tool call-observation pairing",
-    "one or two original calls remaining"
-  ]
+    "one or two original calls remaining",
+    "exactly one before-request marker per trajectory",
+    "one-based request and actual-call positions agree with index",
+    "original payload and metadata preserved after removing annotations"
+  ],
+  "compaction_markers_verified": 125
 }

@@ -37,7 +37,8 @@
     "rule": "penultimate_call",
     "penultimate_history_tokens": 1433,
     "history_tokens": 1433,
-    "remaining_actual_calls": 2
+    "remaining_actual_calls": 2,
+    "position": "before_model_request"
   },
   "repeat_results": [
     {
@@ -16452,6 +16453,7 @@
       "executed_calls": 0
     },
     {
+      "compaction_before": true,
       "request": {
         "input": [
           {

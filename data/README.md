@@ -14,6 +14,10 @@ The script uses the bundle constants and unpacking function supplied by AppWorld
 
 Each trajectory JSON includes the original request/response records and paired observations, the results of all three repeats, and hashes of the source files. `records[compaction_point.request_index].request` is the exact request at the compaction boundary. Subsequent records and final scores are retained for analysis. The API passwords and account tokens appearing inside AppWorld observations belong to its simulated environment.
 
+Search a trajectory for `"compaction_before": true` to jump directly to the marked record. Compaction happens before sending that record's model request. The top-level `compaction_point` supplies its zero-based `request_index`, one-based `request_number` and `before_actual_call_number`, preceding history tokens, and remaining actual calls. The index CSV also includes `cp_request_number`, `cp_before_actual_call_number`, and `cp_completed_actual_calls`. These annotations sit outside the original model request and response. The `metrics` object retains historical measurements from the collection stage.
+
+The unpacking script can upgrade an existing AppWorld file whose hash matches a recorded previous publication. It preserves locally modified files by reporting a conflict before restoring any files.
+
 The [all-runs table](all-runs.csv) summarizes 867 candidate repeats. The selected JSON files contain the full records for the 125 exported trajectories. Historical source paths in the metadata identify the local collection workspace. [Machine-readable rules](selection-rules.json) preserve the candidate order, quotas and tie-breaking rules. [Tokenizer provenance](tokenizer.json) records the common offline Qwen tokenizer and template used to measure tool history. The [file manifest](manifest.json) contains hashes for all 125 trajectory files and the AppWorld bundle.
 
 The local collection environment used AppWorld 0.1.3.post1 and Python 3.12 to create and restore the bundle.

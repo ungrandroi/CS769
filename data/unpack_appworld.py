@@ -22,6 +22,7 @@ def main():
     check(archive, bundle)
     with tempfile.TemporaryDirectory() as temporary:
         unpack_bundle(str(archive), temporary, PASSWORD, SALT)
+        restore = []
         for entry in bundle['members']:
             name = Path(entry['file'])
             if name.is_absolute() or '..' in name.parts or name.parts[0] != 'AppWorld':
@@ -29,11 +30,15 @@ def main():
             check(Path(temporary) / name, entry)
             target = data / name
             if target.exists():
-                check(target, entry)
-        for entry in bundle['members']:
+                digest = hashlib.sha256(target.read_bytes()).hexdigest()
+                if digest == entry['sha256']:
+                    check(target, entry)
+                    continue
+                if digest not in entry.get('previous_sha256', []):
+                    raise ValueError(f'Existing file differs from published versions: {name}')
+            restore.append(entry)
+        for entry in restore:
             target = data / entry['file']
-            if target.exists():
-                continue
             target.parent.mkdir(parents=True, exist_ok=True)
             staging = target.with_suffix(target.suffix + '.tmp')
             shutil.copyfile(Path(temporary) / entry['file'], staging)

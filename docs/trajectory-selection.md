@@ -47,6 +47,8 @@
 
 `request_index` 为从零开始的模型请求位置，`before_actual_call_number` 为从一开始的实际调用序号。文字响应和协议拒绝可能造成两者不同。`remaining_actual_calls` 为原始 Identity 轨迹从该请求起剩余的实际调用数，取值为 1 或 2。压缩续跑可以产生不同的调用路径和长度。
 
+每条轨迹在对应的 `records` 项上直接标有 `"compaction_before": true`，表示在发送这一项的模型请求前进行压缩。文件顶部的 `compaction_point.position` 为 `before_model_request`，`request_number` 给出从一开始的请求序号。[索引表](../data/index.csv)同时列出 `cp_request_number`、`cp_before_actual_call_number` 和 `cp_completed_actual_calls`。标记位于请求对象之外，属于实验注释。`metrics` 中保留的历史采集边界字段用于追溯原始测量。
+
 这个选点方法使用完整 Identity 轨迹定位边界，属于离线实验设计。输入压缩器和续跑模型的消息取自该请求中已经可见的 `input` 与 `tools`。后续记录、最终评分及其它重复只用于实验分析。
 
 ## 新题目补齐
