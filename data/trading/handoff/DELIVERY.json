@@ -1,0 +1,38 @@
+{
+  "archives": [
+    {
+      "file": "BFCL_Trading_Stages123_Handoff.zip",
+      "files": 22043,
+      "bytes": 177056147,
+      "sha256": "9d054aedc556f311d375548610727a4c9f809a44390fcfb61bd61efb223c531e"
+    },
+    {
+      "file": "BFCL_Trading_FullTrajectories_SANITIZED.zip",
+      "files": 602,
+      "bytes": 225494956,
+      "sha256": "c15096dfb580a7f363f0d1d742d83aa52fc1a3509db11ba89be971c336c98c87"
+    }
+  ],
+  "validation": {
+    "references": 200,
+    "checkpoints": 200,
+    "graphs": 600,
+    "merged_scores": 600,
+    "full_original_trajectories_in_main": false,
+    "full_sanitized_trajectories_in_companion": 600,
+    "index_and_core_json_links_verified": 13286,
+    "privacy": {
+      "files_scanned": 22639,
+      "api_key_pattern_hits": 0,
+      "unmasked_runtime_credential_values": 0,
+      "excluded_auth_or_env_files": 0
+    },
+    "credential_alias_count": 11,
+    "visible_graph_views_privacy_rebuilt": 9,
+    "api_calls": 0,
+    "originals_modified": false,
+    "auxiliary_source_and_trajectory_links_verified": 21222,
+    "protocol_local_links_verified": true
+  },
+  "archive_crc_test": "passed"
+}

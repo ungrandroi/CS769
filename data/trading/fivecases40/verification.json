@@ -1,0 +1,45 @@
+{
+  "planned": 40,
+  "scored": 40,
+  "official_success": 34,
+  "official_failure": 6,
+  "score_exception": 0,
+  "not_run": 0,
+  "infrastructure_faults": 0,
+  "requests": 333,
+  "continuation_requests": 312,
+  "editing_summary_requests": 21,
+  "total_cost_usd": "4.268406750",
+  "retained123_cost_usd": "0.840019000",
+  "additional4_cost_usd": "3.428387750",
+  "continuation_cost_usd": "2.773732000",
+  "editing_summary_cost_usd": "1.494674750",
+  "input_tokens": 10458743,
+  "cached_input_subset_tokens": 8120064,
+  "output_tokens": 33005,
+  "reasoning_tokens": 0,
+  "total_tokens": 10491748,
+  "usage_complete": true,
+  "unknown_cost_requests": 0,
+  "invoice_verified": false,
+  "all_40_score_summary_csv_match": true,
+  "all_40_initial_memory_native_inputs_verified": true,
+  "all333_cost_usage_match": true,
+  "all_40_initial_environments_match_checkpoint": true,
+  "source_freeze_intact": true,
+  "failure_counts_by_scene": {
+    "129": 5,
+    "135": 1
+  },
+  "removed_batches": {
+    "get_stock_info": 13,
+    "add_to_watchlist,get_watchlist": 2
+  },
+  "all_stop_reasons": {
+    "complete": 40
+  },
+  "API_calls_during_review": 0,
+  "reruns": 0,
+  "identity_local_counting_correction": "canonical vs native wire empty metadata; no message content/tool-call loss",
+  "full_end_to_end_timing": "not_fully_recorded"
+}

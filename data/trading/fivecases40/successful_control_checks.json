@@ -1,0 +1,32 @@
+[
+  {
+    "scene": 129,
+    "group": "evidence_v0",
+    "resolve_step": 8,
+    "write_matches_public_quoted_text": true,
+    "actual_user_request_preserved": true,
+    "first_step_calls": [
+      "place_order"
+    ]
+  },
+  {
+    "scene": 129,
+    "group": "st_delete1",
+    "resolve_step": 9,
+    "write_matches_public_quoted_text": true,
+    "actual_user_request_preserved": true,
+    "first_step_calls": [
+      "get_stock_info"
+    ]
+  },
+  {
+    "scene": 129,
+    "group": "event_delete1",
+    "resolve_step": 8,
+    "write_matches_public_quoted_text": true,
+    "actual_user_request_preserved": true,
+    "first_step_calls": [
+      "get_stock_info"
+    ]
+  }
+]
