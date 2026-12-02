@@ -1,17 +1,24 @@
 {
-  "status": "large archives not included in Git working tree; upload separately as release assets or team storage",
+  "status": "published_release_assets_verified",
   "archives": [
     {
       "file": "BFCL_Trading_Stages123_Handoff.zip",
       "files": 22043,
       "bytes": 177056147,
-      "sha256": "9d054aedc556f311d375548610727a4c9f809a44390fcfb61bd61efb223c531e"
+      "sha256": "9d054aedc556f311d375548610727a4c9f809a44390fcfb61bd61efb223c531e",
+      "download_url": "https://github.com/ungrandroi/CS769/releases/download/jiato-trading-data-20261201/BFCL_Trading_Stages123_Handoff.zip",
+      "release_size_display": "169 MB"
     },
     {
       "file": "BFCL_Trading_FullTrajectories_SANITIZED.zip",
       "files": 602,
       "bytes": 225494956,
-      "sha256": "c15096dfb580a7f363f0d1d742d83aa52fc1a3509db11ba89be971c336c98c87"
+      "sha256": "c15096dfb580a7f363f0d1d742d83aa52fc1a3509db11ba89be971c336c98c87",
+      "download_url": "https://github.com/ungrandroi/CS769/releases/download/jiato-trading-data-20261201/BFCL_Trading_FullTrajectories_SANITIZED.zip",
+      "release_size_display": "215 MB"
     }
-  ]
+  ],
+  "release_url": "https://github.com/ungrandroi/CS769/releases/tag/jiato-trading-data-20261201",
+  "release_tag": "jiato-trading-data-20261201",
+  "verification_record": "handoff/RELEASE_VERIFICATION.json"
 }

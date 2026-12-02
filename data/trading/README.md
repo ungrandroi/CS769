@@ -6,14 +6,27 @@
 
 - fivecases40/：固定GPT Long场景123、124、129、135、119的8组单次续跑，40/40官方评分，34成功、6失败；HTML、图、完整结果CSV、费用/用量和失败分析。原123不重跑，新4题费用3.428387750USD，五题总4.268406750USD，按实际usage及冻结价计价，非平台账单。
 - handoff/：此前600项Identity、200参考/断点和600图的交付清单及脱敏核验记录。完整轨迹、请求及恢复状态不在本Git目录内，见下方两个大包。
-- ARTIFACTS.json：两个大包的文件名、大小、SHA-256。下载位置尚未登记，不能据此认为大包已上传。
+- [ARTIFACTS.json](ARTIFACTS.json)：两个已发布数据包的直接下载链接、精确字节大小与SHA-256；[核验记录](handoff/RELEASE_VERIFICATION.json)。
 
-## 完整历史数据包（需另行分发）
+## 完整历史数据包（已发布）
 
-1. BFCL_Trading_Stages123_Handoff.zip，177056147字节：200参考/断点及恢复、600图与渲染请求、600项合并官方评分、实际请求/响应脱敏副本、固定源码与复现说明。
-2. BFCL_Trading_FullTrajectories_SANITIZED.zip，225494956字节：600条完整结构的脱敏轨迹副本。
+[GitHub Release：jiato-trading-data-20261201](https://github.com/ungrandroi/CS769/releases/tag/jiato-trading-data-20261201)
 
-两个包均超过普通Git单文件100MiB限制，不要git add；应放GitHub Release附件或团队存储，再在本README登记真实下载链接。两包不含API key、环境变量、真实认证日志、虚拟环境或隐藏GT。使用真实request.json，不能依赖旧轨迹内曾有共享引用问题的request快照。环境状态只供恢复，不能送给agent/压缩器；不得把断点后记录送入断点请求。
+| 数据包 | 下载 | 大小 | 内容 |
+|---|---|---:|---|
+| BFCL_Trading_Stages123_Handoff.zip | [下载前三步交接包](https://github.com/ungrandroi/CS769/releases/download/jiato-trading-data-20261201/BFCL_Trading_Stages123_Handoff.zip) | 177,056,147字节（约168.85 MiB） | 200参考/断点及恢复、600图与渲染请求、600项合并官方评分、实际请求/响应脱敏副本、固定源码与复现说明 |
+| BFCL_Trading_FullTrajectories_SANITIZED.zip | [下载600条完整脱敏轨迹](https://github.com/ungrandroi/CS769/releases/download/jiato-trading-data-20261201/BFCL_Trading_FullTrajectories_SANITIZED.zip) | 225,494,956字节（约215.05 MiB） | 600条完整结构的脱敏轨迹副本 |
+
+SHA-256（2026-12-01已核对GitHub发布摘要、本地ZIP实际哈希和原清单一致）：
+
+```text
+9d054aedc556f311d375548610727a4c9f809a44390fcfb61bd61efb223c531e  BFCL_Trading_Stages123_Handoff.zip
+c15096dfb580a7f363f0d1d742d83aa52fc1a3509db11ba89be971c336c98c87  BFCL_Trading_FullTrajectories_SANITIZED.zip
+```
+
+下载Release的Assets列表中这两个具名ZIP；GitHub自动生成的Source code (zip/tar.gz)是标签对应的仓库源码快照，不是上述数据包。ZIP作为Release附件分发，未加入Git历史，原始数据不变。可用PowerShell的`Get-FileHash -Algorithm SHA256 <文件路径>`校验下载文件。
+
+两包可解压到同一短目录，先阅读交接包内README.md；索引按包根目录的相对路径解析。主包可校验、恢复和构图，完整轨迹包用于查阅完整轨迹。两包不含API key、环境变量、真实认证日志、虚拟环境或隐藏GT。使用真实request.json，不能依赖旧轨迹内曾有共享引用问题的request快照。环境状态只供恢复，不能送给agent/压缩器；不得把断点后记录送入断点请求。它们是可复用的脱敏传输副本，不是逐字节原始日志。
 
 ## 与trajectory-selection规范的关系
 
