@@ -11,7 +11,8 @@ def main():
         if model['alias'] == 'claude':
             cat = read(HERE/'public/haiku_endpoints.json')['data']
             endpoint = next(e for e in cat['endpoints'] if e['tag'] == 'anthropic')
-            model.update(alias='haiku55', id=cat['id'], canonical_slug=cat.get('canonical_slug',cat['id']),
+            model_catalog=read(HERE/'public/haiku_model_catalog.json')
+            model.update(alias='haiku55', id=cat['id'], canonical_slug=model_catalog['canonical_slug'],
                          provider_name='Anthropic', provider_tag='anthropic', pricing=endpoint['pricing'],
                          context_length=endpoint['context_length'], supported_parameters=endpoint['supported_parameters'],
                          reasoning_request={'enabled': False}, reasoning_mode='off',
@@ -30,7 +31,7 @@ def main():
         model['platform'] = 'openai' if model['alias']=='gpt' else 'openrouter'
         model['minimum_interval_seconds'] = 3.2
         model['paid_validation'] = 'not_run'
-    cfg = {'version':'bfcl-trading-corrected-v2-r1-20261203', 'seed':42, 'models':models,
+    cfg = {'version':'bfcl-trading-corrected-v2-r2-20261203', 'seed':42, 'models':models,
            'max_output_tokens':4096, 'max_decisions_per_user_turn':64, 'max_additional_http429_retries':2,
            'budget':{'new_local_cap_usd':None,'authorized_by_user':'2026-12-03 no additional spending cap',
                      'old_ledgers_immutable':True,'unknown_cost_not_zero':True,'platform_quota_errors_pause':True},

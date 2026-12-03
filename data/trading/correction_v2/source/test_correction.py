@@ -177,4 +177,12 @@ class Tests(unittest.TestCase):
             with patch.object(net,'HERE',root),patch.dict(os.environ,{'OPENAI_API_KEY':'unit-test-not-a-real-credential'}),self.assertRaisesRegex(net.Pause,'Reservation persisted'):
                 net.send(m,body,root/'logical','test',lambda *a,**k:self.fail('resent'))
 
+    def test_16_Haiku_catalog_canonical_response_is_same_fixed_model(self):
+        m=next(m for m in CFG['models'] if m['alias']=='haiku55')
+        self.assertEqual(m['canonical_slug'],'anthropic/claude-haiku-5.5-20261007')
+        response=self.fake_response(m);response['model']=m['canonical_slug']
+        self.assertEqual(net.validate(m,response)['mode'],'off')
+        response['model']='anthropic/claude-sonnet-4.5'
+        with self.assertRaisesRegex(net.Pause,'model mismatch'):net.validate(m,response)
+
 if __name__=='__main__':unittest.main(verbosity=2)
