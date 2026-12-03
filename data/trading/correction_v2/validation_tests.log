@@ -23,8 +23,9 @@ resume_only user 4/4 request 5 decision 1/64
 test_13_resume_does_not_reexecute_committed_tools (__main__.Tests.test_13_resume_does_not_reexecute_committed_tools) ... ok
 test_14_protocol_rejections_are_not_actual_call_numbers (__main__.Tests.test_14_protocol_rejections_are_not_actual_call_numbers) ... ok
 test_15_reservation_without_request_is_not_paid_twice (__main__.Tests.test_15_reservation_without_request_is_not_paid_twice) ... ok
+test_16_Haiku_catalog_canonical_response_is_same_fixed_model (__main__.Tests.test_16_Haiku_catalog_canonical_response_is_same_fixed_model) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 2.464s
+Ran 16 tests in 3.393s
 
 OK

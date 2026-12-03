@@ -8,7 +8,7 @@
 | Gemini3FlashPreview | OpenRouter / google-ai-studio | effort=minimal，最低而非关闭 | 保留已有缓存；旧1101/1385请求实际读取>0 |
 | ClaudeHaiku5.5 | OpenRouter / anthropic | reasoning.enabled=false | 顶层cache_control={type:ephemeral}；新模型实际效果待首次运行验证 |
 
-公开目录核验不等于账户能调用。新响应在执行工具前核验model/provider、reasoning usage及返回字段；off请求若出现正数reasoning token或推理文本会保存并暂停。未返回reasoning usage只能标记未报告，不能虚构server_effort_confirmed。缓存是请求配置及服务端缓存命中，并非删改实验内容；开启不保证每次命中，最短长度/TTL/固定前缀仍影响命中。
+公开目录核验不等于账户能调用。Haiku公开API请求ID为anthropic/claude-haiku-5.5，目录canonical_slug为anthropic/claude-haiku-5.5-20261007；仅接受这两个对应身份，不允许Sonnet或其他模型回退。新响应在执行工具前核验model/provider、reasoning usage及返回字段；off请求若出现正数reasoning token或推理文本会保存并暂停。未返回reasoning usage只能标记未报告，不能虚构server_effort_confirmed。缓存是请求配置及服务端缓存命中，并非删改实验内容；开启不保证每次命中，最短长度/TTL/固定前缀仍影响命中。
 
 Qwen/Gemini端点目录的supports_implicit_caching标志与历史实际cache read存在差异；按真实usage记录，不因目录单一标志把已观测命中改成零，也不为此无依据重跑。Haiku首次返回仍需核查，失败不自动换Sonnet或其他provider。
 

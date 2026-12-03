@@ -1,5 +1,5 @@
 {
-  "version": "bfcl-trading-corrected-v2-r1-20261203",
+  "version": "bfcl-trading-corrected-v2-r2-20261203",
   "seed": 42,
   "models": [
     {
@@ -209,7 +209,7 @@
     {
       "alias": "haiku55",
       "id": "anthropic/claude-haiku-5.5",
-      "canonical_slug": "anthropic/claude-haiku-5.5",
+      "canonical_slug": "anthropic/claude-haiku-5.5-20261007",
       "provider_tag": "anthropic",
       "provider_name": "Anthropic",
       "context_length": 1000000,
