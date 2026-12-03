@@ -1,17 +1,17 @@
 {
-  "content_scope": "historical reports and handoff receipts only; no raw trajectory archives or new-standard selected JSON",
+  "content_scope": "historical reports/unchanged release assets plus correction protocol, source and honest pending-run status",
   "files": {
     ".gitattributes": {
       "bytes": 21,
       "sha256": "d52819fcfcc346c0c10a630c519d3045b4f9297e92f2de18338775c687c37b25"
     },
     "ARTIFACTS.json": {
-      "bytes": 1051,
-      "sha256": "1c60166e3347f8e4621b6c20383a8f7d005d261a442ab91005b349dd206b2b5e"
+      "bytes": 1230,
+      "sha256": "4330083774da15c7ea237129085f4481272689b5fa876d41fd6ebda7202c8d9e"
     },
     "README.md": {
-      "bytes": 4200,
-      "sha256": "e869607fefbdbe3acc11125c4114ca8bce2ea4d62b064a1947d6f3e0a9328aee"
+      "bytes": 4818,
+      "sha256": "b22ffaa540a76d0c86bedae40727c25c40bcd2ef022f713936f7e373a7aa0eaa"
     },
     "fivecases40/comparison.png": {
       "bytes": 318450,
@@ -72,6 +72,114 @@
     "handoff/RELEASE_VERIFICATION.json": {
       "bytes": 1945,
       "sha256": "3fe2ad9d75a90140d80ff0c70626431737527040cdafb1d3a0fcfc7b32b51c13"
+    },
+    "correction_v2/config.json": {
+      "bytes": 8520,
+      "sha256": "1c5f52f8dec327038ae6b5a971da7536748c21034dad3f8dc4d83af6c27be8ee"
+    },
+    "correction_v2/counter_source.json": {
+      "bytes": 408,
+      "sha256": "4c289a8de223c3df007c4abb1315939e7571b2c4940bfaa99300fbe279d9cf60"
+    },
+    "correction_v2/freeze.json": {
+      "bytes": 19467,
+      "sha256": "c55182fb37d23059edc2ca02b5512bc94cca05303f3c4a1662359ffc2a028727"
+    },
+    "correction_v2/graph_integration.json": {
+      "bytes": 500,
+      "sha256": "0c73854af9564afd63687acf8a340bb0a3ccc6e77a36cb212586cef9919abc66"
+    },
+    "correction_v2/historical_checkpoint_qwen_counts.csv": {
+      "bytes": 9881,
+      "sha256": "3b61bebfe0e5cef59ee44bfc500ef364c94ded2ae66906507e2d96ca25a0b97b"
+    },
+    "correction_v2/MODEL_SUPPORT.md": {
+      "bytes": 2458,
+      "sha256": "3a67134fb83f83efe7326b4d4831b51bb52664add456e69e1310a49ab8412ea1"
+    },
+    "correction_v2/offline_review.json": {
+      "bytes": 450,
+      "sha256": "6486e2c0fac524a8608b6e6016e70aceea1420c4d1b01ebaa07d466d3ce2ddd8"
+    },
+    "correction_v2/POWERSHELL_COMMANDS.txt": {
+      "bytes": 1421,
+      "sha256": "b61b48ca63440844d4f28d18d2665ba49fe229859b4e6a0cb7cdf45cf24e245d"
+    },
+    "correction_v2/PROTOCOL.md": {
+      "bytes": 3127,
+      "sha256": "8d4b001f3699f61c47227383a52994edec32b7c2753015bb1bd4cdcd2ba2dab5"
+    },
+    "correction_v2/README.md": {
+      "bytes": 2479,
+      "sha256": "f007cdc2bee06360ca2322f45b79d43517d317ba92b553da082f84844cc26400"
+    },
+    "correction_v2/rerun_manifest.csv": {
+      "bytes": 191728,
+      "sha256": "376ea8a8cf06e6923a2c0c79a390504c91f71caca19179dfad8871ea894c4fa2"
+    },
+    "correction_v2/status.json": {
+      "bytes": 952,
+      "sha256": "e31f1bc065814fe53f0d10f51b09e810d204fbf182c6ca3c933243650517179f"
+    },
+    "correction_v2/tokenizer_provenance.json": {
+      "bytes": 1267,
+      "sha256": "775b659ca8d44beaa44c0406b562284d74fd46cd5ef0668bb528b375d1cce196"
+    },
+    "correction_v2/validation_tests.log": {
+      "bytes": 2341,
+      "sha256": "77b16bae94fe7d9ceac649509f8076ea4bc626ff44493392da2d6803a7362070"
+    },
+    "correction_v2/source/bootstrap.py": {
+      "bytes": 464,
+      "sha256": "68fe06b4a6b20ea9859e1ad10629b6d9e8a56649e8d81917e5bc45c279bb8169"
+    },
+    "correction_v2/source/cli.py": {
+      "bytes": 4888,
+      "sha256": "cea22d60b2144f4d6d398dadf75da960ecbb66d3d4fd65147ddbe8ec6f97d01e"
+    },
+    "correction_v2/source/collector.py": {
+      "bytes": 16034,
+      "sha256": "a6697e27e0d08bf58a54f0e7d13bb223f1209f13f129ac7d94384c141323a596"
+    },
+    "correction_v2/source/finalize_reuse.py": {
+      "bytes": 1545,
+      "sha256": "7d0c87e86f7228a0738b99cde423629b10c8b19ef5153ba41c5cae07ef52f104"
+    },
+    "correction_v2/source/freeze.py": {
+      "bytes": 1474,
+      "sha256": "dfb305dd581657915d45b872a4cc065ddad1d1e12cf4ba9a8e0bf30ae9600a9b"
+    },
+    "correction_v2/source/history_counter.py": {
+      "bytes": 1079,
+      "sha256": "1efd4d478e4561382c9be95f07ce2c1205da09c215124c8bbd60d86b2ef09c94"
+    },
+    "correction_v2/source/offline_review.py": {
+      "bytes": 3708,
+      "sha256": "5b503a287b5633ddf9967a7ce16abec655f47e0cd9d943d36dbca6158f6a3c90"
+    },
+    "correction_v2/source/policy.py": {
+      "bytes": 2863,
+      "sha256": "f9d308e65b7cf1ac3a1d989c7f930a218b8ee35449748dfec8b66996ae26aa9e"
+    },
+    "correction_v2/source/prepare.py": {
+      "bytes": 7334,
+      "sha256": "1828cce034ba847e39c958b90697b347a521c93474915fa4f3907a04b556bb33"
+    },
+    "correction_v2/source/test_correction.py": {
+      "bytes": 11603,
+      "sha256": "0e1fbf49db30e2717fb83cd7aebb2486c43177f17a913534a5b6411b4943e45b"
+    },
+    "correction_v2/source/test_graph_integration.py": {
+      "bytes": 2079,
+      "sha256": "11f4162f9c5caafeb1e59e4d9dacf996a63d7fdd36fd3694cc9f30c9fac2cde3"
+    },
+    "correction_v2/source/transport_v2.py": {
+      "bytes": 12702,
+      "sha256": "f50653edfe4e4d3a4d54465dfccc11f8c9c18760a283aec542f6e50b96151f89"
+    },
+    "correction_v2/source/vendor_vehicle_history_counter.py": {
+      "bytes": 4976,
+      "sha256": "a8b3c6a1735b3f3d52693953250e8250375b2ce5aff1cb4082e9ca524a8914a9"
     }
   }
 }
