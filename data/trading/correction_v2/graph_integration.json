@@ -1,0 +1,19 @@
+{
+  "task_id": "multi_turn_long_context_125",
+  "source_runs": [
+    "multi_turn_long_context_125__muse__r1",
+    "multi_turn_long_context_125__muse__r2",
+    "multi_turn_long_context_125__muse__r3"
+  ],
+  "three_repeats_reconstructed": true,
+  "checkpoint_history_tokens": 69296,
+  "replay_restore_state_and_output_equal": true,
+  "methods": [
+    "st",
+    "event",
+    "evidence"
+  ],
+  "request_source_hash_equal": true,
+  "rendered_requests_not_sent": true,
+  "paid_calls": 0
+}

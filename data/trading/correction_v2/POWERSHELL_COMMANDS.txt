@@ -1,0 +1,28 @@
+﻿Set-Location 'C:\Users\jiato\Documents\Codex\2026-10-16\appworld-python-windows-wsl-python-train'
+$py = '.\outputs\bfcl_trading_v1\.venv\Scripts\python.exe'
+$entry = '.\outputs\bfcl_trading_corrected_v2\cli.py'
+
+# Only if not already configured in THIS PowerShell. Never paste keys into chat.
+function Set-HiddenKey([string]$Name) {
+    $s = Read-Host $Name -AsSecureString
+    $p = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($s)
+    try { [Environment]::SetEnvironmentVariable($Name, [Runtime.InteropServices.Marshal]::PtrToStringBSTR($p), 'Process') }
+    finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($p) }
+}
+if (-not $env:OPENAI_API_KEY) { Set-HiddenKey 'OPENAI_API_KEY' }
+if (-not $env:OPENROUTER_API_KEY) { Set-HiddenKey 'OPENROUTER_API_KEY' }
+
+& $py -X utf8 $entry preflight
+if ($LASTEXITCODE -ne 0) { throw 'Preflight failed' }
+# Paid: only correction plan reruns; all imported/completed failures are skipped.
+& $py -X utf8 $entry run --paid
+
+# Later safe batch continuation, not blind interrupted-request resend:
+# & $py -X utf8 $entry resume --paid
+# & $py -X utf8 $entry status
+# & $py -X utf8 $entry report
+# & $py -X utf8 $entry references     # offline checkpoint/restore/three graphs
+# From another shell, safe pause after whole task and official evaluation:
+# & $py -X utf8 $entry request-pause
+# Before continuing:
+# & $py -X utf8 $entry clear-pause

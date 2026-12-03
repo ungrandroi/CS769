@@ -1,0 +1,20 @@
+{
+  "reused_candidates": 367,
+  "reruns": 233,
+  "reuse_eligible_repeats": 144,
+  "reuse_short_or_too_few_calls": 223,
+  "reruns_by_model": {
+    "qwen": 20,
+    "gpt": 64,
+    "gemini": 29,
+    "haiku55": 120
+  },
+  "old_checkpoint_counts": {
+    "not_gt1200": 101,
+    "gt1200": 99
+  },
+  "all_sonnet120_replaced_not_renamed": true,
+  "old_scores_and_archives_modified": false,
+  "paid_calls": 0,
+  "seconds": 56.00498020000123
+}

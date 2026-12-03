@@ -1,0 +1,30 @@
+test_01_multi_tool_has_zero_effect (__main__.Tests.test_01_multi_tool_has_zero_effect) ... ok
+test_02_failed_named_tool_still_counts (__main__.Tests.test_02_failed_named_tool_still_counts) ... ok
+test_03_strict_cp_boundaries_and_MD_fallback (__main__.Tests.test_03_strict_cp_boundaries_and_MD_fallback) ... ok
+test_04_selection_never_prefers_success (__main__.Tests.test_04_selection_never_prefers_success) ... ok
+test_05_Qwen_template_delta_fixed_parts (__main__.Tests.test_05_Qwen_template_delta_fixed_parts) ... ok
+test_06_models_reasoning_cache_and_snapshot (__main__.Tests.test_06_models_reasoning_cache_and_snapshot) ... ok
+test_07_real_transport_429_saved_response_no_resend (__main__.Tests.test_07_real_transport_429_saved_response_no_resend) ... ok
+test_08_ambiguous_inflight_blocks_resend (__main__.Tests.test_08_ambiguous_inflight_blocks_resend) ... ok
+offline_only user 1/4 request 1 decision 1/64
+offline_only user 2/4 request 2 decision 1/64
+offline_only user 3/4 request 3 decision 1/64
+offline_only user 4/4 request 4 decision 1/64
+test_09_real_collector_score_and_terminal_idempotence (__main__.Tests.test_09_real_collector_score_and_terminal_idempotence) ... ok
+test_10_context_and_thinking_fail_closed (__main__.Tests.test_10_context_and_thinking_fail_closed) ... ok
+test_11_snapshot_restore_includes_RNG_and_tool_state (__main__.Tests.test_11_snapshot_restore_includes_RNG_and_tool_state) ... ok
+test_12_current_cap_authorization_and_unknown_not_zero (__main__.Tests.test_12_current_cap_authorization_and_unknown_not_zero) ... ok
+resume_only user 1/4 request 1 decision 1/64
+resume_only user 1/4 request 2 decision 2/64
+resume_only user 1/4 request 2 decision 2/64
+resume_only user 2/4 request 3 decision 1/64
+resume_only user 3/4 request 4 decision 1/64
+resume_only user 4/4 request 5 decision 1/64
+test_13_resume_does_not_reexecute_committed_tools (__main__.Tests.test_13_resume_does_not_reexecute_committed_tools) ... ok
+test_14_protocol_rejections_are_not_actual_call_numbers (__main__.Tests.test_14_protocol_rejections_are_not_actual_call_numbers) ... ok
+test_15_reservation_without_request_is_not_paid_twice (__main__.Tests.test_15_reservation_without_request_is_not_paid_twice) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.464s
+
+OK
