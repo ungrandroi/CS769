@@ -1,0 +1,20 @@
+{
+  "version": "bfcl-stage45-legacy-event-stats-r1-20261204",
+  "files": {
+    "resume_fixed.py": "911392dfc32c21cafe751c37f357a0f1d6173c6ec94cc4f2a7b6ff91bc8f030e",
+    "Resume-Corrected40.ps1": "0eee2770d8ba32ccd6f51d081dbfa7ca44bf8d8f4fc980deefb4a01d93de4ce1",
+    "test_recovery.py": "d3cda7b33948ff8fb00e023bf147424bbfec7950c5300932f02f15a5f3b1148f",
+    "README.md": "6692223118f059178e4b5b80908a8380d74e523b6037b0598cc54a97aab3059c",
+    "verify_and_repair.py": "827af07057272296b6dc17da91054139c55d4895dfb153d3f07b4c3805a3f53f"
+  },
+  "unchanged_parent_sources": {
+    "outputs/bfcl_trading_corrected_v2/collector.py": "a6697e27e0d08bf58a54f0e7d13bb223f1209f13f129ac7d94384c141323a596",
+    "outputs/bfcl_trading_corrected_v2/policy.py": "f9d308e65b7cf1ac3a1d989c7f930a218b8ee35449748dfec8b66996ae26aa9e",
+    "outputs/bfcl_trading_corrected_v2/freeze.json": "859c04f10dae44f63fb42a733a084746d366df8763ecfcf4c243921fefeb3f9b",
+    "outputs/bfcl_corrected_final_20261203/stage45.py": "7cfbe013fed6581d44a068b84170bc66f64df20e2b835469ab9ecf4a7f9bc133",
+    "outputs/bfcl_corrected_final_20261203/stage45_rerun/config.json": "a630f2781566e681bf7c426a3dc79bc71d6d2e64d99523d9872829fc90330c75",
+    "outputs/bfcl_corrected_final_20261203/stage45_rerun/freeze.json": "5ceba7d6df573e73b4a512bc64d35591bac412b066ffa8e3b77a2f452871278f",
+    "outputs/bfcl_corrected_stage45_delivery_20261204/freeze.json": "a555958025a00c80835ad5f4ac4e2b8f275836cf67bc84baaa90541e8fd1b0f3"
+  },
+  "change_scope": "one summary statistics expression only; execution/model/evaluation unchanged"
+}

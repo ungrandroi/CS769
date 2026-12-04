@@ -1,0 +1,13 @@
+Command: outputs/bfcl_trading_v1/.venv/Scripts/python.exe -X utf8 outputs/bfcl_corrected_stage45_delivery_20261204/recovery_protocol_stats_r1/test_recovery.py
+Captured result (2026-12-04): exit_code=0
+test_actual_run_case_terminal_and_idempotent ... ok
+test_continuation_to_summary_real_frozen_loop ... ok (one simulated response in isolated tempfile)
+test_legacy_meaning_and_no_mutation ... ok
+test_mismatched_terminal_state_blocks ... ok
+test_offline_summary_recovery_success_and_failure_no_reevaluation ... ok
+test_only_one_statistics_expression_changes ... ok
+test_original_crash_reproduced_without_http_or_tools ... ok
+Ran 7 tests in 2.056s
+OK
+socket.connect forbidden during all tests; evaluator/send mocked in isolated copies.
+No mock response, score, or request was written into the actual batch.

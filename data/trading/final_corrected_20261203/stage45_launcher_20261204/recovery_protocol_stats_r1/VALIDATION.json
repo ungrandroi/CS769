@@ -1,0 +1,62 @@
+{
+  "version": "bfcl-stage45-legacy-event-stats-r1-20261204",
+  "planned": 40,
+  "terminal_summaries": 9,
+  "remaining": 31,
+  "summaries_recovered_offline": [
+    "c124__identity"
+  ],
+  "openai_api_key_set": false,
+  "execution_protocol_changed": false,
+  "model_or_scoring_changed": false,
+  "scored": 9,
+  "original_files_verified_unchanged": 302,
+  "original_files_changed": [],
+  "added_files": [
+    "results/runs/c124__identity/summary.json",
+    "results/runs/c124__identity/summary_recovery.json"
+  ],
+  "physical_requests": 40,
+  "known_cost_lower_bound_usd": "0.601343500",
+  "unknown_cost_requests": 0,
+  "five_scene_prefix_compatibility": [
+    {
+      "scene": 123,
+      "source_action": "rerun",
+      "prefix_events": 6,
+      "legacy_missing_flags": 0,
+      "missing_flags_with_multiple_calls": 0
+    },
+    {
+      "scene": 124,
+      "source_action": "reuse_observed_single_tool",
+      "prefix_events": 4,
+      "legacy_missing_flags": 4,
+      "missing_flags_with_multiple_calls": 0
+    },
+    {
+      "scene": 129,
+      "source_action": "rerun",
+      "prefix_events": 8,
+      "legacy_missing_flags": 0,
+      "missing_flags_with_multiple_calls": 0
+    },
+    {
+      "scene": 135,
+      "source_action": "rerun",
+      "prefix_events": 7,
+      "legacy_missing_flags": 0,
+      "missing_flags_with_multiple_calls": 0
+    },
+    {
+      "scene": 119,
+      "source_action": "rerun",
+      "prefix_events": 5,
+      "legacy_missing_flags": 0,
+      "missing_flags_with_multiple_calls": 0
+    }
+  ],
+  "paid_api_calls_this_repair": 0,
+  "tests_passed": 7,
+  "test_scope": "isolated real checkpoint + frozen collector loop, mock send/grade, no network"
+}
