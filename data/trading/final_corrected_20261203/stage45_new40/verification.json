@@ -1,15 +1,15 @@
 {
   "version": "bfcl-gpt-corrected-stage45-v1-20261203",
   "planned": 40,
-  "scored": 9,
-  "success": 9,
-  "failure": 0,
+  "scored": 40,
+  "success": 35,
+  "failure": 5,
   "status_counts": {
-    "official_success": 9,
-    "not_run": 31
+    "official_success": 35,
+    "official_failure": 5
   },
-  "new_physical_requests": 40,
-  "known_cost_lower_bound_usd": "0.601343500",
+  "new_physical_requests": 185,
+  "known_cost_lower_bound_usd": "3.212773250",
   "unknown_cost_requests": 0,
   "old_results_imported": 0,
   "tokenizer": "Qwen/Qwen3.8-27B official HF/template, frozen revision 37561816e66b5b9153b1b64c10968c18c1e6f4a0",
