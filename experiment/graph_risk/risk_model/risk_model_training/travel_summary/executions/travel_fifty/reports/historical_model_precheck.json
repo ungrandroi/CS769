@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "input_audit": {
+    "train": {
+      "decisions": 1430,
+      "candidate_inputs": 14182,
+      "min_tokens": 237,
+      "max_tokens": 8966,
+      "mean_tokens": 3069.739599492314,
+      "truncated": 0
+    },
+    "validation": {
+      "decisions": 434,
+      "candidate_inputs": 3915,
+      "min_tokens": 313,
+      "max_tokens": 9219,
+      "mean_tokens": 3214.0275862068966,
+      "truncated": 0
+    }
+  },
+  "real_forward_backward_optimizer": true,
+  "trainable_parameters": 1091072,
+  "losses": [
+    0.3006158471107483,
+    3.1436901092529297
+  ],
+  "predicted_rewards": [
+    0.7403621077537537,
+    0.9568765759468079
+  ],
+  "weights_restored": true,
+  "new_solver_calls": 0
+}

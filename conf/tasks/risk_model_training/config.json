@@ -1,0 +1,135 @@
+{
+  "task": "risk model training",
+  "task_id": "risk_model_training",
+  "formal_task": true,
+  "graph_mode": "state",
+  "dataset": {
+    "numbers": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "split_sizes": {
+      "train": 30,
+      "validation": 10,
+      "test": 10
+    },
+    "seed": 20261202,
+    "source_roots": [
+      "experiment/function_calling/graph_memory/report/oracle_full_cohort",
+      "experiment/function_calling/graph_memory/report/cross_domain_graph_thirty"
+    ],
+    "teacher_stages": "all_observed_identity_requests",
+    "preserve_failed_identity_cases": true
+  },
+  "operations": {
+    "version": "state_checkpoint_operations_v3",
+    "delete_interaction": true,
+    "delete_assistant_statement": true,
+    "project_result_field": true,
+    "stop": true,
+    "max_edits_per_request": 128
+  },
+  "oracle": {
+    "version": "state_preserving_checkpoint_teacher_v3",
+    "protect_future_requested_detail": true,
+    "tie_break": "largest_token_saving_then_canonical_operation"
+  },
+  "reward": {
+    "match": 1.0,
+    "other": 0.0
+  },
+  "validation": {
+    "failure_quantile": 0.9,
+    "failure_multiplier": 2.0,
+    "quantile_method": "linear",
+    "penalty_population": "all_dataset_identity_tokens",
+    "selection": "minimum_mean_penalized_actual_tokens"
+  },
+  "training": {
+    "python": "python",
+    "model_path": "/path/to/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "max_length": 131072,
+    "lora_rank": 8,
+    "lora_dropout": 0.05,
+    "learning_rate": 0.0001,
+    "epochs": 2,
+    "gradient_accumulation": 8,
+    "seed": 20261202,
+    "initialization": "fresh_base_no_historical_risk_adapter",
+    "loss": "per_decision_balanced_binary_cross_entropy"
+  },
+  "execution": {
+    "solver": "gpt-4.1",
+    "provider": "openai",
+    "sampling": {
+      "temperature": 0.0,
+      "seed": 42,
+      "max_tokens": 4096,
+      "parallel_tool_calls": false
+    },
+    "credential_file": "/path/to/openai.env",
+    "rates": {
+      "input": 2.0,
+      "cached_input": 0.5,
+      "cache_write": 2.0,
+      "output": 8.0
+    },
+    "budget_usd": 10.0,
+    "max_requests": 60,
+    "test_arms": [
+      "unedited_graph",
+      "learned_operations"
+    ],
+    "candidate_selection": "exhaustive_argmax_predicted_reward",
+    "risk_cost_accounting": "local_inference_seconds_and_tokens_separate_from_solver_tokens"
+  }
+}

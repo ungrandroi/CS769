@@ -1,0 +1,26 @@
+{
+  "purpose": "Record publication checks independently of historical scientific results.",
+  "scope": "Only the newly exported state-risk component; no new model training or solver calls.",
+  "offline_behavior_tests": {
+    "passed": true,
+    "count": 24
+  },
+  "package_wheel_build": {
+    "passed": true
+  },
+  "entry_points": {
+    "config": true,
+    "status": true,
+    "training_help": true,
+    "teacher_help": true
+  },
+  "layout": {
+    "new_component_issues": [],
+    "retained_exception": {
+      "path": "README.zh-CN.md",
+      "reason": "maintain-github explicitly requires the bilingual README; the older layout checker root-file whitelist only accepts README.md."
+    }
+  },
+  "historical_reader_dependencies": "Original source archives and paid baseline records must be supplied for full training reproduction; source dependency-check warnings are retained in publication notes.",
+  "new_paid_calls": 0
+}

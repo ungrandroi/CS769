@@ -1,0 +1,14 @@
+{
+  "task": "risk_model_training",
+  "status": "historical_summary",
+  "graph_mode": "state",
+  "source_runs": [
+    "travel_fifty_teacher_v3",
+    "travel_fifty_v3_training",
+    "travel_fifty_v3_epoch1_test"
+  ],
+  "outputs": {
+    "results": "reports/results.json"
+  },
+  "configuration_template": "conf/tasks/risk_model_training/config.json"
+}

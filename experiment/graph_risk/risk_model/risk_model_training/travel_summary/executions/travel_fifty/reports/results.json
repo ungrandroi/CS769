@@ -1,0 +1,123 @@
+{
+  "purpose": "Curated readback of completed travel-fifty state-oracle/risk results.",
+  "scope": "Historical exploratory results; no new solver calls or training during publication.",
+  "graph_mode": "state",
+  "dataset": "BFCL multi_turn_long_context travel 150\u2013199",
+  "split_sizes": {
+    "train": 30,
+    "validation": 10,
+    "test": 10
+  },
+  "seed": 20261202,
+  "model": {
+    "base": "Qwen2.5-1.5B",
+    "base_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "head": "one scalar logit",
+    "trainable_parameters": 1091072,
+    "learning_rate": 0.0001,
+    "loss": "per-decision balanced BCE",
+    "adopted_epoch": 1,
+    "selection_basis": "User stopped epoch 2 and adopted epoch 1; not completed two-epoch model selection."
+  },
+  "prepared_training": {
+    "families": 30,
+    "stages": 210,
+    "decisions": 1430,
+    "candidate_inputs": 14182
+  },
+  "validation": {
+    "identity": {
+      "passed": 3,
+      "questions": 10,
+      "actual_total_tokens": 425410
+    },
+    "risk": {
+      "questions": 10,
+      "passed": 3,
+      "pass_rate": 0.3,
+      "actual_total_tokens": 370647,
+      "actual_mean_tokens": 37064.7,
+      "selection_mean_tokens": 107187.38000000002,
+      "failure_penalty_tokens": 137293.40000000002
+    },
+    "same_passed_cases": true,
+    "actual_token_saving_fraction": 0.12872993112526743
+  },
+  "validation_passed_ids": [
+    159,
+    192,
+    194
+  ],
+  "test": {
+    "historical_identity": {
+      "passed": 9,
+      "questions": 10,
+      "actual_total_tokens": 387833
+    },
+    "unedited_state": {
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "actual_total_tokens": 462404,
+      "actual_mean_tokens": 46240.4
+    },
+    "v1_teacher": {
+      "passed": 6,
+      "questions": 10,
+      "actual_total_tokens": 361635
+    },
+    "v3_teacher": {
+      "passed": 9,
+      "questions": 10,
+      "actual_total_tokens": 312978
+    },
+    "v1_risk": {
+      "passed": 6,
+      "questions": 10,
+      "actual_total_tokens": 349386
+    },
+    "v3_risk_epoch_1": {
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "actual_total_tokens": 329169,
+      "actual_mean_tokens": 32916.9
+    }
+  },
+  "test_risk_failed_ids": [
+    196
+  ],
+  "savings": {
+    "risk_vs_identity": 0.15126098088610307,
+    "risk_vs_unedited_state": 0.2881354832570653,
+    "teacher_vs_identity": 0.19300833090531233
+  },
+  "risk_local_inference": {
+    "risk_local_candidate_scores": 2810,
+    "risk_local_input_tokens": 10740358,
+    "risk_local_seconds": 941.1249471458141
+  },
+  "prefix_reuse": {
+    "questions": 10,
+    "requests": 33,
+    "graph_present": false,
+    "edits_present": false,
+    "matching": "exact full outgoing request",
+    "all_solver_tokens_counted": true
+  },
+  "limitations": [
+    "Teacher rules were iterated using the same ten test cases; exploratory evaluation.",
+    "Historical identity used parallel tools; state groups used single-tool protocol.",
+    "Solver token totals include failed attempts and replayed prefixes; local risk inference is separate.",
+    "Teacher labels use future reference dependencies; online learned selection does not.",
+    "Offline teacher reference templates may contain task-specific authoring; shared teacher selection rules are not per-question branches."
+  ],
+  "checkpoint_sha256": "6f7c4b5c89a6e165ac4f9279f53a04cf08bda2845c005c030b0acca7451a2168"
+}

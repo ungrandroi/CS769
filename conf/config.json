@@ -1,0 +1,1731 @@
+{
+  "default": "evidence_graph_history_threshold",
+  "profiles": {
+    "_base": {
+      "version": 1,
+      "name": "base",
+      "memory": {
+        "kind": "evidence_graph",
+        "options": {}
+      },
+      "edits": [],
+      "delivery": {
+        "mode": "replace",
+        "role": "user"
+      },
+      "checkpoint": {
+        "kind": "manual"
+      },
+      "model": {
+        "provider": "openai",
+        "name": "gpt-4.1",
+        "sampling": {},
+        "old_thinking": "omit"
+      },
+      "selection": {
+        "require_prefix_pass": false,
+        "require_nonempty_index": false
+      },
+      "evaluation": {
+        "adapter": "external_official",
+        "changed": false
+      },
+      "execution": {
+        "repeats": 1,
+        "order_seed": 42,
+        "max_requests": 30,
+        "budget_usd": 0.0
+      }
+    },
+    "ancillary_fields": {
+      "extends": "_base.json",
+      "name": "ancillary_fields",
+      "edits": [
+        {
+          "name": "ancillary_fields",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "coarse_delete": {
+      "extends": "_base.json",
+      "name": "coarse_delete",
+      "edits": [
+        {
+          "name": "delete_or_project",
+          "enabled": true,
+          "options": {
+            "kind": "delete"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "coarse_project": {
+      "extends": "_base.json",
+      "name": "coarse_project",
+      "edits": [
+        {
+          "name": "delete_or_project",
+          "enabled": true,
+          "options": {
+            "kind": "project"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "complete_evidence_assistant_role": {
+      "extends": "_base.json",
+      "name": "complete_evidence_assistant_role",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "episodic_only": false
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "complete_evidence_entity_origin": {
+      "extends": "_base.json",
+      "name": "complete_evidence_entity_origin",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "episodic_only": false,
+          "include_entity_origin": true
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "complete_evidence_graph": {
+      "extends": "_base.json",
+      "name": "complete_evidence_graph",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "episodic_only": false
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "complete_evidence_local_relations": {
+      "extends": "_base.json",
+      "name": "complete_evidence_local_relations",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "episodic_only": false,
+          "layout": "local-relations"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "complete_evidence_structure_first": {
+      "extends": "_base.json",
+      "name": "complete_evidence_structure_first",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "episodic_only": false,
+          "layout": "structure-first"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "deduplicated_event_table_encoding": {
+      "extends": "_base.json",
+      "name": "deduplicated_event_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event_dedup",
+          "codec": "tables-v1",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "delete_largest_interaction": {
+      "extends": "_base.json",
+      "name": "delete_largest_interaction",
+      "edits": [
+        {
+          "name": "delete_interactions",
+          "enabled": true,
+          "options": {
+            "count": 1,
+            "selection": "largest"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "delete_oldest_interaction": {
+      "extends": "_base.json",
+      "name": "delete_oldest_interaction",
+      "edits": [
+        {
+          "name": "delete_interactions",
+          "enabled": true,
+          "options": {
+            "count": 1,
+            "selection": "oldest"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "delete_recent_interaction": {
+      "extends": "_base.json",
+      "name": "delete_recent_interaction",
+      "edits": [
+        {
+          "name": "delete_interactions",
+          "enabled": true,
+          "options": {
+            "count": 1,
+            "selection": "recent"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "delete_three_interactions": {
+      "extends": "_base.json",
+      "name": "delete_three_interactions",
+      "edits": [
+        {
+          "name": "delete_interactions",
+          "enabled": true,
+          "options": {
+            "count": 3,
+            "selection": "id_linked"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "delete_two_interactions": {
+      "extends": "_base.json",
+      "name": "delete_two_interactions",
+      "edits": [
+        {
+          "name": "delete_interactions",
+          "enabled": true,
+          "options": {
+            "count": 2,
+            "selection": "id_linked"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_dedup_legacy": {
+      "extends": "_base.json",
+      "name": "event_dedup_legacy",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event_dedup",
+          "codec": "legacy",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_dedup_mixed_original": {
+      "extends": "_base.json",
+      "name": "event_dedup_mixed_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event_dedup",
+          "codec": "original",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_dedup_original": {
+      "extends": "_base.json",
+      "name": "event_dedup_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event_dedup",
+          "codec": "original",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_legacy": {
+      "extends": "_base.json",
+      "name": "event_legacy",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "legacy",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_mixed_original": {
+      "extends": "_base.json",
+      "name": "event_mixed_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "original",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_original": {
+      "extends": "_base.json",
+      "name": "event_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "original",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_table_encoding": {
+      "extends": "_base.json",
+      "name": "event_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "tables-v1",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "event_working_history": {
+      "extends": "_base.json",
+      "name": "event_working_history",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "tables-v1",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json",
+        "strict": true
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_assistant_role": {
+      "extends": "_base.json",
+      "name": "evidence_graph_assistant_role",
+      "memory": {
+        "options": {
+          "render": "role_partition",
+          "role_mode": "assistant-only"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_base_view": {
+      "extends": "_base.json",
+      "name": "evidence_graph_base_view",
+      "memory": {
+        "options": {
+          "view": "base"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_call_signatures": {
+      "extends": "_base.json",
+      "name": "evidence_graph_call_signatures",
+      "memory": {
+        "options": {
+          "render": "signature"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_chronological_order": {
+      "extends": "_base.json",
+      "name": "evidence_graph_chronological_order",
+      "memory": {
+        "options": {
+          "render": "query_layout",
+          "query_arm": "C",
+          "seeds": []
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_claude": {
+      "extends": "_base.json",
+      "name": "evidence_graph_claude",
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json",
+        "strict": true
+      },
+      "model": {
+        "provider": "anthropic",
+        "name": "claude-sonnet-5-5",
+        "sampling": {
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_content_store": {
+      "extends": "_base.json",
+      "name": "evidence_graph_content_store",
+      "memory": {
+        "options": {
+          "render": "content_store"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_event_blocks": {
+      "extends": "_base.json",
+      "name": "evidence_graph_event_blocks",
+      "memory": {
+        "options": {
+          "render": "encoding",
+          "layout": "event-blocks-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_exchange_blocks": {
+      "extends": "_base.json",
+      "name": "evidence_graph_exchange_blocks",
+      "memory": {
+        "options": {
+          "render": "encoding",
+          "layout": "exchange-blocks-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_external_payloads": {
+      "extends": "_base.json",
+      "name": "evidence_graph_external_payloads",
+      "memory": {
+        "options": {
+          "render": "external"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_full_view": {
+      "extends": "_base.json",
+      "name": "evidence_graph_full_view",
+      "memory": {
+        "options": {
+          "view": "full"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_historical_user_role": {
+      "extends": "_base.json",
+      "name": "evidence_graph_historical_user_role",
+      "memory": {
+        "options": {
+          "render": "role_partition",
+          "role_mode": "historical-user"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_history_threshold": {
+      "extends": "_base.json",
+      "name": "evidence_graph_history_threshold",
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json_sorted",
+        "strict": true
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      },
+      "execution": {
+        "max_requests": 200
+      }
+    },
+    "evidence_graph_inline_payloads": {
+      "extends": "_base.json",
+      "name": "evidence_graph_inline_payloads",
+      "memory": {
+        "options": {
+          "render": "inline"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_lexical_references": {
+      "extends": "_base.json",
+      "name": "evidence_graph_lexical_references",
+      "memory": {
+        "options": {
+          "render": "lexical"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_local_qwen": {
+      "extends": "_base.json",
+      "name": "evidence_graph_local_qwen",
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json",
+        "strict": true
+      },
+      "model": {
+        "provider": "qwen",
+        "name": "qwen-local",
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_nodes_view": {
+      "extends": "_base.json",
+      "name": "evidence_graph_nodes_view",
+      "memory": {
+        "options": {
+          "view": "nodes"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_openai_mini": {
+      "extends": "_base.json",
+      "name": "evidence_graph_openai_mini",
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json",
+        "strict": true
+      },
+      "model": {
+        "name": "gpt-5-mini",
+        "sampling": {
+          "reasoning_effort": "low",
+          "seed": 42,
+          "max_completion_tokens": 16384
+        }
+      }
+    },
+    "evidence_graph_related_exchanges_first": {
+      "extends": "_base.json",
+      "name": "evidence_graph_related_exchanges_first",
+      "memory": {
+        "options": {
+          "render": "query_layout",
+          "query_arm": "G",
+          "seeds": []
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_selected_exchanges_first": {
+      "extends": "_base.json",
+      "name": "evidence_graph_selected_exchanges_first",
+      "memory": {
+        "options": {
+          "render": "query_layout",
+          "query_arm": "S",
+          "seeds": []
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_graph_visibility": {
+      "extends": "_base.json",
+      "name": "evidence_graph_visibility",
+      "memory": {
+        "options": {
+          "render": "visibility"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_occurrences_only": {
+      "extends": "_base.json",
+      "name": "evidence_occurrences_only",
+      "memory": {
+        "kind": "layered",
+        "options": {
+          "layer": "anchors",
+          "variant": "occurrences-only-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "evidence_shared_anchors": {
+      "extends": "_base.json",
+      "name": "evidence_shared_anchors",
+      "memory": {
+        "kind": "layered",
+        "options": {
+          "layer": "anchors",
+          "variant": "anchors-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "identity": {
+      "extends": "_base.json",
+      "name": "identity",
+      "memory": {
+        "kind": "identity"
+      },
+      "delivery": {
+        "mode": "native",
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "history_tokens",
+        "threshold": 1000,
+        "counter": "history_json_sorted",
+        "strict": true
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      },
+      "execution": {
+        "max_requests": 200
+      }
+    },
+    "interaction_evidence_graph": {
+      "extends": "_base.json",
+      "name": "interaction_evidence_graph",
+      "memory": {
+        "kind": "evidence"
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "interaction_evidence_structure_first": {
+      "extends": "_base.json",
+      "name": "interaction_evidence_structure_first",
+      "memory": {
+        "kind": "evidence",
+        "options": {
+          "layout": "structure-first"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "memory_before_user_request": {
+      "extends": "_base.json",
+      "name": "memory_before_user_request",
+      "memory": {
+        "kind": "native_index"
+      },
+      "delivery": {
+        "mode": "prepend_user"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "mixed_domain_deduplicated_event_table_encoding": {
+      "extends": "_base.json",
+      "name": "mixed_domain_deduplicated_event_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event_dedup",
+          "codec": "tables-v1",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "mixed_domain_event_table_encoding": {
+      "extends": "_base.json",
+      "name": "mixed_domain_event_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "event",
+          "codec": "tables-v1",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "mixed_domain_state_table_encoding": {
+      "extends": "_base.json",
+      "name": "mixed_domain_state_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "state",
+          "codec": "state-tables-v1",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "native_history_index": {
+      "extends": "_base.json",
+      "name": "native_history_index",
+      "memory": {
+        "kind": "native_index"
+      },
+      "delivery": {
+        "mode": "append",
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "observation_fields": {
+      "extends": "_base.json",
+      "name": "observation_fields",
+      "memory": {
+        "kind": "layered",
+        "options": {
+          "layer": "observed",
+          "variant": "observed-fields-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "observation_nodes_only": {
+      "extends": "_base.json",
+      "name": "observation_nodes_only",
+      "memory": {
+        "kind": "layered",
+        "options": {
+          "layer": "observed",
+          "variant": "observed-nodes-only-v1"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "payload_addresses": {
+      "extends": "_base.json",
+      "name": "payload_addresses",
+      "memory": {
+        "kind": "layered",
+        "options": {
+          "layer": "payload"
+        }
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "readable_history_assistant_role": {
+      "extends": "_base.json",
+      "name": "readable_history_assistant_role",
+      "memory": {
+        "kind": "readable"
+      },
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "readable_history_user_role": {
+      "extends": "_base.json",
+      "name": "readable_history_user_role",
+      "memory": {
+        "kind": "readable"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "repeat_reads": {
+      "extends": "_base.json",
+      "name": "repeat_reads",
+      "edits": [
+        {
+          "name": "repeat_reads",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "resolved_errors": {
+      "extends": "_base.json",
+      "name": "resolved_errors",
+      "edits": [
+        {
+          "name": "resolved_errors",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "share_observations": {
+      "extends": "_base.json",
+      "name": "share_observations",
+      "edits": [
+        {
+          "name": "share_observations",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "share_outputs": {
+      "extends": "_base.json",
+      "name": "share_outputs",
+      "edits": [
+        {
+          "name": "share_outputs",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "share_schema": {
+      "extends": "_base.json",
+      "name": "share_schema",
+      "edits": [
+        {
+          "name": "share_schema",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "share_subtrees": {
+      "extends": "_base.json",
+      "name": "share_subtrees",
+      "edits": [
+        {
+          "name": "share_subtrees",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "state_legacy": {
+      "extends": "_base.json",
+      "name": "state_legacy",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "state",
+          "codec": "legacy",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "state_mixed_original": {
+      "extends": "_base.json",
+      "name": "state_mixed_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "state",
+          "codec": "original",
+          "semantics": "mixed",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "state_original": {
+      "extends": "_base.json",
+      "name": "state_original",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "state",
+          "codec": "original",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "state_table_encoding": {
+      "extends": "_base.json",
+      "name": "state_table_encoding",
+      "memory": {
+        "kind": "semantic",
+        "options": {
+          "kind": "state",
+          "codec": "state-tables-v1",
+          "explanation": "minimal"
+        }
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "summarize_decimal_arrays": {
+      "extends": "_base.json",
+      "name": "summarize_decimal_arrays",
+      "edits": [
+        {
+          "name": "numeric_summary",
+          "enabled": true,
+          "options": {
+            "min_elements": 128,
+            "tail_elements": 32,
+            "eligibility": "decimal_literal"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "summarize_noninteger_arrays": {
+      "extends": "_base.json",
+      "name": "summarize_noninteger_arrays",
+      "edits": [
+        {
+          "name": "numeric_summary",
+          "enabled": true,
+          "options": {
+            "min_elements": 256,
+            "tail_elements": 32,
+            "eligibility": "noninteger"
+          },
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    },
+    "trim_context": {
+      "extends": "_base.json",
+      "name": "trim_context",
+      "edits": [
+        {
+          "name": "trim_context",
+          "enabled": true,
+          "options": {},
+          "on_ineligible": "skip"
+        }
+      ],
+      "delivery": {
+        "role": "assistant"
+      },
+      "checkpoint": {
+        "kind": "completed_turn",
+        "turns": 1
+      },
+      "model": {
+        "sampling": {
+          "temperature": 0,
+          "seed": 42,
+          "max_tokens": 4096
+        }
+      }
+    }
+  }
+}

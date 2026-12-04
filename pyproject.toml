@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs769-state-risk"
+version = "0.1.0"
+description = "Constrained state oracle and learned graph-operation selection"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+training = ["torch>=2.6", "transformers>=4.57,<5", "peft>=0.17,<1", "tiktoken>=0.7"]
+
+[project.scripts]
+cs769-state-risk = "cs769.command:main"
+
+[tool.setuptools]
+packages = ["cs769", "cs769._profiles", "cs769.datasets", "cs769.datasets.conversation_history", "cs769.datasets.function_calling", "cs769.datasets.graph_risk", "cs769.models", "cs769.models.edits", "cs769.models.edits.projection", "cs769.models.edits.removal", "cs769.models.edits.sharing", "cs769.models.edits.state", "cs769.models.graph_memory", "cs769.models.graphs", "cs769.models.graphs.delivery", "cs769.models.graphs.evidence", "cs769.models.graphs.history", "cs769.models.graphs.mixed_domains", "cs769.models.graphs.serialization", "cs769.models.providers", "cs769.models.providers.anthropic", "cs769.models.providers.qwen_provider", "cs769.models.risk_model", "cs769.runtime", "cs769.runtime.execution", "cs769.tasks", "cs769.tasks.function_calling", "cs769.tasks.function_calling.oracle_bfcl", "cs769.tasks.graph_mode_oracle", "cs769.tasks.memory", "cs769.tasks.offline_simulation", "cs769.tasks.precheck", "cs769.tasks.risk_graph_comparison", "cs769.tasks.risk_model_training"]
+package-dir = { "cs769" = "base/research_runtime", "cs769.models" = "models", "cs769.tasks" = "tasks", "cs769.datasets" = "datasets", "cs769._profiles" = "conf" }
+
+[tool.setuptools.package-data]
+"cs769._profiles" = ["config.json"]
