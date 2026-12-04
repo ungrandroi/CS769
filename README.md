@@ -1,5 +1,11 @@
 # CS769 — Graph Memory for Tool-Using Agents
 
+[English](README.md) | [中文](README.zh-CN.md)
+
+## State oracle and risk model
+
+This branch adds the selected v3 state oracle, checkpoint operation, and Qwen2.5-1.5B + rank-8 LoRA risk model. Start with the [study guide](doc/README.md) for setup, code, and completed travel-fifty results. The learned policy passes 9/10 test families with 329,169 solver tokens; teacher iteration used the same test cases, so this is exploratory evidence. The sections below describe the historical baseline.
+
 This project studies graph memory for tool-using agents in the Berkeley Function Calling Leaderboard (BFCL), using a locally hosted **Qwen3.8-27B-Q8_0** model. The completed studies cover 13 filesystem-only task families and 37 additional families combining filesystem tools with Twitter, messaging, ticketing, or mathematics tools. These are simulated APIs, not a real Bash shell. Four conditions per family give 200 task-condition instances; repeated seeds are repetitions, not additional task families.
 
 ## Frozen conversion baseline
@@ -41,7 +47,7 @@ The graph methods use compact serialization. “Compact” means a more concise 
 | Lossless encoding optimization | Share Identity history; convert once when native working input exceeds 1,000 tokens, excluding fixed system/tool overhead | **Completed and independently audited.** Of 156 Identity repetitions, 120 trigger conversion. Paired successes: Identity **51/120**, optimized State **51/120**, Event **51/120**, Dedup **49/120**. [Results and limitations](experiments/bfcl_identity/lossless_encoding_v1/RESULTS.md) |
 | Mixed-tool expansion | Freeze selected encodings; compare original and optimized formats over the same adapted semantic graphs | **Completed and independently audited.** 37 additional families, 148 conditions, 444 Identity repetitions, 297 triggered prefixes. Identity **120/297**; original → optimized: State **119 → 117**, Event **120 → 125**, Dedup **117 → 101**. [Audit and subgroup results](experiments/bfcl_identity/mixed_tool_expansion/independent_audit/final.md) |
 
-The early baseline and deduplication continuation have one run per task condition. The newer lossless study uses repeated seeds and exact payload restoration, without pruning, semantic merging or summarization. Its optimized per-request inputs remain larger than Identity; equal aggregate successes do not prove equivalent ability. Graph construction and serialization are implemented; a learned compressor and risk model are not yet implemented.
+The early baseline and deduplication continuation have one run per task condition. The newer lossless study uses repeated seeds and exact payload restoration, without pruning, semantic merging or summarization. Its optimized per-request inputs remain larger than Identity; equal aggregate successes do not prove equivalent ability. Graph construction and serialization are implemented; a learned compressor and risk model were not part of that frozen baseline; the current state-risk study is documented above.
 
 Only 81 of the expansion's 297 converted prefixes actually contain non-filesystem calls. All three optimized methods have fewer successes than their own controls in that subgroup; the overall Event gain does not establish better mixed-history handling. Expansion to wholly non-filesystem task families remains future work.
 

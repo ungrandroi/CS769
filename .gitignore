@@ -40,3 +40,37 @@ vendor/qwen-tokenizer-631109b34/lib/
 /experiments/bfcl_identity/mixed_tool_expansion/independent_audit/*-native-samples.json
 /experiments/bfcl_identity/work1000_research/tasks/
 /experiments/bfcl_identity/work1000_research/runtime/qwen-server-resume.log
+
+# Local state-risk resources and EverResearch connection files
+.venv/
+*.egg-info/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.pth
+*.safetensors
+*.gguf
+.env
+.env.*
+*.pem
+*.key
+/.everresearch/mode.toml
+/.everresearch/maintain.py
+/.everresearch/offline/
+/.everresearch/online/
+/.everresearch/backups/
+/.everresearch/.initial-setup.lock
+
+# New runs stay local; the historical readback is tracked.
+/experiment/**
+!/experiment/
+!/experiment/graph_risk/
+!/experiment/graph_risk/risk_model/
+!/experiment/graph_risk/risk_model/risk_model_training/
+!/experiment/graph_risk/risk_model/risk_model_training/travel_summary/
+!/experiment/graph_risk/risk_model/risk_model_training/travel_summary/executions/
+!/experiment/graph_risk/risk_model/risk_model_training/travel_summary/executions/travel_fifty/
+!/experiment/graph_risk/risk_model/risk_model_training/travel_summary/executions/travel_fifty/**
