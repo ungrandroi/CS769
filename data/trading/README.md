@@ -44,3 +44,8 @@ c15096dfb580a7f363f0d1d742d83aa52fc1a3509db11ba89be971c336c98c87  BFCL_Trading_F
 ## 查看
 
 打开fivecases40/REPORT.html，可离线查看全部40组、6个失败的逐步证据、token/保留率、编辑与续跑费用及耗时。每题每组仅一次；保留率不匹配，不能据此认定方法稳定优越。完整构图/评分/端到端时间未完整记录。
+
+
+## 当前修正版下载（2026-12-03）
+
+[新版Release](https://github.com/ungrandroi/CS769/releases/tag/jiato-trading-corrected-v2-20261203)：600项完整评分/75条选中记录/84个恢复点/252份图见Handoff包；600条脱敏轨迹与6465份真实请求/响应见FullTrajectories包。两包名称、精确大小与SHA均已核对公开发布摘要及HTTP下载长度，见ARTIFACTS.json。旧20261201两包保持原样，不作为本次修正版结果。

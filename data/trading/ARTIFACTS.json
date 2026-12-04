@@ -22,28 +22,33 @@
   "release_tag": "jiato-trading-data-20261201",
   "verification_record": "handoff/RELEASE_VERIFICATION.json",
   "compatibility_notice": "Historical archives unchanged; not compliant corrected-v2 selected data",
-  "correction_status": "correction_v2/status.json",
+  "correction_status": "final_corrected_20261203/score_validation.json",
   "historical_archives_preserved": true,
   "current_corrected_delivery": {
     "directory": "final_corrected_20261203",
     "release_tag": "jiato-trading-corrected-v2-20261203",
-    "release_url": null,
-    "status": "prepared_not_uploaded",
+    "release_url": "https://github.com/ungrandroi/CS769/releases/tag/jiato-trading-corrected-v2-20261203",
+    "status": "published_verified",
     "archives": [
       {
         "file": "BFCL_Trading_CorrectedV2_Handoff.zip",
         "bytes": 104687246,
         "sha256": "32607ec5e62f8b5f5669a702e8d53ae1fad3e3f0b6362bd39078b34d38d8501a",
-        "download_url": null,
-        "publication_status": "prepared_not_uploaded"
+        "download_url": "https://github.com/ungrandroi/CS769/releases/download/jiato-trading-corrected-v2-20261203/BFCL_Trading_CorrectedV2_Handoff.zip",
+        "publication_status": "published_verified",
+        "http_status": 200,
+        "github_displayed_sha256": "32607ec5e62f8b5f5669a702e8d53ae1fad3e3f0b6362bd39078b34d38d8501a"
       },
       {
         "file": "BFCL_Trading_CorrectedV2_FullTrajectories_SANITIZED.zip",
         "bytes": 298405374,
         "sha256": "1be26c3f22675b687f5d6c0f6a25358f7f6195765310a45375c5677f338ec12e",
-        "download_url": null,
-        "publication_status": "prepared_not_uploaded"
+        "download_url": "https://github.com/ungrandroi/CS769/releases/download/jiato-trading-corrected-v2-20261203/BFCL_Trading_CorrectedV2_FullTrajectories_SANITIZED.zip",
+        "publication_status": "published_verified",
+        "http_status": 200,
+        "github_displayed_sha256": "1be26c3f22675b687f5d6c0f6a25358f7f6195765310a45375c5677f338ec12e"
       }
     ]
-  }
+  },
+  "historical_preparation_status": "correction_v2/status.json"
 }
