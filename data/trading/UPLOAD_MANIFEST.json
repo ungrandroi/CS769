@@ -1,5 +1,5 @@
 {
-  "version": "bfcl-corrected600-final-20261203",
+  "version": "corrected-stage45-launcher-20261204",
   "files": [
     {
       "path": ".gitattributes",
@@ -318,8 +318,8 @@
     },
     {
       "path": "final_corrected_20261203/README.md",
-      "bytes": 2042,
-      "sha256": "66eaaea06b3e6d3937cc77f2bed88a1b06ff1daf6bb465a4fce29cd73f923697"
+      "bytes": 2659,
+      "sha256": "6efe88e6e0fdb49bbc8151136260a4f5e92afc0a4393b78ff916c5b0d1ebcc7e"
     },
     {
       "path": "final_corrected_20261203/reference_length_distributions.csv",
@@ -465,6 +465,56 @@
       "path": "final_corrected_20261203/stage45_freeze.json",
       "bytes": 6814,
       "sha256": "5ceba7d6df573e73b4a512bc64d35591bac412b066ffa8e3b77a2f452871278f"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/freeze.json",
+      "bytes": 1109,
+      "sha256": "a555958025a00c80835ad5f4ac4e2b8f275836cf67bc84baaa90541e8fd1b0f3"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/precheck.py",
+      "bytes": 1400,
+      "sha256": "44a44afa90f57029bf392e6007eb49742b3cc867ccf29715905c24c626a8a50a"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/publish.py",
+      "bytes": 3057,
+      "sha256": "b97f94ef85be030c86a9e1274f7b07200bbc07b58222e2f7fa59b575573890f4"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/readiness.json",
+      "bytes": 333,
+      "sha256": "352abe1ffc2a4433cc29735c1a79b489395d16dc60bc78bd68bd2da51ca8c0d2"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/README.md",
+      "bytes": 4146,
+      "sha256": "ad965487aa5e28647e43527557b697bd010565e950a976168aab134126e257ad"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/render.py",
+      "bytes": 8918,
+      "sha256": "c891dbecdae7706b18cd9b608cebb11a404ee9de812c4b457e5cfab02d947bfe"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/Run-Corrected40.ps1",
+      "bytes": 2617,
+      "sha256": "577a8b7718b6b53a22c9ce4bd2586ff2808877f0d4a7d4264dd2e20ae8bbf324"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/summarize.py",
+      "bytes": 13480,
+      "sha256": "cb2365a0e8001a1f2a2f77c88ad26575bf5d6c8983bb26898515cd55697a2c6c"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/test_reporting.py",
+      "bytes": 4353,
+      "sha256": "8faf2da4ca2a1d2b8ad667803faa5fb9b375b867379ee4465f33ac58994c0a0c"
+    },
+    {
+      "path": "final_corrected_20261203/stage45_launcher_20261204/TESTS.log",
+      "bytes": 498,
+      "sha256": "af87b83bcbcd76ac149196bd9b8fff5eae1711c2cc04fb3c4af6f78f20aeee6a"
     },
     {
       "path": "final_corrected_20261203/stage45_plan40.json",
