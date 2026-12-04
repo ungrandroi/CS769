@@ -1,0 +1,11 @@
+﻿model,variant,scored,success,failure,success_rate,distinct_task_conditions,distinct_scenes,old_success,old_success_rate,mixed_models_comparison_warning
+muse,base,60,53,7,0.8833333333333333,20,20,53,0.8833333333333333,
+qwen,base,60,42,18,0.7,20,20,42,0.7,
+gpt,base,60,37,23,0.6166666666666667,20,20,40,0.6666666666666666,
+gemini,base,60,46,14,0.7666666666666667,20,20,46,0.7666666666666667,
+haiku55,base,60,34,26,0.5666666666666667,20,20,37,0.6166666666666667,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+muse,long_context,60,51,9,0.85,20,20,51,0.85,
+qwen,long_context,60,43,17,0.7166666666666667,20,20,45,0.75,
+gpt,long_context,60,33,27,0.55,20,20,40,0.6666666666666666,
+gemini,long_context,60,45,15,0.75,20,20,46,0.7666666666666667,
+haiku55,long_context,60,27,33,0.45,20,20,45,0.75,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"

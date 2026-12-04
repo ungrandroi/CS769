@@ -1,0 +1,29 @@
+{
+  "version": "bfcl-corrected600-final-20261203",
+  "original_capture_version": "bfcl-trading-corrected-v2-r2-20261203",
+  "files": {
+    "analyze.py": "7a183998c648886680c684c21c6c171ae2fe011efe503cb7a1a11601c78693d5",
+    "audit_package_and_zip.py": "035f82af051fde60ba6ac821335195d1d06a8d8cf7b94143b2a28f0d1e38bf34",
+    "finalize_package.py": "07f5fc5a03de4688f403f8ddbb8f412e724638841920cef191162c6e6346344c",
+    "finalize_stats.py": "605e6691074356607a493fbd3d84fc2d088aaa57b43eea553eccfb82b116d88d",
+    "finish_tables.py": "1cc3011c05564c3fa473dd2b52b0cb135133785c800c32931f68bab3e4c1af4e",
+    "package_delivery.py": "10302985c3f31adf36866e8b3b8dd3f8875b0c0c7aae23c533a7796740eaa7c7",
+    "prepare_git_delivery.py": "a2c0889fe4dd43e230966dd59dd852e1810c0f94bff017b0cfe287b509ffe425",
+    "rebuild_references.py": "751f45cfb90893aa0d59a237193deda337df36118bf7356137820d124826d456",
+    "reconcile.py": "83bf3546e5846060e70c0463b022dc19b20bff6b4b960fcbc316b46725c863b0",
+    "render_report.py": "8687c28d6ac6f46d89088add7ee9c6b701f94e601267b918936ee1354540c844",
+    "repair_package_privacy.py": "bab1f2ca557bcf91bd4c8f3abb74df5298ca60f1e59ee20a9aeac0303731f4f4",
+    "shared.py": "c6ff772debefbe0863745603e36b6cc415bc9869ac881e86b541ddc132790cc9",
+    "stage45.py": "7cfbe013fed6581d44a068b84170bc66f64df20e2b835469ab9ecf4a7f9bc133",
+    "test_delivery.py": "cb116630db405a54681f1ad7912f7cf78b744a3aae26420577c6c5ea93d61477",
+    "test_sanitization.py": "6b78c746836166435138329756afec47651e7369641a41e769c27fdfaf14b83a",
+    "verify_package_template.py": "f1771e6ac7dbf1960b21dc9686dfc59065abb070f814988dc792d3ab9c7f1108",
+    "formal600_corrected.csv": "c692074e170810db1dfe3aa19c0d9dd59798daffdcd6a3f8fac26961f7c2f8dc",
+    "COUNTING_SCOPE.json": "0e86371352b0fe3dd9dca5b2204b02fc0da2aaddbf45a0bfc69ea1aa037778bf",
+    "reference_quota.csv": "49314ac0dfd5e27a1a0f45394d2b9781e7cfe5864cb7049512e92b1c3b2180da",
+    "selected_BFCL75_or_shortfall.csv": "b06149eaa81054c984a47eebf520353d7039367745c3234cbc3f18ae276bd80b",
+    "stage45_rerun/freeze.json": "5ceba7d6df573e73b4a512bc64d35591bac412b066ffa8e3b77a2f452871278f"
+  },
+  "paid_calls": 0,
+  "only_separate_derived_outputs": true
+}

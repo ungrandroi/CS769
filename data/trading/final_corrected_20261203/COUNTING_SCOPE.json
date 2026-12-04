@@ -1,0 +1,12 @@
+{
+  "tokenizer": "Qwen/Qwen3.8-27B",
+  "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+  "tools_history": "template(full visible messages, tools=[]) minus template(remove calls and observations, tools=[])",
+  "all_history": "template(remove system/developer messages, tools=[])",
+  "fixed_input": "template(actual messages, actual tools) minus all_history",
+  "checkpoint_population_note": "history_distributions contains per-repeat protocol candidates, including ineligible repeats; only reference_length_distributions describes validated/selected reference checkpoints",
+  "selected_total": 75,
+  "selected_base": 0,
+  "selected_long_context": 75,
+  "no_service_token_or_cost_equivalence_claim": true
+}

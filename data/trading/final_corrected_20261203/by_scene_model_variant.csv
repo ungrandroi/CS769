@@ -1,0 +1,201 @@
+﻿scene,model,variant,scored,success,failure,success_rate,distinct_task_conditions,distinct_scenes,old_success,old_success_rate,mixed_models_comparison_warning
+125,muse,base,3,3,0,1.0,1,1,3,1.0,
+125,qwen,base,3,0,3,0.0,1,1,0,0.0,
+125,gpt,base,3,0,3,0.0,1,1,0,0.0,
+125,gemini,base,3,0,3,0.0,1,1,0,0.0,
+125,haiku55,base,3,0,3,0.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+125,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+125,qwen,long_context,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+125,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+125,gemini,long_context,3,0,3,0.0,1,1,0,0.0,
+125,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+123,muse,base,3,3,0,1.0,1,1,3,1.0,
+123,qwen,base,3,3,0,1.0,1,1,3,1.0,
+123,gpt,base,3,3,0,1.0,1,1,3,1.0,
+123,gemini,base,3,3,0,1.0,1,1,3,1.0,
+123,haiku55,base,3,1,2,0.3333333333333333,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+123,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+123,qwen,long_context,3,3,0,1.0,1,1,2,0.6666666666666666,
+123,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+123,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+123,haiku55,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+119,muse,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+119,qwen,base,3,3,0,1.0,1,1,3,1.0,
+119,gpt,base,3,3,0,1.0,1,1,3,1.0,
+119,gemini,base,3,0,3,0.0,1,1,0,0.0,
+119,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+119,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+119,qwen,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+119,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+119,gemini,long_context,3,0,3,0.0,1,1,0,0.0,
+119,haiku55,long_context,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+111,muse,base,3,3,0,1.0,1,1,3,1.0,
+111,qwen,base,3,3,0,1.0,1,1,3,1.0,
+111,gpt,base,3,3,0,1.0,1,1,3,1.0,
+111,gemini,base,3,3,0,1.0,1,1,3,1.0,
+111,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+111,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+111,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+111,gpt,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,
+111,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+111,haiku55,long_context,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+104,muse,base,3,3,0,1.0,1,1,3,1.0,
+104,qwen,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+104,gpt,base,3,0,3,0.0,1,1,2,0.6666666666666666,
+104,gemini,base,3,3,0,1.0,1,1,3,1.0,
+104,haiku55,base,3,3,0,1.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+104,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+104,qwen,long_context,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+104,gpt,long_context,3,0,3,0.0,1,1,3,1.0,
+104,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+104,haiku55,long_context,3,3,0,1.0,1,1,1,0.3333333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+145,muse,base,3,3,0,1.0,1,1,3,1.0,
+145,qwen,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+145,gpt,base,3,0,3,0.0,1,1,0,0.0,
+145,gemini,base,3,1,2,0.3333333333333333,1,1,2,0.6666666666666666,
+145,haiku55,base,3,3,0,1.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+145,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+145,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+145,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+145,gemini,long_context,3,1,2,0.3333333333333333,1,1,2,0.6666666666666666,
+145,haiku55,long_context,3,3,0,1.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+126,muse,base,3,3,0,1.0,1,1,3,1.0,
+126,qwen,base,3,3,0,1.0,1,1,3,1.0,
+126,gpt,base,3,3,0,1.0,1,1,3,1.0,
+126,gemini,base,3,3,0,1.0,1,1,3,1.0,
+126,haiku55,base,3,2,1,0.6666666666666666,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+126,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+126,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+126,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+126,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+126,haiku55,long_context,3,1,2,0.3333333333333333,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+109,muse,base,3,3,0,1.0,1,1,3,1.0,
+109,qwen,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+109,gpt,base,3,2,1,0.6666666666666666,1,1,3,1.0,
+109,gemini,base,3,3,0,1.0,1,1,3,1.0,
+109,haiku55,base,3,2,1,0.6666666666666666,1,1,1,0.3333333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+109,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+109,qwen,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+109,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+109,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+109,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+129,muse,base,3,3,0,1.0,1,1,3,1.0,
+129,qwen,base,3,3,0,1.0,1,1,3,1.0,
+129,gpt,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+129,gemini,base,3,3,0,1.0,1,1,3,1.0,
+129,haiku55,base,3,1,2,0.3333333333333333,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+129,muse,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+129,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+129,gpt,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+129,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+129,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+116,muse,base,3,3,0,1.0,1,1,3,1.0,
+116,qwen,base,3,3,0,1.0,1,1,3,1.0,
+116,gpt,base,3,3,0,1.0,1,1,3,1.0,
+116,gemini,base,3,3,0,1.0,1,1,3,1.0,
+116,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+116,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+116,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+116,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+116,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+116,haiku55,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+131,muse,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+131,qwen,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+131,gpt,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+131,gemini,base,3,3,0,1.0,1,1,3,1.0,
+131,haiku55,base,3,0,3,0.0,1,1,1,0.3333333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+131,muse,long_context,3,0,3,0.0,1,1,0,0.0,
+131,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+131,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+131,gemini,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,
+131,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+121,muse,base,3,0,3,0.0,1,1,0,0.0,
+121,qwen,base,3,0,3,0.0,1,1,0,0.0,
+121,gpt,base,3,0,3,0.0,1,1,0,0.0,
+121,gemini,base,3,0,3,0.0,1,1,0,0.0,
+121,haiku55,base,3,2,1,0.6666666666666666,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+121,muse,long_context,3,0,3,0.0,1,1,0,0.0,
+121,qwen,long_context,3,0,3,0.0,1,1,0,0.0,
+121,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+121,gemini,long_context,3,1,2,0.3333333333333333,1,1,0,0.0,
+121,haiku55,long_context,3,0,3,0.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+112,muse,base,3,3,0,1.0,1,1,3,1.0,
+112,qwen,base,3,3,0,1.0,1,1,3,1.0,
+112,gpt,base,3,3,0,1.0,1,1,3,1.0,
+112,gemini,base,3,3,0,1.0,1,1,3,1.0,
+112,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+112,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+112,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+112,gpt,long_context,3,1,2,0.3333333333333333,1,1,2,0.6666666666666666,
+112,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+112,haiku55,long_context,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+103,muse,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+103,qwen,base,3,3,0,1.0,1,1,3,1.0,
+103,gpt,base,3,0,3,0.0,1,1,0,0.0,
+103,gemini,base,3,3,0,1.0,1,1,3,1.0,
+103,haiku55,base,3,0,3,0.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+103,muse,long_context,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+103,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+103,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+103,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+103,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+139,muse,base,3,3,0,1.0,1,1,3,1.0,
+139,qwen,base,3,3,0,1.0,1,1,3,1.0,
+139,gpt,base,3,3,0,1.0,1,1,3,1.0,
+139,gemini,base,3,3,0,1.0,1,1,3,1.0,
+139,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+139,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+139,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+139,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+139,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+139,haiku55,long_context,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+138,muse,base,3,3,0,1.0,1,1,3,1.0,
+138,qwen,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+138,gpt,base,3,0,3,0.0,1,1,0,0.0,
+138,gemini,base,3,0,3,0.0,1,1,0,0.0,
+138,haiku55,base,3,0,3,0.0,1,1,2,0.6666666666666666,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+138,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+138,qwen,long_context,3,0,3,0.0,1,1,0,0.0,
+138,gpt,long_context,3,0,3,0.0,1,1,0,0.0,
+138,gemini,long_context,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+138,haiku55,long_context,3,0,3,0.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+110,muse,base,3,3,0,1.0,1,1,3,1.0,
+110,qwen,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+110,gpt,base,3,3,0,1.0,1,1,3,1.0,
+110,gemini,base,3,3,0,1.0,1,1,2,0.6666666666666666,
+110,haiku55,base,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+110,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+110,qwen,long_context,3,0,3,0.0,1,1,1,0.3333333333333333,
+110,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+110,gemini,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+110,haiku55,long_context,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+124,muse,base,3,3,0,1.0,1,1,3,1.0,
+124,qwen,base,3,3,0,1.0,1,1,3,1.0,
+124,gpt,base,3,3,0,1.0,1,1,3,1.0,
+124,gemini,base,3,3,0,1.0,1,1,3,1.0,
+124,haiku55,base,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+124,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+124,qwen,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,
+124,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+124,gemini,long_context,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+124,haiku55,long_context,3,0,3,0.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+135,muse,base,3,3,0,1.0,1,1,3,1.0,
+135,qwen,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+135,gpt,base,3,1,2,0.3333333333333333,1,1,1,0.3333333333333333,
+135,gemini,base,3,3,0,1.0,1,1,3,1.0,
+135,haiku55,base,3,0,3,0.0,1,1,0,0.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+135,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+135,qwen,long_context,3,2,1,0.6666666666666666,1,1,3,1.0,
+135,gpt,long_context,3,3,0,1.0,1,1,3,1.0,
+135,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+135,haiku55,long_context,3,0,3,0.0,1,1,1,0.3333333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+100,muse,base,3,3,0,1.0,1,1,3,1.0,
+100,qwen,base,3,2,1,0.6666666666666666,1,1,2,0.6666666666666666,
+100,gpt,base,3,3,0,1.0,1,1,3,1.0,
+100,gemini,base,3,3,0,1.0,1,1,3,1.0,
+100,haiku55,base,3,2,1,0.6666666666666666,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"
+100,muse,long_context,3,3,0,1.0,1,1,3,1.0,
+100,qwen,long_context,3,3,0,1.0,1,1,3,1.0,
+100,gpt,long_context,3,1,2,0.3333333333333333,1,1,3,1.0,
+100,gemini,long_context,3,3,0,1.0,1,1,3,1.0,
+100,haiku55,long_context,3,3,0,1.0,1,1,3,1.0,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"

@@ -1,0 +1,6 @@
+﻿model,scored,success,failure,success_rate,distinct_task_conditions,distinct_scenes,old_success,old_success_rate,mixed_models_comparison_warning
+muse,120,104,16,0.8666666666666667,40,20,104,0.8666666666666667,
+qwen,120,85,35,0.7083333333333334,40,20,87,0.725,
+gpt,120,70,50,0.5833333333333334,40,20,80,0.6666666666666666,
+gemini,120,91,29,0.7583333333333333,40,20,92,0.7666666666666667,
+haiku55,120,61,59,0.5083333333333333,40,20,82,0.6833333333333333,"Sonnet4.5 -> Haiku5.5 is a model change, not a paired same-model performance claim"

@@ -1,0 +1,17 @@
+{
+  "runs": 600,
+  "unique_runs": 600,
+  "matched_real_requests": 6465,
+  "counter": "Qwen3.8-27B official HF/template at frozen revision; NOT native billing",
+  "histogram_object": "max visible tool-history across actual requests per trajectory; 60 Base+60 Long/model",
+  "repetitions_not_independent_tasks": true,
+  "protocol_tool_history": "template(full visible messages,tools=[])-template(remove calls/observations,tools=[])",
+  "nonfixed_history": "template(messages without system/developer, tools=[]), including generation/message wrappers",
+  "fixed_input": "full visible Qwen rendering with actual tools minus nonfixed history; system/tools telescoping deltas",
+  "usage_distinct_from_local_tokens": true,
+  "new_physical_requests": 2484,
+  "new_unknown_cost_requests": 1,
+  "new_known_cost_lower_bound_usd": "5.166424920",
+  "paid_calls_this_analysis": 0,
+  "seconds": 962.8543714000007
+}

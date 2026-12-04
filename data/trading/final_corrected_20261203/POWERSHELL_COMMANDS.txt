@@ -1,0 +1,27 @@
+仅离线查看修正版600项（不需要密钥，不调用API）：
+
+Set-Location 'C:\Users\jiato\Documents\Codex\2026-10-16\appworld-python-windows-wsl-python-train'
+$py = '.\outputs\bfcl_trading_v1\.venv\Scripts\python.exe'
+$entry = '.\outputs\bfcl_corrected_final_20261203\stage45.py'
+Start-Process '.\outputs\bfcl_corrected_final_20261203\REPORT.html'
+& $py -X utf8 $entry preflight
+if ($LASTEXITCODE -ne 0) { throw '预检失败，不要启动付费运行' }
+& $py -X utf8 $entry status
+
+以后另行决定运行新五题40组时（本轮未执行）：
+在已有OPENAI_API_KEY的PowerShell中，执行下面一条；仅处理固定40组，不运行原600项。
+& $py -X utf8 $entry run --paid
+
+续跑剩余组合（本批已评分的成功、失败都跳过；模糊在途请求停止，不自动补发）：
+& $py -X utf8 $entry resume --paid
+
+状态及派生报告：
+& $py -X utf8 $entry status
+& $py -X utf8 $entry report
+
+当前累计本地上限沿用已授权“不设新增上限”，不代表平台无配额；每次请求仍估算费用并保留未知请求。旧40组费用不导入新分支账本。GPT固定gpt-5.1-2025-11-13、官方OpenAI、reasoning none。未授权的其他模型/场景不会启动。
+固定场景123/124/129/135/119，每题identity、st_v0、event_v0、evidence_v0、st_delete1、event_delete1、evidence_delete1、summary各一次。三图删除/摘要仍按原selected_v2规则，保留率不强行匹配；全部从新r1断点恢复。新目录stage45_rerun/results，无旧成绩导入。
+
+交接包：把两个CorrectedV2 ZIP解压至同一短目录，在该目录运行 python verify_package.py。
+可选 --restore 需BFCL原依赖；--tokens 需tokenizers==0.23.3和Jinja2==3.1.6。
+包内code是来源/复现材料，运行采集入口仍使用上述原工作区；不声称脱离依赖即可一键付费运行。

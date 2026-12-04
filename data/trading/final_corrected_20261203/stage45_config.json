@@ -1,0 +1,310 @@
+{
+  "version": "bfcl-gpt-corrected-stage45-v1-20261203",
+  "seed": 42,
+  "models": [
+    {
+      "alias": "muse",
+      "id": "meta/muse-glimmer-30b",
+      "canonical_slug": "meta/muse-glimmer-30b-20260810",
+      "provider_tag": "deepinfra/bf16",
+      "provider_name": "DeepInfra",
+      "context_length": 131072,
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.00000004",
+        "discount": 0
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "top_k",
+        "seed",
+        "min_p",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "response_format",
+        "logit_bias",
+        "reasoning_effort"
+      ],
+      "catalog_reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      },
+      "reasoning_request": {
+        "effort": "low"
+      },
+      "disable_status": "documented_minimum_pending_live_verification",
+      "reasoning_mode": "minimum_supported_not_off",
+      "cache_mode": "provider_implicit",
+      "platform": "openrouter",
+      "minimum_interval_seconds": 3.2,
+      "paid_validation": "not_run"
+    },
+    {
+      "alias": "qwen",
+      "id": "qwen/qwen3.8-27b",
+      "canonical_slug": "qwen/qwen3.8-27b-20260814",
+      "provider_tag": "alibaba",
+      "provider_name": "Alibaba",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.000000425",
+        "completion": "0.00000255",
+        "input_cache_read": "0.000000085",
+        "input_cache_write": "0.00000053125",
+        "discount": 0
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "presence_penalty",
+        "response_format",
+        "top_k",
+        "frequency_penalty",
+        "stop",
+        "tools",
+        "tool_choice",
+        "logprobs",
+        "top_logprobs",
+        "reasoning_effort"
+      ],
+      "catalog_reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "xhigh",
+          "medium",
+          "low",
+          "none"
+        ],
+        "default_effort": "xhigh"
+      },
+      "reasoning_request": {
+        "enabled": false
+      },
+      "disable_status": "documented_off_pending_live_verification",
+      "reasoning_mode": "off",
+      "cache_mode": "provider_default_observed_cache",
+      "platform": "openrouter",
+      "minimum_interval_seconds": 3.2,
+      "paid_validation": "not_run"
+    },
+    {
+      "alias": "gpt",
+      "id": "gpt-5.1-2025-11-13",
+      "canonical_slug": "gpt-5.1-2025-11-13",
+      "provider_tag": "openai_native",
+      "provider_name": "OpenAI",
+      "context_length": 400000,
+      "pricing": {
+        "prompt": "0.00000125",
+        "completion": "0.00001",
+        "input_cache_read": "0.000000125"
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "structured_outputs",
+        "response_format",
+        "seed",
+        "max_tokens",
+        "tools",
+        "tool_choice",
+        "verbosity",
+        "reasoning_effort"
+      ],
+      "catalog_reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "low",
+          "none"
+        ],
+        "default_effort": "medium"
+      },
+      "reasoning_request": {
+        "effort": "none"
+      },
+      "disable_status": "documented_off_pending_live_verification",
+      "reasoning_mode": "off",
+      "cache_mode": "automatic",
+      "platform": "openai",
+      "minimum_interval_seconds": 3.2,
+      "paid_validation": "not_run"
+    },
+    {
+      "alias": "gemini",
+      "id": "google/gemini-3-flash-preview",
+      "canonical_slug": "google/gemini-3-flash-preview-20251217",
+      "provider_tag": "google-ai-studio",
+      "provider_name": "Google AI Studio",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.0000005",
+        "completion": "0.000003",
+        "image": "0.0000005",
+        "audio": "0.000001",
+        "input_audio_cache": "0.0000001",
+        "web_search": "0.014",
+        "internal_reasoning": "0.000003",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.0000000833333333333333",
+        "discount": 0
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "seed",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "reasoning_effort"
+      ],
+      "catalog_reasoning": {
+        "mandatory": false,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "medium"
+      },
+      "reasoning_request": {
+        "effort": "minimal"
+      },
+      "disable_status": "documented_minimum_pending_live_verification",
+      "reasoning_mode": "minimum_supported_not_off",
+      "cache_mode": "provider_implicit",
+      "platform": "openrouter",
+      "minimum_interval_seconds": 3.2,
+      "paid_validation": "not_run"
+    },
+    {
+      "alias": "haiku55",
+      "id": "anthropic/claude-haiku-5.5",
+      "canonical_slug": "anthropic/claude-haiku-5.5-20261007",
+      "provider_tag": "anthropic",
+      "provider_name": "Anthropic",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "input_cache_write_1h": "0.0000002",
+        "discount": 0,
+        "overrides": [
+          {
+            "min_prompt_tokens": 100000,
+            "prompt": "0.0000005",
+            "completion": "0.0000025",
+            "input_cache_read": "0.00000005",
+            "input_cache_write": "0.000000625",
+            "input_cache_write_1h": "0.000001"
+          }
+        ]
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ],
+      "catalog_reasoning": {
+        "mandatory": false
+      },
+      "reasoning_request": {
+        "enabled": false
+      },
+      "disable_status": "documented_off_live_verification_pending",
+      "reasoning_mode": "off",
+      "cache_mode": "anthropic_automatic_ephemeral",
+      "platform": "openrouter",
+      "minimum_interval_seconds": 3.2,
+      "paid_validation": "not_run"
+    }
+  ],
+  "max_output_tokens": 4096,
+  "max_decisions_per_user_turn": 64,
+  "max_additional_http429_retries": 2,
+  "budget": {
+    "new_local_cap_usd": null,
+    "authorized_by_user": "2026-12-03 no additional spending cap",
+    "old_ledgers_immutable": true,
+    "unknown_cost_not_zero": true,
+    "platform_quota_errors_pause": true
+  },
+  "history": {
+    "counter": "Qwen3.8-27B official HF tokenizer/template; team vehicle delta",
+    "strict_checkpoint_min_exclusive": 1200,
+    "terminal_min_exclusive": 1200,
+    "minimum_actual_calls": 5,
+    "template_tools": [],
+    "private_reasoning_in_metric": false
+  },
+  "selection": "eligible repeats: terminal history desc, actual calls desc, repeat asc; NEVER official success",
+  "breakpoint": "before N-1 actual call; if history <=1000 use before N; then STRICT >1200 admission",
+  "single_tool": "multiple proposed calls -> zero executed; rejection for each; failed named invocation counts one",
+  "scope": "BFCL trading development only; steps1-3. Existing40 stage4/5 pilot remains historical.",
+  "reuse": "old observationally compliant single-tool terminal results only; transport version recorded; no relabelling",
+  "parent_capture_sha256": "859c04f10dae44f63fb42a733a084746d366df8763ecfcf4c243921fefeb3f9b",
+  "groups": [
+    "identity",
+    "st_v0",
+    "event_v0",
+    "evidence_v0",
+    "st_delete1",
+    "event_delete1",
+    "evidence_delete1",
+    "summary"
+  ],
+  "scenes": [
+    123,
+    124,
+    129,
+    135,
+    119
+  ],
+  "continuations_per_group": 1,
+  "engineering_pilot_not_full_stage45_protocol": true,
+  "max_run_elapsed_seconds": 1800,
+  "summary_max_output_tokens": 8192,
+  "editor_max_output_tokens": 4096,
+  "old40_results_imported": false,
+  "continuation_turn_budget_includes_prefix_decisions": true,
+  "original_successful_reference_requirement_retained": true
+}

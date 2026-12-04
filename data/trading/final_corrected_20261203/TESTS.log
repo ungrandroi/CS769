@@ -1,0 +1,50 @@
+test_actual_editor_and_executor_input_contract (__main__.Tests.test_actual_editor_and_executor_input_contract) ... ok
+test_all_reference_paths_and_limits (__main__.Tests.test_all_reference_paths_and_limits) ... ok
+scene 123 group identity (fixed40, one continuation)
+c123__identity user 3/4 request 7 decision 1/64
+c123__identity user 3/4 request 8 decision 2/64
+c123__identity user 4/4 request 9 decision 1/64
+c123__identity user 4/4 request 10 decision 2/64
+scene 123 group st_v0 (fixed40, one continuation)
+c123__st_v0 user 3/4 request 7 decision 1/64
+c123__st_v0 user 3/4 request 8 decision 2/64
+c123__st_v0 user 4/4 request 9 decision 1/64
+c123__st_v0 user 4/4 request 10 decision 2/64
+scene 123 group event_v0 (fixed40, one continuation)
+c123__event_v0 user 3/4 request 7 decision 1/64
+c123__event_v0 user 3/4 request 8 decision 2/64
+c123__event_v0 user 4/4 request 9 decision 1/64
+c123__event_v0 user 4/4 request 10 decision 2/64
+scene 123 group evidence_v0 (fixed40, one continuation)
+c123__evidence_v0 user 3/4 request 7 decision 1/64
+c123__evidence_v0 user 3/4 request 8 decision 2/64
+c123__evidence_v0 user 4/4 request 9 decision 1/64
+c123__evidence_v0 user 4/4 request 10 decision 2/64
+scene 123 group st_delete1 (fixed40, one continuation)
+c123__st_delete1 user 3/4 request 7 decision 1/64
+c123__st_delete1 user 3/4 request 8 decision 2/64
+c123__st_delete1 user 4/4 request 9 decision 1/64
+c123__st_delete1 user 4/4 request 10 decision 2/64
+scene 123 group event_delete1 (fixed40, one continuation)
+c123__event_delete1 user 3/4 request 7 decision 1/64
+c123__event_delete1 user 3/4 request 8 decision 2/64
+c123__event_delete1 user 4/4 request 9 decision 1/64
+c123__event_delete1 user 4/4 request 10 decision 2/64
+scene 123 group evidence_delete1 (fixed40, one continuation)
+c123__evidence_delete1 user 3/4 request 7 decision 1/64
+c123__evidence_delete1 user 3/4 request 8 decision 2/64
+c123__evidence_delete1 user 4/4 request 9 decision 1/64
+c123__evidence_delete1 user 4/4 request 10 decision 2/64
+scene 123 group summary (fixed40, one continuation)
+c123__summary user 3/4 request 7 decision 1/64
+c123__summary user 3/4 request 8 decision 2/64
+c123__summary user 4/4 request 9 decision 1/64
+c123__summary user 4/4 request 10 decision 2/64
+test_full_8arm_reference_replay_offline_only (__main__.Tests.test_full_8arm_reference_replay_offline_only) ... ok
+test_old40_not_imported_and_new_plan_fixed (__main__.Tests.test_old40_not_imported_and_new_plan_fixed) ... ok
+test_unique_600_and_9_real_supplemented_failures (__main__.Tests.test_unique_600_and_9_real_supplemented_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 19.379s
+
+OK
