@@ -4,6 +4,8 @@
 
 This branch adds a constrained state-graph teacher and a learned operation selector to the historical CS769 repository. Start with the [study](experiment/state_risk.md), [setup](environment/README.md), and [source map](code/README.md).
 
+The [four-domain Evidence experiment](experiment/evidence_risk.md) ([中文](experiment/evidence_risk.zh-CN.md)) records the separate 5080 training and its 19-question matched comparison.
+
 | Location | Responsibility |
 | --- | --- |
 | `base/` | Package loading, configuration, model transport support, and run records |

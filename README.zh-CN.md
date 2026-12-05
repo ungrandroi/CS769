@@ -4,6 +4,10 @@
 
 本分支加入 v3 state oracle、当前状态 checkpoint，以及 Qwen2.5-1.5B＋rank-8 LoRA risk model；从[研究导航](doc/README.zh-CN.md)进入环境、代码和结果。
 
+## 四领域 Evidence Oracle 与 Risk Model 实验
+
+[实验说明与结果](doc/experiment/evidence_risk.zh-CN.md)列出四类合计 40 道训练题与 19 道完成测试的题号、训练和测试设置，以及三种方法的同题对比。
+
 ## 当前 state-risk 研究
 
 使用 50 道 BFCL 旅行类多轮工具调用题，按 30/10/10 划分训练、验证、测试；将历史交互构成 state graph，由受限 teacher 生成操作标签，训练 risk model 在解题时独立选择合法操作。

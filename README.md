@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Evidence Oracle and Risk Model
+
+The [four-domain Evidence study](doc/experiment/evidence_risk.md) reports one model trained on 40 families and evaluated on 19 matched GPT‑4.1 tests. It includes the exact cohorts, experimental protocol and comparison with Identity and Evidence Oracle.
+
 ## State oracle and risk model
 
 This branch adds the selected v3 state oracle, checkpoint operation, and Qwen2.5-1.5B + rank-8 LoRA risk model. Start with the [study guide](doc/README.md) for setup, code, and completed travel-fifty results. The learned policy passes 9/10 test families with 329,169 solver tokens; teacher iteration used the same test cases, so this is exploratory evidence. The sections below describe the historical baseline.
