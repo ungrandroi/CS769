@@ -88,3 +88,28 @@
 ### 原始记录
 
 5080 运行目录为 `experiment/graph_risk/risk_model_training/evidence/executions/joint_shared_prefix_120_40_5080`，入口为 `scripts/risk_model_training.py joint-run`。其中 `metadata/config.json` 与 `metadata/cohorts.json` 记录实际配置和题号，`reports/training_progress.json`、`reports/frozen_selection.json`、`reports/test_complete.json` 和 `metadata/live_budget.json` 分别记录训练、冻结权重、评测和结算。第 39 题的图编辑、工具调用和官方判分在两轮各自的 `domains/filesystem/evaluations/test/epoch_1/learned_operations/question_39/` 下可核对。本报告使用已有结果。
+
+## 复现实验
+
+本分支固定引用 [ToolCallMemory 的实现](../../vendor/toolcallmemory)。初始化需要拥有 ToolCallMemory 仓库的访问权限。以下命令在 CS769 根目录执行。[复现说明](https://github.com/AtheavenMa/ToolCallMemory/blob/edd551c05f87a4d1433a497a1c2b623535fd744e/doc/experiment/joint_evidence_reproduction.md)列出了两个 Python 环境和固定的 Qwen 快照。
+
+```bash
+git submodule update --init --recursive vendor/toolcallmemory
+"$EVAL_PYTHON" -m pip install ./vendor/toolcallmemory/third_party/gorilla/berkeley-function-call-leaderboard 'transformers==4.57.3' 'tiktoken==0.14.0'
+export TIKTOKEN_CACHE_DIR="$PWD/.conda/tiktoken_cache"
+"$EVAL_PYTHON" -c 'import tiktoken; tiktoken.get_encoding("o200k_base")'
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py restore
+RUN="$PWD/experiment/graph_risk/risk_model_training/evidence/executions/joint_reproduction"
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py joint-prepare --root "$RUN" \
+  --model-path "$MODEL_SNAPSHOT" --evaluation-python "$EVAL_PYTHON" \
+  --credentials "$HOME/.openai_cs769_env" --new-budget-usd 15
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py joint-precheck --root "$RUN"
+"$TRAIN_PYTHON" -u -B scripts/evidence_risk.py joint-train --root "$RUN"
+```
+
+以下命令授权用 GPT‑4.1 对冻结权重进行付费测试。
+
+```bash
+"$TRAIN_PYTHON" -u -B scripts/evidence_risk.py joint-test --root "$RUN" --authorize-api
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py status --root "$RUN"
+```

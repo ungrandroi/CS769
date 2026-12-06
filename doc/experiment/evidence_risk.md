@@ -88,3 +88,28 @@ The model trained on 120 questions used 39,168 fewer tokens and passed one fewer
 ### Run records
 
 The 5080 run resides at `experiment/graph_risk/risk_model_training/evidence/executions/joint_shared_prefix_120_40_5080` in ToolCallMemory. Its entry point was `scripts/risk_model_training.py joint-run`. The effective configuration and cohorts are in `metadata/config.json` and `metadata/cohorts.json`. The training, frozen checkpoint, BFCL outcomes and API settlement were verified against `reports/training_progress.json`, `reports/frozen_selection.json`, `reports/test_complete.json` and `metadata/live_budget.json`. Each run stores question 39's edits, solver calls and score under `domains/filesystem/evaluations/test/epoch_1/learned_operations/question_39/`. All comparisons use existing records.
+
+## Reproduce the experiment
+
+This branch pins the [ToolCallMemory implementation](../../vendor/toolcallmemory) used for the joint Evidence method. Access to the ToolCallMemory repository is required to initialize it. Run these commands from CS769. The [reproduction guide](https://github.com/AtheavenMa/ToolCallMemory/blob/edd551c05f87a4d1433a497a1c2b623535fd744e/doc/experiment/joint_evidence_reproduction.md) lists the two Python environments and the pinned Qwen snapshot.
+
+```bash
+git submodule update --init --recursive vendor/toolcallmemory
+"$EVAL_PYTHON" -m pip install ./vendor/toolcallmemory/third_party/gorilla/berkeley-function-call-leaderboard 'transformers==4.57.3' 'tiktoken==0.14.0'
+export TIKTOKEN_CACHE_DIR="$PWD/.conda/tiktoken_cache"
+"$EVAL_PYTHON" -c 'import tiktoken; tiktoken.get_encoding("o200k_base")'
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py restore
+RUN="$PWD/experiment/graph_risk/risk_model_training/evidence/executions/joint_reproduction"
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py joint-prepare --root "$RUN" \
+  --model-path "$MODEL_SNAPSHOT" --evaluation-python "$EVAL_PYTHON" \
+  --credentials "$HOME/.openai_cs769_env" --new-budget-usd 15
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py joint-precheck --root "$RUN"
+"$TRAIN_PYTHON" -u -B scripts/evidence_risk.py joint-train --root "$RUN"
+```
+
+The following command authorizes paid GPT‑4.1 testing of the frozen checkpoint.
+
+```bash
+"$TRAIN_PYTHON" -u -B scripts/evidence_risk.py joint-test --root "$RUN" --authorize-api
+"$TRAIN_PYTHON" -B scripts/evidence_risk.py status --root "$RUN"
+```
