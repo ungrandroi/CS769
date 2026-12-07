@@ -1,0 +1,1939 @@
+{
+  "schema": "state_joint_result_summary_v1",
+  "date": "2026-12-06",
+  "training": {
+    "optimizer_steps": 663,
+    "decisions_done": 5301,
+    "candidates_done": 52324,
+    "seconds": 10354.821405075025,
+    "checkpoint_selection": "fixed_final_epoch",
+    "validation_used": false,
+    "test_outcomes_used": false,
+    "solver_api_calls": 0
+  },
+  "checkpoint_sha256": "31582a4f65e43abd87b36ecdfed369bbdecd6f3be6f858af53d8257684e19b0e",
+  "protocol": {
+    "families": 200,
+    "train": 120,
+    "validation": 40,
+    "test": 40,
+    "epochs": 1,
+    "solver": "gpt-4.1",
+    "temperature": 0,
+    "seed": 42,
+    "max_output_tokens": 4096,
+    "parallel_tool_calls": false,
+    "max_requests_per_question": 60,
+    "question_timeout_seconds": 1800,
+    "model": "Qwen/Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "trainable_parameters": 1091072,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "global_decision_batch": 8,
+    "max_input_tokens": 131072,
+    "teacher_versions": {
+      "filesystem": "v2",
+      "vehicle": "v4",
+      "trading": "domain receipt v1",
+      "travel": "checkpoint v3"
+    }
+  },
+  "training_mean_weighted_bce": 0.41532337899681526,
+  "test": {
+    "seconds": 800.7186131477356,
+    "metrics": {
+      "questions": 40,
+      "passed": 27,
+      "pass_rate": 0.675,
+      "actual_total_tokens": 1911515,
+      "actual_mean_tokens": 47787.875
+    },
+    "domains": {
+      "filesystem": {
+        "questions": 10,
+        "passed": 4,
+        "pass_rate": 0.4,
+        "actual_total_tokens": 545902,
+        "actual_mean_tokens": 54590.2
+      },
+      "vehicle": {
+        "questions": 10,
+        "passed": 7,
+        "pass_rate": 0.7,
+        "actual_total_tokens": 439291,
+        "actual_mean_tokens": 43929.1
+      },
+      "trading": {
+        "questions": 10,
+        "passed": 8,
+        "pass_rate": 0.8,
+        "actual_total_tokens": 617451,
+        "actual_mean_tokens": 61745.1
+      },
+      "travel": {
+        "questions": 10,
+        "passed": 8,
+        "pass_rate": 0.8,
+        "actual_total_tokens": 308871,
+        "actual_mean_tokens": 30887.1
+      }
+    },
+    "solver_api_requests": 444,
+    "settled_reference_usd": 2.623768,
+    "budget_closed": true,
+    "uncertain_requests": 0,
+    "timeouts": 0,
+    "risk_input_tokens": 121512885,
+    "risk_candidate_scores": 16860,
+    "risk_seconds_sum_across_questions": 1614.0570822192822
+  },
+  "comparison": {
+    "identity_state_pair": {
+      "questions": 40,
+      "numbers": [
+        0,
+        50,
+        100,
+        150,
+        8,
+        58,
+        108,
+        158,
+        10,
+        60,
+        110,
+        160,
+        15,
+        65,
+        115,
+        165,
+        19,
+        69,
+        119,
+        169,
+        32,
+        82,
+        132,
+        182,
+        34,
+        84,
+        134,
+        184,
+        39,
+        89,
+        139,
+        189,
+        43,
+        93,
+        143,
+        193,
+        46,
+        96,
+        146,
+        196
+      ],
+      "identity": {
+        "passed": 25,
+        "pass_rate": 0.625,
+        "total_tokens": 2814439
+      },
+      "state_graph_risk": {
+        "passed": 27,
+        "pass_rate": 0.675,
+        "total_tokens": 1911515
+      }
+    },
+    "state_pair": {
+      "questions": 40,
+      "numbers": [
+        0,
+        50,
+        100,
+        150,
+        8,
+        58,
+        108,
+        158,
+        10,
+        60,
+        110,
+        160,
+        15,
+        65,
+        115,
+        165,
+        19,
+        69,
+        119,
+        169,
+        32,
+        82,
+        132,
+        182,
+        34,
+        84,
+        134,
+        184,
+        39,
+        89,
+        139,
+        189,
+        43,
+        93,
+        143,
+        193,
+        46,
+        96,
+        146,
+        196
+      ],
+      "state_oracle": {
+        "passed": 30,
+        "pass_rate": 0.75,
+        "total_tokens": 1903138
+      },
+      "state_graph_risk": {
+        "passed": 27,
+        "pass_rate": 0.675,
+        "total_tokens": 1911515
+      }
+    },
+    "common_three_methods": {
+      "questions": 39,
+      "numbers": [
+        0,
+        50,
+        100,
+        150,
+        8,
+        58,
+        108,
+        158,
+        60,
+        110,
+        160,
+        15,
+        65,
+        115,
+        165,
+        19,
+        69,
+        119,
+        169,
+        32,
+        82,
+        132,
+        182,
+        34,
+        84,
+        134,
+        184,
+        39,
+        89,
+        139,
+        189,
+        43,
+        93,
+        143,
+        193,
+        46,
+        96,
+        146,
+        196
+      ],
+      "state_oracle": {
+        "passed": 30,
+        "pass_rate": 0.7692307692307693,
+        "total_tokens": 1800463
+      },
+      "state_graph_risk": {
+        "passed": 27,
+        "pass_rate": 0.6923076923076923,
+        "total_tokens": 1810643
+      },
+      "evidence_graph_risk": {
+        "passed": 22,
+        "pass_rate": 0.5641025641025641,
+        "total_tokens": 1666778
+      }
+    },
+    "domains": {
+      "filesystem": {
+        "identity_state_pair": {
+          "questions": 10,
+          "numbers": [
+            0,
+            8,
+            10,
+            15,
+            19,
+            32,
+            34,
+            39,
+            43,
+            46
+          ],
+          "identity": {
+            "passed": 4,
+            "pass_rate": 0.4,
+            "total_tokens": 464880
+          },
+          "state_graph_risk": {
+            "passed": 4,
+            "pass_rate": 0.4,
+            "total_tokens": 545902
+          }
+        },
+        "state_pair": {
+          "questions": 10,
+          "numbers": [
+            0,
+            8,
+            10,
+            15,
+            19,
+            32,
+            34,
+            39,
+            43,
+            46
+          ],
+          "state_oracle": {
+            "passed": 5,
+            "pass_rate": 0.5,
+            "total_tokens": 530601
+          },
+          "state_graph_risk": {
+            "passed": 4,
+            "pass_rate": 0.4,
+            "total_tokens": 545902
+          }
+        },
+        "common_three_methods": {
+          "questions": 9,
+          "numbers": [
+            0,
+            8,
+            15,
+            19,
+            32,
+            34,
+            39,
+            43,
+            46
+          ],
+          "state_oracle": {
+            "passed": 5,
+            "pass_rate": 0.5555555555555556,
+            "total_tokens": 427926
+          },
+          "state_graph_risk": {
+            "passed": 4,
+            "pass_rate": 0.4444444444444444,
+            "total_tokens": 445030
+          },
+          "evidence_graph_risk": {
+            "passed": 3,
+            "pass_rate": 0.3333333333333333,
+            "total_tokens": 406586
+          }
+        }
+      },
+      "vehicle": {
+        "identity_state_pair": {
+          "questions": 10,
+          "numbers": [
+            50,
+            58,
+            60,
+            65,
+            69,
+            82,
+            84,
+            89,
+            93,
+            96
+          ],
+          "identity": {
+            "passed": 3,
+            "pass_rate": 0.3,
+            "total_tokens": 485879
+          },
+          "state_graph_risk": {
+            "passed": 7,
+            "pass_rate": 0.7,
+            "total_tokens": 439291
+          }
+        },
+        "state_pair": {
+          "questions": 10,
+          "numbers": [
+            50,
+            58,
+            60,
+            65,
+            69,
+            82,
+            84,
+            89,
+            93,
+            96
+          ],
+          "state_oracle": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 445179
+          },
+          "state_graph_risk": {
+            "passed": 7,
+            "pass_rate": 0.7,
+            "total_tokens": 439291
+          }
+        },
+        "common_three_methods": {
+          "questions": 10,
+          "numbers": [
+            50,
+            58,
+            60,
+            65,
+            69,
+            82,
+            84,
+            89,
+            93,
+            96
+          ],
+          "state_oracle": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 445179
+          },
+          "state_graph_risk": {
+            "passed": 7,
+            "pass_rate": 0.7,
+            "total_tokens": 439291
+          },
+          "evidence_graph_risk": {
+            "passed": 4,
+            "pass_rate": 0.4,
+            "total_tokens": 457131
+          }
+        }
+      },
+      "trading": {
+        "identity_state_pair": {
+          "questions": 10,
+          "numbers": [
+            100,
+            108,
+            110,
+            115,
+            119,
+            132,
+            134,
+            139,
+            143,
+            146
+          ],
+          "identity": {
+            "passed": 9,
+            "pass_rate": 0.9,
+            "total_tokens": 1475847
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 617451
+          }
+        },
+        "state_pair": {
+          "questions": 10,
+          "numbers": [
+            100,
+            108,
+            110,
+            115,
+            119,
+            132,
+            134,
+            139,
+            143,
+            146
+          ],
+          "state_oracle": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 614380
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 617451
+          }
+        },
+        "common_three_methods": {
+          "questions": 10,
+          "numbers": [
+            100,
+            108,
+            110,
+            115,
+            119,
+            132,
+            134,
+            139,
+            143,
+            146
+          ],
+          "state_oracle": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 614380
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 617451
+          },
+          "evidence_graph_risk": {
+            "passed": 9,
+            "pass_rate": 0.9,
+            "total_tokens": 501889
+          }
+        }
+      },
+      "travel": {
+        "identity_state_pair": {
+          "questions": 10,
+          "numbers": [
+            150,
+            158,
+            160,
+            165,
+            169,
+            182,
+            184,
+            189,
+            193,
+            196
+          ],
+          "identity": {
+            "passed": 9,
+            "pass_rate": 0.9,
+            "total_tokens": 387833
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 308871
+          }
+        },
+        "state_pair": {
+          "questions": 10,
+          "numbers": [
+            150,
+            158,
+            160,
+            165,
+            169,
+            182,
+            184,
+            189,
+            193,
+            196
+          ],
+          "state_oracle": {
+            "passed": 9,
+            "pass_rate": 0.9,
+            "total_tokens": 312978
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 308871
+          }
+        },
+        "common_three_methods": {
+          "questions": 10,
+          "numbers": [
+            150,
+            158,
+            160,
+            165,
+            169,
+            182,
+            184,
+            189,
+            193,
+            196
+          ],
+          "state_oracle": {
+            "passed": 9,
+            "pass_rate": 0.9,
+            "total_tokens": 312978
+          },
+          "state_graph_risk": {
+            "passed": 8,
+            "pass_rate": 0.8,
+            "total_tokens": 308871
+          },
+          "evidence_graph_risk": {
+            "passed": 6,
+            "pass_rate": 0.6,
+            "total_tokens": 301172
+          }
+        }
+      }
+    }
+  },
+  "questions": [
+    {
+      "number": 0,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 100554
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 70078
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 66686,
+        "requests": 15,
+        "reward_model_input_tokens": 2170792,
+        "reward_model_candidate_scores": 610,
+        "reward_model_seconds": 25.816603389102966
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 73502
+      }
+    },
+    {
+      "number": 8,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 53690
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 64219
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 57627,
+        "requests": 10,
+        "reward_model_input_tokens": 2346112,
+        "reward_model_candidate_scores": 320,
+        "reward_model_seconds": 27.87668697256595
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45531
+      }
+    },
+    {
+      "number": 10,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 84543
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 102675
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 100872,
+        "requests": 30,
+        "reward_model_input_tokens": 13997932,
+        "reward_model_candidate_scores": 2144,
+        "reward_model_seconds": 103.23042653594166
+      },
+      "evidence_graph_risk": {
+        "status": "timed_out",
+        "passed": null,
+        "total_tokens": null,
+        "partial_tokens": 82366
+      }
+    },
+    {
+      "number": 15,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 38305
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 47355
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 47593,
+        "requests": 12,
+        "reward_model_input_tokens": 582209,
+        "reward_model_candidate_scores": 314,
+        "reward_model_seconds": 8.667188336374238
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 106402
+      }
+    },
+    {
+      "number": 19,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 24559
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 29263
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 42884,
+        "requests": 13,
+        "reward_model_input_tokens": 624344,
+        "reward_model_candidate_scores": 308,
+        "reward_model_seconds": 9.021282649831846
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28400
+      }
+    },
+    {
+      "number": 32,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 32199
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 30739
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 42071,
+        "requests": 9,
+        "reward_model_input_tokens": 258572,
+        "reward_model_candidate_scores": 96,
+        "reward_model_seconds": 5.188106627203524
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 34408
+      }
+    },
+    {
+      "number": 34,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38467
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 33686
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38552,
+        "requests": 10,
+        "reward_model_input_tokens": 86112,
+        "reward_model_candidate_scores": 80,
+        "reward_model_seconds": 2.654820671537891
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 33013
+      }
+    },
+    {
+      "number": 39,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 27686
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 39247
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 39285,
+        "requests": 15,
+        "reward_model_input_tokens": 696882,
+        "reward_model_candidate_scores": 278,
+        "reward_model_seconds": 8.929068970028311
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 40129
+      }
+    },
+    {
+      "number": 43,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 39109
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 40095
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 37634,
+        "requests": 10,
+        "reward_model_input_tokens": 866481,
+        "reward_model_candidate_scores": 250,
+        "reward_model_seconds": 13.04935918492265
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 39111
+      }
+    },
+    {
+      "number": 46,
+      "domain": "filesystem",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 25768
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 73244
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 72698,
+        "requests": 21,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 6090
+      }
+    },
+    {
+      "number": 50,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 4473
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 6627
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 6629,
+        "requests": 3,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 7063
+      }
+    },
+    {
+      "number": 58,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 66533
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 55227
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 51674,
+        "requests": 13,
+        "reward_model_input_tokens": 2772395,
+        "reward_model_candidate_scores": 551,
+        "reward_model_seconds": 33.60236145951785
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 56140
+      }
+    },
+    {
+      "number": 60,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45495
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 75887
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 53367,
+        "requests": 13,
+        "reward_model_input_tokens": 9692572,
+        "reward_model_candidate_scores": 1513,
+        "reward_model_seconds": 69.13539321231656
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 53753
+      }
+    },
+    {
+      "number": 65,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 51245
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 56730
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 56401,
+        "requests": 12,
+        "reward_model_input_tokens": 3511310,
+        "reward_model_candidate_scores": 615,
+        "reward_model_seconds": 23.72199676488526
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 49616
+      }
+    },
+    {
+      "number": 69,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 46451
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 53868
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 54198,
+        "requests": 12,
+        "reward_model_input_tokens": 2049076,
+        "reward_model_candidate_scores": 308,
+        "reward_model_seconds": 25.456119339214638
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 51955
+      }
+    },
+    {
+      "number": 82,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 97008
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 57221
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 57223,
+        "requests": 14,
+        "reward_model_input_tokens": 7689090,
+        "reward_model_candidate_scores": 889,
+        "reward_model_seconds": 76.82527009188198
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 55179
+      }
+    },
+    {
+      "number": 84,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 36271
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32601
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 44230,
+        "requests": 10,
+        "reward_model_input_tokens": 1182681,
+        "reward_model_candidate_scores": 198,
+        "reward_model_seconds": 11.705971349030733
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 35657
+      }
+    },
+    {
+      "number": 89,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 98121
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 42395
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 47979,
+        "requests": 14,
+        "reward_model_input_tokens": 5682314,
+        "reward_model_candidate_scores": 743,
+        "reward_model_seconds": 69.88013814180158
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 40102
+      }
+    },
+    {
+      "number": 93,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 21876
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38774
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 41728,
+        "requests": 13,
+        "reward_model_input_tokens": 4909749,
+        "reward_model_candidate_scores": 734,
+        "reward_model_seconds": 47.042488873703405
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 37346
+      }
+    },
+    {
+      "number": 96,
+      "domain": "vehicle",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 18406
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 25849
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 25862,
+        "requests": 9,
+        "reward_model_input_tokens": 258384,
+        "reward_model_candidate_scores": 96,
+        "reward_model_seconds": 3.8214981369674206
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 70320
+      }
+    },
+    {
+      "number": 100,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 90238
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 73972
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 72212,
+        "requests": 7,
+        "reward_model_input_tokens": 3293286,
+        "reward_model_candidate_scores": 89,
+        "reward_model_seconds": 98.26038024458103
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 52823
+      }
+    },
+    {
+      "number": 108,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 236347
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 86551
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 90563,
+        "requests": 12,
+        "reward_model_input_tokens": 9712704,
+        "reward_model_candidate_scores": 686,
+        "reward_model_seconds": 165.39029681449756
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 60270
+      }
+    },
+    {
+      "number": 110,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 323691
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 83123
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 83199,
+        "requests": 14,
+        "reward_model_input_tokens": 12752669,
+        "reward_model_candidate_scores": 1099,
+        "reward_model_seconds": 165.8894319043029
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 66253
+      }
+    },
+    {
+      "number": 115,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 136946
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 77296
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 77477,
+        "requests": 9,
+        "reward_model_input_tokens": 10130100,
+        "reward_model_candidate_scores": 255,
+        "reward_model_seconds": 223.34643043437973
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 58501
+      }
+    },
+    {
+      "number": 119,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 199351
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 46612
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 47568,
+        "requests": 9,
+        "reward_model_input_tokens": 4057307,
+        "reward_model_candidate_scores": 240,
+        "reward_model_seconds": 69.648657518439
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 54964
+      }
+    },
+    {
+      "number": 132,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 92152
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 56706
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 51903,
+        "requests": 6,
+        "reward_model_input_tokens": 1148094,
+        "reward_model_candidate_scores": 63,
+        "reward_model_seconds": 22.442077314015478
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32596
+      }
+    },
+    {
+      "number": 134,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 198093
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 73744
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 73915,
+        "requests": 10,
+        "reward_model_input_tokens": 4101895,
+        "reward_model_candidate_scores": 298,
+        "reward_model_seconds": 52.185711884405464
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 58192
+      }
+    },
+    {
+      "number": 139,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 18726
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 20764
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 20751,
+        "requests": 5,
+        "reward_model_input_tokens": 98159,
+        "reward_model_candidate_scores": 34,
+        "reward_model_seconds": 2.5447956689167768
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 22481
+      }
+    },
+    {
+      "number": 143,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45568
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 30864
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 30968,
+        "requests": 12,
+        "reward_model_input_tokens": 1216891,
+        "reward_model_candidate_scores": 452,
+        "reward_model_seconds": 14.41192088322714
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 49522
+      }
+    },
+    {
+      "number": 146,
+      "domain": "trading",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 134735
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 64748
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 68895,
+        "requests": 11,
+        "reward_model_input_tokens": 4362576,
+        "reward_model_candidate_scores": 341,
+        "reward_model_seconds": 105.25776729802601
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 46287
+      }
+    },
+    {
+      "number": 150,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 18963
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 16302
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 16529,
+        "requests": 7,
+        "reward_model_input_tokens": 115427,
+        "reward_model_candidate_scores": 69,
+        "reward_model_seconds": 2.2969974379520863
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 17483
+      }
+    },
+    {
+      "number": 158,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 27468
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 23173
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 23258,
+        "requests": 8,
+        "reward_model_input_tokens": 399946,
+        "reward_model_candidate_scores": 138,
+        "reward_model_seconds": 7.917015295475721
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 19693
+      }
+    },
+    {
+      "number": 160,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32489
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 27954
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 24961,
+        "requests": 7,
+        "reward_model_input_tokens": 330306,
+        "reward_model_candidate_scores": 124,
+        "reward_model_seconds": 5.552046773256734
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28455
+      }
+    },
+    {
+      "number": 165,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 53268
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 45673
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 45612,
+        "requests": 13,
+        "reward_model_input_tokens": 2114230,
+        "reward_model_candidate_scores": 621,
+        "reward_model_seconds": 23.761088703526184
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 46224
+      }
+    },
+    {
+      "number": 169,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 33097
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28573
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28690,
+        "requests": 8,
+        "reward_model_input_tokens": 447753,
+        "reward_model_candidate_scores": 127,
+        "reward_model_seconds": 5.176779209403321
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 22691
+      }
+    },
+    {
+      "number": 182,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 11610
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 9768
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 11335,
+        "requests": 4,
+        "reward_model_input_tokens": 41750,
+        "reward_model_candidate_scores": 20,
+        "reward_model_seconds": 1.2679870962165296
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 10423
+      }
+    },
+    {
+      "number": 184,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 65026
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 42495
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 43256,
+        "requests": 13,
+        "reward_model_input_tokens": 2673633,
+        "reward_model_candidate_scores": 775,
+        "reward_model_seconds": 29.298057400155813
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 51243
+      }
+    },
+    {
+      "number": 189,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 42523
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41671
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 31695,
+        "requests": 8,
+        "reward_model_input_tokens": 800017,
+        "reward_model_candidate_scores": 237,
+        "reward_model_seconds": 9.402530879946426
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 25000
+      }
+    },
+    {
+      "number": 193,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41217
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32303
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32302,
+        "requests": 9,
+        "reward_model_input_tokens": 992904,
+        "reward_model_candidate_scores": 338,
+        "reward_model_seconds": 11.738228783942759
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 27968
+      }
+    },
+    {
+      "number": 196,
+      "domain": "travel",
+      "identity": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 62172
+      },
+      "state_oracle": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45066
+      },
+      "state_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 51233,
+        "requests": 14,
+        "reward_model_input_tokens": 3346231,
+        "reward_model_candidate_scores": 807,
+        "reward_model_seconds": 32.64409996778704
+      },
+      "evidence_graph_risk": {
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 51992
+      }
+    }
+  ],
+  "source_sha256": {
+    "training_complete.json": "92850ff13cdf0927efdfa272910afd8f2d82ff08aa077236e340eb811a72016a",
+    "test_complete.json": "a0ee74b36361f0517946817c43b560267cc02b9cb289e03a0db40cbffc078178",
+    "same_question_comparison.json": "adbcc5e320c2f155515deaacb28d217e49551182fd41a12144e0f87e9105d6e5",
+    "live_budget.json": "f883537c5613583327701765d65a8c12eb8a14b261032ca0d8a3f6d04d83317e",
+    "inference_probe.json": "19a4977081bba677afc86a3caea5a3beeda4b53e187ee7f5015888a43dcb72ad",
+    "frozen_label_splits": {
+      "train": "ecbf56b8ba9bb2ac97d87b85e0940affc46b61edc013e2414c4574f220b99875",
+      "validation": "b792179a890a90b5edfa18d475cc3c74c033cd1a2a4df78e6776bc5f27d02aca",
+      "test": "1b751ef91eddf2f7629d45deb015b18d2b9588e989ad11e693d19a201cd593eb"
+    },
+    "questions": {
+      "filesystem/question_0": {
+        "summary.json": "ef0c5e05939fc86b72453f44ac33224fcfc22c836f508ac33c6cddceacce1865",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "6bf722627c090fd2a9a6db08e3d040fd5bebb9b0ca0519208cc9758a7598124e"
+      },
+      "vehicle/question_50": {
+        "summary.json": "66441243da8c5248bf36f100248f33317d11f9f6be1b4181322dc03a5430ea7f",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "bf35c1a36c29b1b98aff936276fa8682a351865ecf68f09bb94c09d60af29777"
+      },
+      "trading/question_100": {
+        "summary.json": "b1aef5497987fcc1528b5acc650487c352fb009a17bdd47b04bc5335aed81d53",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "90c84a920b98ef544b033b068ad0edc366f818d7a6cefe5aac9afd966ccfd3b0"
+      },
+      "travel/question_150": {
+        "summary.json": "4e40cf9dcc2e00f6d8e9eec0538bebbf2c50def67591829d0ebcc0d0932f554b",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "c5e0b855704bf4a165ecf0f05dd67d89ed8ae20ac0e2b4968fdd1bf8bd2c2e2d"
+      },
+      "filesystem/question_8": {
+        "summary.json": "020d1494c7f6adcb6712b156b90110f84e1e4b8965b99838f25eeb9c4c6927cb",
+        "score.json": "85b86e8029bf220f90999bb2e61343e52ff39259d3f5caedfc5d976cc8e26317",
+        "paid_records.jsonl": "b937e79f489efc793a84645bac85a63ec5b2deef145b84fc0bbab52b8e1304eb"
+      },
+      "vehicle/question_58": {
+        "summary.json": "3482b6eda4af49c8e445238f60ab95233fe4ff46fb84e9999f02b0413bcaea58",
+        "score.json": "5567feab655c0ebd89b07894ef24ecce7a7a2466a3aee6de430a2a2b7547d455",
+        "paid_records.jsonl": "dad1e878a70d2d96fe7aac844e8a4d8b59556a5c128f9ec54c715e5798ee3e2f"
+      },
+      "trading/question_108": {
+        "summary.json": "28f57b80548194e7a7a4a48a871ae38b90b4dd014a07e146adc3fe3f876f453d",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "958a346000067ee7673dd9b8034eaff47d8aab6eed2248caf731e68b095bea3f"
+      },
+      "travel/question_158": {
+        "summary.json": "72d15305786ab14d65624ea5cc3e4f42d1dadc46a02ed7c07fcfac4576997e00",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "9bc66fe61a5ed9c5c2d8383e485ddddbeff8d45763c5a5947ba402d988da7d05"
+      },
+      "filesystem/question_10": {
+        "summary.json": "ce2d0cfc70754138069fa28a08070f72852585653802bdff4293344ac68a9e6a",
+        "score.json": "961221e13a5d4ee173bf3e24171e351086331cdc0779d9b084999e4d802149ac",
+        "paid_records.jsonl": "f4235eb30864e25bb8656230d4432ef017f06276fffc0283f49a15a092eaaf72"
+      },
+      "vehicle/question_60": {
+        "summary.json": "937824dccfe6386035927b88d714f5bf81f1437832606456848458e338e764f5",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "324223e0477a08d2e70623a007cd2060ba0a7bb0db3a1ba96f86ead92422d8ff"
+      },
+      "trading/question_110": {
+        "summary.json": "c5147389bcf486db873b212c5cb24c2e74396baa8b52fbf0a7d1d9d78e01aef0",
+        "score.json": "c937a4546acd9f1566a4c37066e8f2e2c7fa18a9afa6ab39e081955cc84a99b1",
+        "paid_records.jsonl": "688b774afbb5f597768f6e1fcdf0e55256b0e388897ad6fc88caa9630800a44e"
+      },
+      "travel/question_160": {
+        "summary.json": "2474c53cb6ad4140e4122176b3d78f83b574af0e467710379dc7369663857227",
+        "score.json": "6e290f90ba925f01de4326b5a11636a7904ce6088fc567f5656a33bd94911a93",
+        "paid_records.jsonl": "1ad9ac7a7d3c27a42fd46cc8a94b0210ba65c214bc2cf179f475fa9efd9e2167"
+      },
+      "filesystem/question_15": {
+        "summary.json": "6e682f797a9881b01a38cdcfefd9ac848e6552f44bded32b3f86b08687d7f2b0",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "77e27cbe0f3dfad60597520ff307b50d9d984c2b18daf351eacd3bb30ddb23e9"
+      },
+      "vehicle/question_65": {
+        "summary.json": "f2d902a8ace371fc012898b3c3c30e0010a927d1394e6c1a4e384c5ac087541e",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "ad1629488b674cc5e7487ff8827227c893cd5984807165543fb177a957c315a3"
+      },
+      "trading/question_115": {
+        "summary.json": "40f8fee228c6b4512f9f0e52048efab653513ecc851886e3a2cd17da6b2b2f67",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "065fe8b430b27caeab13a37940144cf0f81a9f81c65c4a3f2e5fdb9b4a4547d7"
+      },
+      "travel/question_165": {
+        "summary.json": "838ab20a372c52350c09900625bce7c913d284d9337bdc82f22593c11e95fa95",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "8b07e0252ecaac6b3b6d27c36c831852019b22e1e77072d884eea0dd3c3121f1"
+      },
+      "filesystem/question_19": {
+        "summary.json": "1624578fe5e47e7a7556ccc4dcb8ff4046635373b1be20b3de52f47415862977",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "8cfd4cc13f00bec7e0a17d2e0f3079c6f98b77ec1e8b6815c159e1219fbe2a6d"
+      },
+      "vehicle/question_69": {
+        "summary.json": "6a67239a2bbdda2e9ed0c3dd31a8c2057ce409d1cf5bbe886b4db31d43e15a89",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "eb7ae1c289fd53cd00ccd2e25dc8ffe7417518160d80d42338af7a617ff4cb6e"
+      },
+      "trading/question_119": {
+        "summary.json": "0c6807f0a3b7c12f75a645e299235614855db9fcb8a0446026618403c903a68a",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "e411b0ec9429791a32378ec9d91f780d62427f531a83b5dfecfe1b98ae5d2f11"
+      },
+      "travel/question_169": {
+        "summary.json": "b6015ca49e3c13357cda5968298f18c308c3f04614479d00b5d33bb2ff468c6e",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "0a109f74a8c69fc17a7edae61f13b3e14d3bc528a96b4796999078d27d9012df"
+      },
+      "filesystem/question_32": {
+        "summary.json": "d0738276bbf62a53b92610ea415276830cc2d4d8dec651d21a0806567b4e627a",
+        "score.json": "1cafefb018b22aebe0d516662c4fc3f6a3126553cb686da3bffba7060d48a2bb",
+        "paid_records.jsonl": "3da6f0d11114dce8eed7c4c4ee1d480e035118dbccbba5897868133e280361eb"
+      },
+      "vehicle/question_82": {
+        "summary.json": "53231f50903cddeae76b7881916d4cb7c9ad8a955e9e21836e29737f2cf6cc75",
+        "score.json": "9e7489e6085db76a01d114a52da03df8a6b0420c6aae29dec0e4d68f8254be8f",
+        "paid_records.jsonl": "fa92b934f2a0469642b915a4d3302096b1de9c8bded6d17d21aa150a043c329a"
+      },
+      "trading/question_132": {
+        "summary.json": "af48450a834c5baa496d5dcadf99abc21930a431b11247f517a70ca2f1c53ff1",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "19b7fb6c0177f2b972a30cb95de378be4ec7e8333e536fd4789ac2a31223e344"
+      },
+      "travel/question_182": {
+        "summary.json": "733fe3ea5612e37ac86c37ec72b2dc4ab8a35168637b60856ece5cfdcad2a576",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "ac4b26e0b0b46b8218d96d2455d10398525119a2c9f2960183a4947748f15f5e"
+      },
+      "filesystem/question_34": {
+        "summary.json": "c067be7f34ad5e0031c52c96f5370f877fd97e0c96cb78e65de30461e0766125",
+        "score.json": "29c6099c3fb9da8c4f9fd420dc6120eb4b1f2a21c42ddee26465716647ce6d7f",
+        "paid_records.jsonl": "dc4a1e9a8a37f2e1cda899bcb030e850976305a2716d04ee1741a95aec43796f"
+      },
+      "vehicle/question_84": {
+        "summary.json": "1e6276ebb24d5f19754af4353b66a50331014482684778974e52755abd61029c",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "151cdf56fe94bccdcfe4c0bcf85987f695ebeae71445fab198d643ec9dcfebe1"
+      },
+      "trading/question_134": {
+        "summary.json": "12188ebbc9fb68005d5002fd0e74401051d3f41715525d9019c5c55295e0d2d5",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "0b986d6ced6dcde5cb3657f0d40f5ae39faae696073d209d9367078e4673b87a"
+      },
+      "travel/question_184": {
+        "summary.json": "2533b9eb6adc23d849bfe6555c312edecbeee826aca72b570c34d52998e6f368",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "5b05bd5d29493f1f972da53292fc547d6f7c38cda6652acd5371a427b1227e25"
+      },
+      "filesystem/question_39": {
+        "summary.json": "168f29cf2628d99f37d3389f1054d3bc5c6239d28f59470571ca61d535ab0aaa",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "5e34507dcc66093f11d15c759680db2ad7c52d32f9787b3288d12ac0794d52db"
+      },
+      "vehicle/question_89": {
+        "summary.json": "b9afe4ac3d18819a268dce097db22a07466f6ccaa989d1f37d0bf0bb72a9def8",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "cdc42a0a9bfcd1947511b497a283a47a58fdb68db0c5a87593ef97504c88b7c8"
+      },
+      "trading/question_139": {
+        "summary.json": "c7e3afa8b68f2e6579277daff53536bd65418ba5bcf74f53e1bd373efdbe5e6c",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "e4ad9c3505612e8626dbd368150a05c943d8401ba3373a061f6b2a4aeef48c23"
+      },
+      "travel/question_189": {
+        "summary.json": "eebc0d4b1a5b89974affc651dc2ae5549253b932750666e2aeff0b04317cb4c3",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "20baf2f9a8f8ee0f7d8733f0145dc662e421dd67c757fa35c0af24aeb0ee244c"
+      },
+      "filesystem/question_43": {
+        "summary.json": "c138516f95f242a2158f1094c17d105f65be0a9718eef040bd23a02959004b73",
+        "score.json": "d0cabdcc434c7a37f8f09f0cca9f631f1f501c8f2e9691a2e409803cf6016a77",
+        "paid_records.jsonl": "92ee8b2908d3ebb9281e60ff2bd562e37988182bed9da7e4e65298484423bf52"
+      },
+      "vehicle/question_93": {
+        "summary.json": "5a53109bd622d4cb964801685507c511976a40b1cb37485f2699a02fb48013a6",
+        "score.json": "791e1e0b2b042767c80ac9fcc16b3ea4c7ad65a8346aaeee9a73a006dc978023",
+        "paid_records.jsonl": "929d9deeb84c682ee7724d24fcc7fb5cf6a94bde536784036c0d9f2a6ad9e7cf"
+      },
+      "trading/question_143": {
+        "summary.json": "20411c4f8704d9f161b344d92e0c4da1e9511781c5b12221eaaea7924f8e6d44",
+        "score.json": "d90bd5028d1f8d888577f0536a338e88e4bf47023c393c4cb8bfc1545921e1d6",
+        "paid_records.jsonl": "ace2ba83eede35ae90fbed7e80c1fa285f8cc17c0abd913e2c0542f2236ed4a3"
+      },
+      "travel/question_193": {
+        "summary.json": "b1747ab78483af90f646eeed009a20ba3abecf71d421cc2735eee590dca42525",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "e359dff54efdc7db3b13a941ed4fd2e67b80488b8753d6245d6c7d4aa29681dd"
+      },
+      "filesystem/question_46": {
+        "summary.json": "d710a96228a008c6b44d7fb714568e7e1adce6adf31ffe85774b654370c37e3f",
+        "score.json": "030ce2e768105cd005c4641b2ff491b71acf35fab148327fbd5e158d67a21e77",
+        "paid_records.jsonl": "1edb05e0a68e203ccea82dc9f8898f9db0ca8ef9f8bb1ba2cf8e36081794e912"
+      },
+      "vehicle/question_96": {
+        "summary.json": "302e6a53a71554e429453f56cdd7c77164c0d72497ebf41a3fce7956073ed549",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "29be0811c939f9b0ee2b7a2fa6be303f160501ef8e46de4d18a29eea69319673"
+      },
+      "trading/question_146": {
+        "summary.json": "3625630b8ea2be8caa9e6ae8980507d7ecebf2d899587df673b886fdb96a77fa",
+        "score.json": "a1f42f9cd654f2e781040291a794a74945fff4f287abfc802d66e3e197211363",
+        "paid_records.jsonl": "12d982680f53c1f9001a61ebc801a6a047167b17aaebe31df849b4619eb195dc"
+      },
+      "travel/question_196": {
+        "summary.json": "fd04533b6eb58f572dfa3c20b640921d5d61a9c373eda32ee2513bd1c22ee749",
+        "score.json": "3d57f92983eff8b8133068c2c57dceb5431a8dc8900da28e0f93fed8691ba0db",
+        "paid_records.jsonl": "7f9eb6e2131c1a595c96a75e5d27d8ddcb241e37702ef8ecd82ad2d09084b737"
+      }
+    }
+  },
+  "limitations": [
+    "Historical identity permits parallel tools; graph arms use single-tool responses.",
+    "Teacher development used historical feedback; these are exploratory comparisons.",
+    "No unedited State Graph 40-question arm was run in this batch; identity comparison is not an isolated risk-model ablation.",
+    "Evidence+risk has 39 completed matched questions; filesystem question 10 is missing.",
+    "Solver token totals exclude local risk inference and include actual usage of failed tasks.",
+    "Length-aware scheduling and chunked FP16 execution differ from the stopped single-5080 run."
+  ]
+}

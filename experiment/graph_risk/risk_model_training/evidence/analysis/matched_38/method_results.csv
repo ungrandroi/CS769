@@ -1,0 +1,191 @@
+domain,question,method,passed,solver_tokens
+filesystem,0,Identity,0,100554
+filesystem,0,Unedited graph,1,93740
+filesystem,0,Evidence Oracle,1,62356
+filesystem,8,Identity,0,53690
+filesystem,8,Unedited graph,0,62998
+filesystem,8,Evidence Oracle,0,42115
+filesystem,15,Identity,1,38305
+filesystem,15,Unedited graph,0,62788
+filesystem,15,Evidence Oracle,1,47916
+filesystem,19,Identity,1,24559
+filesystem,19,Unedited graph,0,58167
+filesystem,19,Evidence Oracle,1,31977
+filesystem,32,Identity,0,32199
+filesystem,32,Unedited graph,0,38919
+filesystem,32,Evidence Oracle,0,28336
+filesystem,34,Identity,0,38467
+filesystem,34,Unedited graph,0,87842
+filesystem,34,Evidence Oracle,1,32674
+filesystem,39,Identity,1,27686
+filesystem,39,Unedited graph,1,59430
+filesystem,39,Evidence Oracle,1,42094
+filesystem,43,Identity,0,39109
+filesystem,43,Unedited graph,0,48688
+filesystem,43,Evidence Oracle,0,38355
+filesystem,46,Identity,1,25768
+filesystem,46,Unedited graph,0,177585
+filesystem,46,Evidence Oracle,0,6090
+vehicle,50,Identity,1,4473
+vehicle,50,Unedited graph,1,7363
+vehicle,50,Evidence Oracle,1,7076
+vehicle,58,Identity,0,66533
+vehicle,58,Unedited graph,0,76433
+vehicle,58,Evidence Oracle,0,56678
+vehicle,60,Identity,0,45495
+vehicle,60,Unedited graph,0,51153
+vehicle,60,Evidence Oracle,0,35638
+vehicle,65,Identity,1,51245
+vehicle,65,Unedited graph,1,75535
+vehicle,65,Evidence Oracle,1,54237
+vehicle,69,Identity,0,46451
+vehicle,69,Unedited graph,1,93623
+vehicle,69,Evidence Oracle,1,52732
+vehicle,84,Identity,0,36271
+vehicle,84,Unedited graph,1,44636
+vehicle,84,Evidence Oracle,1,31551
+vehicle,89,Identity,1,98121
+vehicle,89,Unedited graph,1,110765
+vehicle,89,Evidence Oracle,1,40400
+vehicle,93,Identity,0,21876
+vehicle,93,Unedited graph,0,61383
+vehicle,93,Evidence Oracle,0,39061
+vehicle,96,Identity,0,18406
+vehicle,96,Unedited graph,0,23457
+vehicle,96,Evidence Oracle,1,27463
+trading,100,Identity,1,90238
+trading,100,Unedited graph,1,92524
+trading,100,Evidence Oracle,1,52902
+trading,108,Identity,1,236347
+trading,108,Unedited graph,1,294021
+trading,108,Evidence Oracle,1,88096
+trading,110,Identity,1,323691
+trading,110,Unedited graph,0,365601
+trading,110,Evidence Oracle,1,65647
+trading,115,Identity,1,136946
+trading,115,Unedited graph,1,142473
+trading,115,Evidence Oracle,1,58273
+trading,119,Identity,1,199351
+trading,119,Unedited graph,1,196570
+trading,119,Evidence Oracle,1,47851
+trading,132,Identity,1,92152
+trading,132,Unedited graph,1,114382
+trading,132,Evidence Oracle,1,32555
+trading,134,Identity,1,198093
+trading,134,Unedited graph,1,203682
+trading,134,Evidence Oracle,1,55441
+trading,139,Identity,1,18726
+trading,139,Unedited graph,1,22388
+trading,139,Evidence Oracle,1,22357
+trading,143,Identity,0,45568
+trading,143,Unedited graph,0,49916
+trading,143,Evidence Oracle,0,32324
+trading,146,Identity,1,134735
+trading,146,Unedited graph,1,168141
+trading,146,Evidence Oracle,1,46526
+travel,150,Identity,1,18963
+travel,150,Unedited graph,1,21932
+travel,150,Evidence Oracle,1,17596
+travel,158,Identity,1,27468
+travel,158,Unedited graph,1,27174
+travel,158,Evidence Oracle,1,24743
+travel,160,Identity,1,32489
+travel,160,Unedited graph,1,36513
+travel,160,Evidence Oracle,1,33702
+travel,165,Identity,1,53268
+travel,165,Unedited graph,1,65837
+travel,165,Evidence Oracle,1,53508
+travel,169,Identity,1,33097
+travel,169,Unedited graph,1,32991
+travel,169,Evidence Oracle,1,27208
+travel,182,Identity,1,11610
+travel,182,Unedited graph,1,12846
+travel,182,Evidence Oracle,1,10455
+travel,184,Identity,1,65026
+travel,184,Unedited graph,1,75498
+travel,184,Evidence Oracle,1,51172
+travel,189,Identity,1,42523
+travel,189,Unedited graph,1,60661
+travel,189,Evidence Oracle,1,39964
+travel,193,Identity,1,41217
+travel,193,Unedited graph,1,46407
+travel,193,Evidence Oracle,1,39282
+travel,196,Identity,0,62172
+travel,196,Unedited graph,0,71094
+travel,196,Evidence Oracle,0,53580
+filesystem,0,Qwen-LoRA,1,73502
+filesystem,8,Qwen-LoRA,0,45531
+filesystem,15,Qwen-LoRA,0,106402
+filesystem,19,Qwen-LoRA,1,28400
+filesystem,32,Qwen-LoRA,0,34408
+filesystem,34,Qwen-LoRA,1,33013
+filesystem,39,Qwen-LoRA,0,40129
+filesystem,43,Qwen-LoRA,0,39111
+filesystem,46,Qwen-LoRA,0,6090
+vehicle,50,Qwen-LoRA,1,7063
+vehicle,58,Qwen-LoRA,0,56140
+vehicle,60,Qwen-LoRA,0,53753
+vehicle,65,Qwen-LoRA,0,49616
+vehicle,69,Qwen-LoRA,1,51955
+vehicle,84,Qwen-LoRA,1,35657
+vehicle,89,Qwen-LoRA,1,40102
+vehicle,93,Qwen-LoRA,0,37346
+vehicle,96,Qwen-LoRA,0,70320
+trading,100,Qwen-LoRA,1,52823
+trading,108,Qwen-LoRA,1,60270
+trading,110,Qwen-LoRA,1,66253
+trading,115,Qwen-LoRA,1,58501
+trading,119,Qwen-LoRA,1,54964
+trading,132,Qwen-LoRA,1,32596
+trading,134,Qwen-LoRA,1,58192
+trading,139,Qwen-LoRA,1,22481
+trading,143,Qwen-LoRA,0,49522
+trading,146,Qwen-LoRA,1,46287
+travel,150,Qwen-LoRA,1,17483
+travel,158,Qwen-LoRA,1,19693
+travel,160,Qwen-LoRA,1,28455
+travel,165,Qwen-LoRA,1,46224
+travel,169,Qwen-LoRA,0,22691
+travel,182,Qwen-LoRA,1,10423
+travel,184,Qwen-LoRA,1,51243
+travel,189,Qwen-LoRA,0,25000
+travel,193,Qwen-LoRA,0,27968
+travel,196,Qwen-LoRA,0,51992
+filesystem,0,Two-layer,1,83468
+filesystem,8,Two-layer,0,62021
+filesystem,15,Two-layer,0,59939
+filesystem,19,Two-layer,0,36624
+filesystem,32,Two-layer,0,33382
+filesystem,34,Two-layer,1,51575
+filesystem,39,Two-layer,1,44123
+filesystem,43,Two-layer,0,29438
+filesystem,46,Two-layer,0,6090
+vehicle,50,Two-layer,1,16974
+vehicle,58,Two-layer,0,93882
+vehicle,60,Two-layer,0,51538
+vehicle,65,Two-layer,0,97961
+vehicle,69,Two-layer,1,123132
+vehicle,84,Two-layer,1,55608
+vehicle,89,Two-layer,1,69878
+vehicle,93,Two-layer,0,53912
+vehicle,96,Two-layer,1,31224
+trading,100,Two-layer,1,131353
+trading,108,Two-layer,1,158081
+trading,110,Two-layer,1,180857
+trading,115,Two-layer,1,119461
+trading,119,Two-layer,1,177501
+trading,132,Two-layer,1,157018
+trading,134,Two-layer,1,159733
+trading,139,Two-layer,1,21369
+trading,143,Two-layer,0,45779
+trading,146,Two-layer,1,101511
+travel,150,Two-layer,1,18775
+travel,158,Two-layer,1,28556
+travel,160,Two-layer,1,37663
+travel,165,Two-layer,1,95309
+travel,169,Two-layer,1,30043
+travel,182,Two-layer,1,11439
+travel,184,Two-layer,1,59662
+travel,189,Two-layer,0,29969
+travel,193,Two-layer,1,41911
+travel,196,Two-layer,0,61310

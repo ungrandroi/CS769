@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Evidence and State on the same 38 questions
+
+Compare solver tokens and pass rates against Identity, or replay 201 edit-score thresholds offline. [Evidence and State on the same 38 questions](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/README.md)
+
 ## Evidence Oracle and Risk Model
 
 The [four-domain Evidence study](doc/experiment/evidence_risk.md) reports one model trained on 40 families and evaluated on 19 matched GPT‑4.1 tests. It includes the exact cohorts, experimental protocol and comparison with Identity and Evidence Oracle.

@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Evidence 和 State 的 38 道同题对比
+
+比较两种模型相对 Identity 的 solver token 用量和通过率，并查看 201 个编辑分数门槛下的图压缩率。 [Evidence 和 State 的 38 道同题对比](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/README.zh-CN.md)
+
 本分支加入 v3 state oracle、当前状态 checkpoint，以及 Qwen2.5-1.5B＋rank-8 LoRA risk model；从[研究导航](doc/README.zh-CN.md)进入环境、代码和结果。
 
 ## 四领域 Evidence Oracle 与 Risk Model 实验
