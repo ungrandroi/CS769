@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "domain": 0,
+      "number": 36,
+      "request": 5,
+      "decisions": 2,
+      "candidates": 3,
+      "model_inputs_exact": true,
+      "executor_exact": true,
+      "current_turn_exact": true
+    },
+    {
+      "domain": 1,
+      "number": 55,
+      "request": 3,
+      "decisions": 2,
+      "candidates": 3,
+      "model_inputs_exact": true,
+      "executor_exact": true,
+      "current_turn_exact": true
+    },
+    {
+      "domain": 2,
+      "number": 141,
+      "request": 3,
+      "decisions": 2,
+      "candidates": 5,
+      "model_inputs_exact": true,
+      "executor_exact": true,
+      "current_turn_exact": true
+    },
+    {
+      "domain": 3,
+      "number": 183,
+      "request": 5,
+      "decisions": 2,
+      "candidates": 5,
+      "model_inputs_exact": true,
+      "executor_exact": true,
+      "current_turn_exact": true
+    }
+  ],
+  "solver_api_calls": 0
+}

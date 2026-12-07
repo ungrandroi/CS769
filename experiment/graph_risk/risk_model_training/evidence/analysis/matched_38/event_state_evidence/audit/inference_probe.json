@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "parity": {
+    "max_difference": 0.0,
+    "same_argmax": true
+  },
+  "rows": [
+    {
+      "index": 3137,
+      "candidates": 20,
+      "max_tokens": 101750,
+      "seconds": 40.4703842859999,
+      "peak_gib": 5.564813613891602
+    },
+    {
+      "index": 2172,
+      "candidates": 1444,
+      "max_tokens": 17146,
+      "seconds": 33.22426727399943,
+      "peak_gib": 3.870546817779541
+    }
+  ],
+  "checkpoint_sha256": "dc232bcfd974ce9f09eb6fd19835f8c365826d85ad5608900fb06f708369860f",
+  "solver_api_calls": 0
+}

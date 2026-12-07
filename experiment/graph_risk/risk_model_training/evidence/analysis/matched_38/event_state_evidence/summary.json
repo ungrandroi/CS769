@@ -1,0 +1,359 @@
+{
+  "questions": 38,
+  "excluded": [
+    10,
+    82
+  ],
+  "results": [
+    {
+      "domain": "All",
+      "model": "Identity",
+      "questions": 38,
+      "passed": 25,
+      "pass_rate": 0.6578947368421053,
+      "solver_tokens": 2632888,
+      "token_fraction_of_identity": 1.0,
+      "solver_token_saving_fraction": 0.0
+    },
+    {
+      "domain": "All",
+      "model": "Evidence Oracle",
+      "questions": 38,
+      "passed": 29,
+      "pass_rate": 0.7631578947368421,
+      "solver_tokens": 1529931,
+      "token_fraction_of_identity": 0.5810847252142894,
+      "solver_token_saving_fraction": 0.41891527478571056
+    },
+    {
+      "domain": "All",
+      "model": "Evidence",
+      "questions": 38,
+      "passed": 22,
+      "pass_rate": 0.5789473684210527,
+      "solver_tokens": 1611599,
+      "token_fraction_of_identity": 0.6121031354163186,
+      "solver_token_saving_fraction": 0.38789686458368144
+    },
+    {
+      "domain": "All",
+      "model": "State Oracle",
+      "questions": 38,
+      "passed": 30,
+      "pass_rate": 0.7894736842105263,
+      "solver_tokens": 1743242,
+      "token_fraction_of_identity": 0.662102603680825,
+      "solver_token_saving_fraction": 0.33789739631917504
+    },
+    {
+      "domain": "All",
+      "model": "State",
+      "questions": 38,
+      "passed": 27,
+      "pass_rate": 0.7105263157894737,
+      "solver_tokens": 1753420,
+      "token_fraction_of_identity": 0.6659683207185417,
+      "solver_token_saving_fraction": 0.33403167928145827
+    },
+    {
+      "domain": "All",
+      "model": "Event Oracle",
+      "questions": 38,
+      "passed": 28,
+      "pass_rate": 0.7368421052631579,
+      "solver_tokens": 1736376,
+      "token_fraction_of_identity": 0.6594948208962933,
+      "solver_token_saving_fraction": 0.3405051791037067
+    },
+    {
+      "domain": "All",
+      "model": "Event",
+      "questions": 38,
+      "passed": 25,
+      "pass_rate": 0.6578947368421053,
+      "solver_tokens": 1707940,
+      "token_fraction_of_identity": 0.6486945134012537,
+      "solver_token_saving_fraction": 0.3513054865987463
+    },
+    {
+      "domain": "filesystem",
+      "model": "Identity",
+      "questions": 9,
+      "passed": 4,
+      "pass_rate": 0.4444444444444444,
+      "solver_tokens": 380337,
+      "token_fraction_of_identity": 1.0,
+      "solver_token_saving_fraction": 0.0
+    },
+    {
+      "domain": "filesystem",
+      "model": "Evidence Oracle",
+      "questions": 9,
+      "passed": 5,
+      "pass_rate": 0.5555555555555556,
+      "solver_tokens": 331913,
+      "token_fraction_of_identity": 0.8726813326076611,
+      "solver_token_saving_fraction": 0.12731866739233888
+    },
+    {
+      "domain": "filesystem",
+      "model": "Evidence",
+      "questions": 9,
+      "passed": 3,
+      "pass_rate": 0.3333333333333333,
+      "solver_tokens": 406586,
+      "token_fraction_of_identity": 1.0690151102837746,
+      "solver_token_saving_fraction": -0.0690151102837746
+    },
+    {
+      "domain": "filesystem",
+      "model": "State Oracle",
+      "questions": 9,
+      "passed": 5,
+      "pass_rate": 0.5555555555555556,
+      "solver_tokens": 427926,
+      "token_fraction_of_identity": 1.1251232459634481,
+      "solver_token_saving_fraction": -0.12512324596344815
+    },
+    {
+      "domain": "filesystem",
+      "model": "State",
+      "questions": 9,
+      "passed": 4,
+      "pass_rate": 0.4444444444444444,
+      "solver_tokens": 445030,
+      "token_fraction_of_identity": 1.1700938904182343,
+      "solver_token_saving_fraction": -0.1700938904182343
+    },
+    {
+      "domain": "filesystem",
+      "model": "Event Oracle",
+      "questions": 9,
+      "passed": 4,
+      "pass_rate": 0.4444444444444444,
+      "solver_tokens": 374676,
+      "token_fraction_of_identity": 0.9851158314862871,
+      "solver_token_saving_fraction": 0.014884168513712881
+    },
+    {
+      "domain": "filesystem",
+      "model": "Event",
+      "questions": 9,
+      "passed": 3,
+      "pass_rate": 0.3333333333333333,
+      "solver_tokens": 359317,
+      "token_fraction_of_identity": 0.9447332234307996,
+      "solver_token_saving_fraction": 0.055266776569200426
+    },
+    {
+      "domain": "vehicle",
+      "model": "Identity",
+      "questions": 9,
+      "passed": 3,
+      "pass_rate": 0.3333333333333333,
+      "solver_tokens": 388871,
+      "token_fraction_of_identity": 1.0,
+      "solver_token_saving_fraction": 0.0
+    },
+    {
+      "domain": "vehicle",
+      "model": "Evidence Oracle",
+      "questions": 9,
+      "passed": 6,
+      "pass_rate": 0.6666666666666666,
+      "solver_tokens": 344836,
+      "token_fraction_of_identity": 0.8867619339061026,
+      "solver_token_saving_fraction": 0.11323806609389742
+    },
+    {
+      "domain": "vehicle",
+      "model": "Evidence",
+      "questions": 9,
+      "passed": 4,
+      "pass_rate": 0.4444444444444444,
+      "solver_tokens": 401952,
+      "token_fraction_of_identity": 1.0336384045094646,
+      "solver_token_saving_fraction": -0.03363840450946465
+    },
+    {
+      "domain": "vehicle",
+      "model": "State Oracle",
+      "questions": 9,
+      "passed": 8,
+      "pass_rate": 0.8888888888888888,
+      "solver_tokens": 387958,
+      "token_fraction_of_identity": 0.9976521777144606,
+      "solver_token_saving_fraction": 0.002347822285539425
+    },
+    {
+      "domain": "vehicle",
+      "model": "State",
+      "questions": 9,
+      "passed": 7,
+      "pass_rate": 0.7777777777777778,
+      "solver_tokens": 382068,
+      "token_fraction_of_identity": 0.9825057666938394,
+      "solver_token_saving_fraction": 0.017494233306160623
+    },
+    {
+      "domain": "vehicle",
+      "model": "Event Oracle",
+      "questions": 9,
+      "passed": 6,
+      "pass_rate": 0.6666666666666666,
+      "solver_tokens": 391867,
+      "token_fraction_of_identity": 1.0077043544003024,
+      "solver_token_saving_fraction": -0.007704354400302371
+    },
+    {
+      "domain": "vehicle",
+      "model": "Event",
+      "questions": 9,
+      "passed": 5,
+      "pass_rate": 0.5555555555555556,
+      "solver_tokens": 393662,
+      "token_fraction_of_identity": 1.0123202810186411,
+      "solver_token_saving_fraction": -0.012320281018641133
+    },
+    {
+      "domain": "trading",
+      "model": "Identity",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 1475847,
+      "token_fraction_of_identity": 1.0,
+      "solver_token_saving_fraction": 0.0
+    },
+    {
+      "domain": "trading",
+      "model": "Evidence Oracle",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 501972,
+      "token_fraction_of_identity": 0.34012468772169474,
+      "solver_token_saving_fraction": 0.6598753122783052
+    },
+    {
+      "domain": "trading",
+      "model": "Evidence",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 501889,
+      "token_fraction_of_identity": 0.34006844882972287,
+      "solver_token_saving_fraction": 0.6599315511702771
+    },
+    {
+      "domain": "trading",
+      "model": "State Oracle",
+      "questions": 10,
+      "passed": 8,
+      "pass_rate": 0.8,
+      "solver_tokens": 614380,
+      "token_fraction_of_identity": 0.4162897644539034,
+      "solver_token_saving_fraction": 0.5837102355460966
+    },
+    {
+      "domain": "trading",
+      "model": "State",
+      "questions": 10,
+      "passed": 8,
+      "pass_rate": 0.8,
+      "solver_tokens": 617451,
+      "token_fraction_of_identity": 0.4183706034568624,
+      "solver_token_saving_fraction": 0.5816293965431376
+    },
+    {
+      "domain": "trading",
+      "model": "Event Oracle",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 636599,
+      "token_fraction_of_identity": 0.4313448480770703,
+      "solver_token_saving_fraction": 0.5686551519229297
+    },
+    {
+      "domain": "trading",
+      "model": "Event",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 625483,
+      "token_fraction_of_identity": 0.4238129020149108,
+      "solver_token_saving_fraction": 0.5761870979850892
+    },
+    {
+      "domain": "travel",
+      "model": "Identity",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 387833,
+      "token_fraction_of_identity": 1.0,
+      "solver_token_saving_fraction": 0.0
+    },
+    {
+      "domain": "travel",
+      "model": "Evidence Oracle",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 351210,
+      "token_fraction_of_identity": 0.9055701809799579,
+      "solver_token_saving_fraction": 0.0944298190200421
+    },
+    {
+      "domain": "travel",
+      "model": "Evidence",
+      "questions": 10,
+      "passed": 6,
+      "pass_rate": 0.6,
+      "solver_tokens": 301172,
+      "token_fraction_of_identity": 0.7765507318871783,
+      "solver_token_saving_fraction": 0.22344926811282173
+    },
+    {
+      "domain": "travel",
+      "model": "State Oracle",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 312978,
+      "token_fraction_of_identity": 0.8069916690946877,
+      "solver_token_saving_fraction": 0.19300833090531233
+    },
+    {
+      "domain": "travel",
+      "model": "State",
+      "questions": 10,
+      "passed": 8,
+      "pass_rate": 0.8,
+      "solver_tokens": 308871,
+      "token_fraction_of_identity": 0.7964020596493852,
+      "solver_token_saving_fraction": 0.20359794035061485
+    },
+    {
+      "domain": "travel",
+      "model": "Event Oracle",
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "solver_tokens": 333234,
+      "token_fraction_of_identity": 0.8592203345254272,
+      "solver_token_saving_fraction": 0.14077966547457277
+    },
+    {
+      "domain": "travel",
+      "model": "Event",
+      "questions": 10,
+      "passed": 8,
+      "pass_rate": 0.8,
+      "solver_tokens": 329478,
+      "token_fraction_of_identity": 0.8495357537909358,
+      "solver_token_saving_fraction": 0.15046424620906418
+    }
+  ]
+}

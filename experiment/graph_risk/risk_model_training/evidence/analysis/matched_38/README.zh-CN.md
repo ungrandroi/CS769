@@ -21,3 +21,7 @@ python scripts/state_evidence_figures.py
 ```
 
 [Evidence](../../../../../../vendor/toolcallmemory) 和 [State](../../../../../../vendor/state-toolcallmemory) 分别固定到对应的实验代码版本。State 代码里的训练和测试入口是 `scripts/state_eight_gpu.py` 和 `scripts/state_eight_gpu_test.py`。
+
+## 加入 Event 的对比
+
+[三种图同题对比](event_state_evidence/README.zh-CN.md)在同样 38 道题上加入固定的 Event oracle 与 Event + risk model，并列出三种图的 oracle/risk 结果。上方原有两模型图和门槛扫描仍保留原始测量含义。

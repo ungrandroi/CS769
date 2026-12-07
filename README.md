@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Event risk model: matched 38 and full 40 tests
+
+The new Event run passes **25/40** tests with **1,807,962 solver tokens** (35.76% fewer than historical Identity, with the same pass count). On the same 38 completed questions used by this branch, it passes **25/38** with **1,707,940 tokens**. See the [Event results](doc/experiment/event_joint_results.md) and [three-graph comparison](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/event_state_evidence/README.md).
+
 ## Evidence and State on the same 38 questions
 
 Compare solver tokens and pass rates against Identity, or replay 201 edit-score thresholds offline. [Evidence and State on the same 38 questions](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/README.md)

@@ -1,0 +1,267 @@
+question,domain,model,passed,tokens
+0,filesystem,Identity,0,100554
+0,filesystem,Evidence Oracle,1,62356
+0,filesystem,Evidence,1,73502
+0,filesystem,State Oracle,1,70078
+0,filesystem,State,1,66686
+0,filesystem,Event Oracle,1,74477
+0,filesystem,Event,0,46817
+8,filesystem,Identity,0,53690
+8,filesystem,Evidence Oracle,0,42115
+8,filesystem,Evidence,0,45531
+8,filesystem,State Oracle,0,64219
+8,filesystem,State,0,57627
+8,filesystem,Event Oracle,0,60888
+8,filesystem,Event,0,46608
+15,filesystem,Identity,1,38305
+15,filesystem,Evidence Oracle,1,47916
+15,filesystem,Evidence,0,106402
+15,filesystem,State Oracle,1,47355
+15,filesystem,State,1,47593
+15,filesystem,Event Oracle,0,46748
+15,filesystem,Event,0,52406
+19,filesystem,Identity,1,24559
+19,filesystem,Evidence Oracle,1,31977
+19,filesystem,Evidence,1,28400
+19,filesystem,State Oracle,1,29263
+19,filesystem,State,1,42884
+19,filesystem,Event Oracle,1,38968
+19,filesystem,Event,1,39502
+32,filesystem,Identity,0,32199
+32,filesystem,Evidence Oracle,0,28336
+32,filesystem,Evidence,0,34408
+32,filesystem,State Oracle,0,30739
+32,filesystem,State,0,42071
+32,filesystem,Event Oracle,0,37776
+32,filesystem,Event,0,41380
+34,filesystem,Identity,0,38467
+34,filesystem,Evidence Oracle,1,32674
+34,filesystem,Evidence,1,33013
+34,filesystem,State Oracle,1,33686
+34,filesystem,State,0,38552
+34,filesystem,Event Oracle,1,34758
+34,filesystem,Event,1,40357
+39,filesystem,Identity,1,27686
+39,filesystem,Evidence Oracle,1,42094
+39,filesystem,Evidence,0,40129
+39,filesystem,State Oracle,1,39247
+39,filesystem,State,1,39285
+39,filesystem,Event Oracle,1,41685
+39,filesystem,Event,1,41891
+43,filesystem,Identity,0,39109
+43,filesystem,Evidence Oracle,0,38355
+43,filesystem,Evidence,0,39111
+43,filesystem,State Oracle,0,40095
+43,filesystem,State,0,37634
+43,filesystem,Event Oracle,0,29822
+43,filesystem,Event,0,29813
+46,filesystem,Identity,1,25768
+46,filesystem,Evidence Oracle,0,6090
+46,filesystem,Evidence,0,6090
+46,filesystem,State Oracle,0,73244
+46,filesystem,State,0,72698
+46,filesystem,Event Oracle,0,9554
+46,filesystem,Event,0,20543
+50,vehicle,Identity,1,4473
+50,vehicle,Evidence Oracle,1,7076
+50,vehicle,Evidence,1,7063
+50,vehicle,State Oracle,1,6627
+50,vehicle,State,1,6629
+50,vehicle,Event Oracle,1,6755
+50,vehicle,Event,1,6756
+58,vehicle,Identity,0,66533
+58,vehicle,Evidence Oracle,0,56678
+58,vehicle,Evidence,0,56140
+58,vehicle,State Oracle,1,55227
+58,vehicle,State,0,51674
+58,vehicle,Event Oracle,0,41434
+58,vehicle,Event,0,41914
+60,vehicle,Identity,0,45495
+60,vehicle,Evidence Oracle,0,35638
+60,vehicle,Evidence,0,53753
+60,vehicle,State Oracle,1,75887
+60,vehicle,State,1,53367
+60,vehicle,Event Oracle,0,38016
+60,vehicle,Event,0,38663
+65,vehicle,Identity,1,51245
+65,vehicle,Evidence Oracle,1,54237
+65,vehicle,Evidence,0,49616
+65,vehicle,State Oracle,1,56730
+65,vehicle,State,1,56401
+65,vehicle,Event Oracle,1,82044
+65,vehicle,Event,0,82623
+69,vehicle,Identity,0,46451
+69,vehicle,Evidence Oracle,1,52732
+69,vehicle,Evidence,1,51955
+69,vehicle,State Oracle,1,53868
+69,vehicle,State,1,54198
+69,vehicle,Event Oracle,1,61045
+69,vehicle,Event,1,61680
+84,vehicle,Identity,0,36271
+84,vehicle,Evidence Oracle,1,31551
+84,vehicle,Evidence,1,35657
+84,vehicle,State Oracle,1,32601
+84,vehicle,State,1,44230
+84,vehicle,Event Oracle,1,41616
+84,vehicle,Event,1,47259
+89,vehicle,Identity,1,98121
+89,vehicle,Evidence Oracle,1,40400
+89,vehicle,Evidence,1,40102
+89,vehicle,State Oracle,1,42395
+89,vehicle,State,1,47979
+89,vehicle,Event Oracle,1,48107
+89,vehicle,Event,1,48737
+93,vehicle,Identity,0,21876
+93,vehicle,Evidence Oracle,0,39061
+93,vehicle,Evidence,0,37346
+93,vehicle,State Oracle,0,38774
+93,vehicle,State,0,41728
+93,vehicle,Event Oracle,0,44211
+93,vehicle,Event,0,37507
+96,vehicle,Identity,0,18406
+96,vehicle,Evidence Oracle,1,27463
+96,vehicle,Evidence,0,70320
+96,vehicle,State Oracle,1,25849
+96,vehicle,State,1,25862
+96,vehicle,Event Oracle,1,28639
+96,vehicle,Event,1,28523
+100,trading,Identity,1,90238
+100,trading,Evidence Oracle,1,52902
+100,trading,Evidence,1,52823
+100,trading,State Oracle,1,73972
+100,trading,State,1,72212
+100,trading,Event Oracle,1,72798
+100,trading,Event,1,73068
+108,trading,Identity,1,236347
+108,trading,Evidence Oracle,1,88096
+108,trading,Evidence,1,60270
+108,trading,State Oracle,1,86551
+108,trading,State,1,90563
+108,trading,Event Oracle,1,75143
+108,trading,Event,1,79083
+110,trading,Identity,1,323691
+110,trading,Evidence Oracle,1,65647
+110,trading,Evidence,1,66253
+110,trading,State Oracle,0,83123
+110,trading,State,0,83199
+110,trading,Event Oracle,1,86606
+110,trading,Event,1,93981
+115,trading,Identity,1,136946
+115,trading,Evidence Oracle,1,58273
+115,trading,Evidence,1,58501
+115,trading,State Oracle,1,77296
+115,trading,State,1,77477
+115,trading,Event Oracle,1,79846
+115,trading,Event,1,80238
+119,trading,Identity,1,199351
+119,trading,Evidence Oracle,1,47851
+119,trading,Evidence,1,54964
+119,trading,State Oracle,1,46612
+119,trading,State,1,47568
+119,trading,Event Oracle,1,48516
+119,trading,Event,1,48415
+132,trading,Identity,1,92152
+132,trading,Evidence Oracle,1,32555
+132,trading,Evidence,1,32596
+132,trading,State Oracle,1,56706
+132,trading,State,1,51903
+132,trading,Event Oracle,1,76691
+132,trading,Event,1,53052
+134,trading,Identity,1,198093
+134,trading,Evidence Oracle,1,55441
+134,trading,Evidence,1,58192
+134,trading,State Oracle,1,73744
+134,trading,State,1,73915
+134,trading,Event Oracle,1,75639
+134,trading,Event,1,75824
+139,trading,Identity,1,18726
+139,trading,Evidence Oracle,1,22357
+139,trading,Evidence,1,22481
+139,trading,State Oracle,1,20764
+139,trading,State,1,20751
+139,trading,Event Oracle,1,21168
+139,trading,Event,1,21143
+143,trading,Identity,0,45568
+143,trading,Evidence Oracle,0,32324
+143,trading,Evidence,0,49522
+143,trading,State Oracle,0,30864
+143,trading,State,0,30968
+143,trading,Event Oracle,0,33281
+143,trading,Event,0,33530
+146,trading,Identity,1,134735
+146,trading,Evidence Oracle,1,46526
+146,trading,Evidence,1,46287
+146,trading,State Oracle,1,64748
+146,trading,State,1,68895
+146,trading,Event Oracle,1,66911
+146,trading,Event,1,67149
+150,travel,Identity,1,18963
+150,travel,Evidence Oracle,1,17596
+150,travel,Evidence,1,17483
+150,travel,State Oracle,1,16302
+150,travel,State,1,16529
+150,travel,Event Oracle,1,16986
+150,travel,Event,1,17330
+158,travel,Identity,1,27468
+158,travel,Evidence Oracle,1,24743
+158,travel,Evidence,1,19693
+158,travel,State Oracle,1,23173
+158,travel,State,1,23258
+158,travel,Event Oracle,1,24898
+158,travel,Event,1,24723
+160,travel,Identity,1,32489
+160,travel,Evidence Oracle,1,33702
+160,travel,Evidence,1,28455
+160,travel,State Oracle,1,27954
+160,travel,State,0,24961
+160,travel,Event Oracle,1,24048
+160,travel,Event,0,26211
+165,travel,Identity,1,53268
+165,travel,Evidence Oracle,1,53508
+165,travel,Evidence,1,46224
+165,travel,State Oracle,1,45673
+165,travel,State,1,45612
+165,travel,Event Oracle,1,48402
+165,travel,Event,1,48870
+169,travel,Identity,1,33097
+169,travel,Evidence Oracle,1,27208
+169,travel,Evidence,0,22691
+169,travel,State Oracle,1,28573
+169,travel,State,1,28690
+169,travel,Event Oracle,1,29364
+169,travel,Event,1,29327
+182,travel,Identity,1,11610
+182,travel,Evidence Oracle,1,10455
+182,travel,Evidence,1,10423
+182,travel,State Oracle,1,9768
+182,travel,State,1,11335
+182,travel,Event Oracle,1,10262
+182,travel,Event,1,10260
+184,travel,Identity,1,65026
+184,travel,Evidence Oracle,1,51172
+184,travel,Evidence,1,51243
+184,travel,State Oracle,1,42495
+184,travel,State,1,43256
+184,travel,Event Oracle,1,45706
+184,travel,Event,1,46393
+189,travel,Identity,1,42523
+189,travel,Evidence Oracle,1,39964
+189,travel,Evidence,0,25000
+189,travel,State Oracle,1,41671
+189,travel,State,1,31695
+189,travel,Event Oracle,1,43426
+189,travel,Event,1,43567
+193,travel,Identity,1,41217
+193,travel,Evidence Oracle,1,39282
+193,travel,Evidence,0,27968
+193,travel,State Oracle,1,32303
+193,travel,State,1,32302
+193,travel,Event Oracle,1,34390
+193,travel,Event,1,34336
+196,travel,Identity,0,62172
+196,travel,Evidence Oracle,0,53580
+196,travel,Evidence,0,51992
+196,travel,State Oracle,0,45066
+196,travel,State,0,51233
+196,travel,Event Oracle,0,55752
+196,travel,Event,0,48461

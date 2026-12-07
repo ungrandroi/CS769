@@ -21,3 +21,7 @@ python scripts/state_evidence_figures.py
 ```
 
 The experiment implementations are pinned in [Evidence](../../../../../../vendor/toolcallmemory) and [State](../../../../../../vendor/state-toolcallmemory). The State training and evaluation entry points are `scripts/state_eight_gpu.py` and `scripts/state_eight_gpu_test.py` inside the State checkout.
+
+## Add Event to the comparison
+
+The [three-graph comparison](event_state_evidence/README.md) adds the frozen Event oracle and Event + risk model on exactly the same 38 questions, with all three oracle/risk pairs tabulated. The original two-model plots and threshold sweeps above remain their original measurements.

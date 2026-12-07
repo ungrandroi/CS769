@@ -1,0 +1,1560 @@
+{
+  "schema": "event_joint_result_summary_v1",
+  "date": "2026-12-07",
+  "training": {
+    "optimizer_steps": 593,
+    "decisions_done": 4744,
+    "candidates_done": 118696,
+    "seconds": 13062.396262318,
+    "checkpoint_selection": "fixed_final_epoch",
+    "validation_used": false,
+    "test_outcomes_used": false,
+    "solver_api_calls": 0
+  },
+  "model": {
+    "name": "Qwen2.5-1.5B",
+    "lora_rank": 8,
+    "trainable_parameters": 1091072,
+    "epochs": 1,
+    "global_decisions_per_update": 8,
+    "learning_rate": 0.0001,
+    "loss": "per_decision_balanced_binary_cross_entropy",
+    "seed": 20261202,
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+  },
+  "protocol": {
+    "families": 200,
+    "train": 120,
+    "validation": 40,
+    "test": 40,
+    "solver": "gpt-4.1",
+    "temperature": 0,
+    "seed": 42,
+    "parallel_tool_calls": false,
+    "candidate_selection": "exhaustive_argmax_predicted_reward",
+    "max_input_tokens": 131072,
+    "truncation": false,
+    "source_context": "visible history, current request and public tool/source context only",
+    "oracle_access_in_learned_selection": false
+  },
+  "checkpoint_sha256": "dc232bcfd974ce9f09eb6fd19835f8c365826d85ad5608900fb06f708369860f",
+  "test": {
+    "questions": 40,
+    "passed": 25,
+    "pass_rate": 0.625,
+    "actual_total_tokens": 1807962,
+    "actual_mean_tokens": 45199.05
+  },
+  "domains": {
+    "filesystem": {
+      "questions": 10,
+      "passed": 3,
+      "pass_rate": 0.3,
+      "actual_total_tokens": 415895,
+      "actual_mean_tokens": 41589.5
+    },
+    "vehicle": {
+      "questions": 10,
+      "passed": 5,
+      "pass_rate": 0.5,
+      "actual_total_tokens": 437106,
+      "actual_mean_tokens": 43710.6
+    },
+    "trading": {
+      "questions": 10,
+      "passed": 9,
+      "pass_rate": 0.9,
+      "actual_total_tokens": 625483,
+      "actual_mean_tokens": 62548.3
+    },
+    "travel": {
+      "questions": 10,
+      "passed": 8,
+      "pass_rate": 0.8,
+      "actual_total_tokens": 329478,
+      "actual_mean_tokens": 32947.8
+    }
+  },
+  "matched_38": {
+    "questions": 38,
+    "passed": 25,
+    "pass_rate": 0.6578947368421053,
+    "solver_tokens": 1707940
+  },
+  "test_question_numbers": [
+    0,
+    8,
+    10,
+    15,
+    19,
+    32,
+    34,
+    39,
+    43,
+    46,
+    50,
+    58,
+    60,
+    65,
+    69,
+    82,
+    84,
+    89,
+    93,
+    96,
+    100,
+    108,
+    110,
+    115,
+    119,
+    132,
+    134,
+    139,
+    143,
+    146,
+    150,
+    158,
+    160,
+    165,
+    169,
+    182,
+    184,
+    189,
+    193,
+    196
+  ],
+  "matched_question_numbers": [
+    0,
+    8,
+    15,
+    19,
+    32,
+    34,
+    39,
+    43,
+    46,
+    50,
+    58,
+    60,
+    65,
+    69,
+    84,
+    89,
+    93,
+    96,
+    100,
+    108,
+    110,
+    115,
+    119,
+    132,
+    134,
+    139,
+    143,
+    146,
+    150,
+    158,
+    160,
+    165,
+    169,
+    182,
+    184,
+    189,
+    193,
+    196
+  ],
+  "excluded_from_matched": [
+    10,
+    82
+  ],
+  "costs": {
+    "test_actual_usd": 2.253492,
+    "test_api_requests": 403,
+    "test_unknown_requests": 0,
+    "risk_input_tokens": 220487671,
+    "risk_candidate_scores": 24553,
+    "risk_seconds_sum": 1767.5559066829192,
+    "note": "Risk local seconds sum across workers; distinct from wall time and solver tokens"
+  },
+  "result_audit": {
+    "passed": true,
+    "questions": 40,
+    "solver_requests": 403,
+    "candidate_scores": 24553,
+    "record_delivered_exact": true,
+    "official_score_and_summary_exact": true,
+    "exhaustive_argmax_and_current_turn_flags_checked": true,
+    "token_sums_previously_checked": true
+  },
+  "learner_adapter_precheck": {
+    "passed": true,
+    "cases": [
+      {
+        "domain": 0,
+        "number": 36,
+        "request": 5,
+        "decisions": 2,
+        "candidates": 3,
+        "model_inputs_exact": true,
+        "executor_exact": true,
+        "current_turn_exact": true
+      },
+      {
+        "domain": 1,
+        "number": 55,
+        "request": 3,
+        "decisions": 2,
+        "candidates": 3,
+        "model_inputs_exact": true,
+        "executor_exact": true,
+        "current_turn_exact": true
+      },
+      {
+        "domain": 2,
+        "number": 141,
+        "request": 3,
+        "decisions": 2,
+        "candidates": 5,
+        "model_inputs_exact": true,
+        "executor_exact": true,
+        "current_turn_exact": true
+      },
+      {
+        "domain": 3,
+        "number": 183,
+        "request": 5,
+        "decisions": 2,
+        "candidates": 5,
+        "model_inputs_exact": true,
+        "executor_exact": true,
+        "current_turn_exact": true
+      }
+    ],
+    "solver_api_calls": 0
+  },
+  "gpu_inference_precheck": {
+    "passed": true,
+    "parity": {
+      "max_difference": 0.0,
+      "same_argmax": true
+    },
+    "rows": [
+      {
+        "index": 3137,
+        "candidates": 20,
+        "max_tokens": 101750,
+        "seconds": 40.4703842859999,
+        "peak_gib": 5.564813613891602
+      },
+      {
+        "index": 2172,
+        "candidates": 1444,
+        "max_tokens": 17146,
+        "seconds": 33.22426727399943,
+        "peak_gib": 3.870546817779541
+      }
+    ],
+    "checkpoint_sha256": "dc232bcfd974ce9f09eb6fd19835f8c365826d85ad5608900fb06f708369860f",
+    "solver_api_calls": 0
+  },
+  "questions": [
+    {
+      "number": 0,
+      "domain": "filesystem",
+      "identity": {
+        "number": 0,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 100554
+      },
+      "event_oracle": {
+        "number": 0,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 74477,
+        "requests": 16,
+        "tool_calls": 12,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 0,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 46817,
+        "requests": 11,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 1122116,
+        "reward_model_candidate_scores": 169,
+        "reward_model_seconds": 20.714848196992534
+      }
+    },
+    {
+      "number": 8,
+      "domain": "filesystem",
+      "identity": {
+        "number": 8,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 53690
+      },
+      "event_oracle": {
+        "number": 8,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 60888,
+        "requests": 10,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 8,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 46608,
+        "requests": 10,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 2227397,
+        "reward_model_candidate_scores": 269,
+        "reward_model_seconds": 36.40285565299564
+      }
+    },
+    {
+      "number": 10,
+      "domain": "filesystem",
+      "identity": {
+        "number": 10,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 84543
+      },
+      "event_oracle": {
+        "number": 10,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 58892,
+        "requests": 17,
+        "tool_calls": 12,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 10,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 56578,
+        "requests": 17,
+        "tool_calls": 12,
+        "reward_model_input_tokens": 4007573,
+        "reward_model_candidate_scores": 374,
+        "reward_model_seconds": 51.57488143399678
+      }
+    },
+    {
+      "number": 15,
+      "domain": "filesystem",
+      "identity": {
+        "number": 15,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 38305
+      },
+      "event_oracle": {
+        "number": 15,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 46748,
+        "requests": 11,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 15,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 52406,
+        "requests": 12,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 1747941,
+        "reward_model_candidate_scores": 248,
+        "reward_model_seconds": 28.878530843012413
+      }
+    },
+    {
+      "number": 19,
+      "domain": "filesystem",
+      "identity": {
+        "number": 19,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 24559
+      },
+      "event_oracle": {
+        "number": 19,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 38968,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 19,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 39502,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 1031102,
+        "reward_model_candidate_scores": 125,
+        "reward_model_seconds": 18.414192202999402
+      }
+    },
+    {
+      "number": 32,
+      "domain": "filesystem",
+      "identity": {
+        "number": 32,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 32199
+      },
+      "event_oracle": {
+        "number": 32,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 37776,
+        "requests": 8,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 32,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 41380,
+        "requests": 8,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 393259,
+        "reward_model_candidate_scores": 54,
+        "reward_model_seconds": 12.044962679006858
+      }
+    },
+    {
+      "number": 34,
+      "domain": "filesystem",
+      "identity": {
+        "number": 34,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38467
+      },
+      "event_oracle": {
+        "number": 34,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 34758,
+        "requests": 8,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 34,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 40357,
+        "requests": 9,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 268246,
+        "reward_model_candidate_scores": 48,
+        "reward_model_seconds": 10.82564909299981
+      }
+    },
+    {
+      "number": 39,
+      "domain": "filesystem",
+      "identity": {
+        "number": 39,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 27686
+      },
+      "event_oracle": {
+        "number": 39,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41685,
+        "requests": 14,
+        "tool_calls": 10,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 39,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41891,
+        "requests": 14,
+        "tool_calls": 10,
+        "reward_model_input_tokens": 1323435,
+        "reward_model_candidate_scores": 174,
+        "reward_model_seconds": 23.372083477010165
+      }
+    },
+    {
+      "number": 43,
+      "domain": "filesystem",
+      "identity": {
+        "number": 43,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 39109
+      },
+      "event_oracle": {
+        "number": 43,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 29822,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 43,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 29813,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 750374,
+        "reward_model_candidate_scores": 134,
+        "reward_model_seconds": 15.656156257988187
+      }
+    },
+    {
+      "number": 46,
+      "domain": "filesystem",
+      "identity": {
+        "number": 46,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 25768
+      },
+      "event_oracle": {
+        "number": 46,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 9554,
+        "requests": 3,
+        "tool_calls": 2,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 46,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 20543,
+        "requests": 6,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 87770,
+        "reward_model_candidate_scores": 18,
+        "reward_model_seconds": 5.963942610989761
+      }
+    },
+    {
+      "number": 50,
+      "domain": "vehicle",
+      "identity": {
+        "number": 50,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 4473
+      },
+      "event_oracle": {
+        "number": 50,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 6755,
+        "requests": 3,
+        "tool_calls": 2,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 50,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 6756,
+        "requests": 3,
+        "tool_calls": 2,
+        "reward_model_input_tokens": 24495,
+        "reward_model_candidate_scores": 9,
+        "reward_model_seconds": 1.5751438459992642
+      }
+    },
+    {
+      "number": 58,
+      "domain": "vehicle",
+      "identity": {
+        "number": 58,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 66533
+      },
+      "event_oracle": {
+        "number": 58,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 41434,
+        "requests": 10,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 58,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 41914,
+        "requests": 10,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 1543514,
+        "reward_model_candidate_scores": 264,
+        "reward_model_seconds": 22.191163582996523
+      }
+    },
+    {
+      "number": 60,
+      "domain": "vehicle",
+      "identity": {
+        "number": 60,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45495
+      },
+      "event_oracle": {
+        "number": 60,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38016,
+        "requests": 10,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 60,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 38663,
+        "requests": 10,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 11783974,
+        "reward_model_candidate_scores": 1899,
+        "reward_model_seconds": 59.39610359200378
+      }
+    },
+    {
+      "number": 65,
+      "domain": "vehicle",
+      "identity": {
+        "number": 65,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 51245
+      },
+      "event_oracle": {
+        "number": 65,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 82044,
+        "requests": 15,
+        "tool_calls": 13,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 65,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 82623,
+        "requests": 15,
+        "tool_calls": 13,
+        "reward_model_input_tokens": 52803908,
+        "reward_model_candidate_scores": 4779,
+        "reward_model_seconds": 196.99008259898983
+      }
+    },
+    {
+      "number": 69,
+      "domain": "vehicle",
+      "identity": {
+        "number": 69,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 46451
+      },
+      "event_oracle": {
+        "number": 69,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 61045,
+        "requests": 13,
+        "tool_calls": 11,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 69,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 61680,
+        "requests": 13,
+        "tool_calls": 11,
+        "reward_model_input_tokens": 1702651,
+        "reward_model_candidate_scores": 254,
+        "reward_model_seconds": 24.729006731999107
+      }
+    },
+    {
+      "number": 82,
+      "domain": "vehicle",
+      "identity": {
+        "number": 82,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 97008
+      },
+      "event_oracle": {
+        "number": 82,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 51095,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 82,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 43444,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 17507409,
+        "reward_model_candidate_scores": 1531,
+        "reward_model_seconds": 77.7518123369664
+      }
+    },
+    {
+      "number": 84,
+      "domain": "vehicle",
+      "identity": {
+        "number": 84,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 36271
+      },
+      "event_oracle": {
+        "number": 84,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41616,
+        "requests": 11,
+        "tool_calls": 9,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 84,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 47259,
+        "requests": 11,
+        "tool_calls": 9,
+        "reward_model_input_tokens": 588859,
+        "reward_model_candidate_scores": 84,
+        "reward_model_seconds": 12.450597489005304
+      }
+    },
+    {
+      "number": 89,
+      "domain": "vehicle",
+      "identity": {
+        "number": 89,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 98121
+      },
+      "event_oracle": {
+        "number": 89,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48107,
+        "requests": 15,
+        "tool_calls": 11,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 89,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48737,
+        "requests": 15,
+        "tool_calls": 11,
+        "reward_model_input_tokens": 40235916,
+        "reward_model_candidate_scores": 4351,
+        "reward_model_seconds": 171.90512895998836
+      }
+    },
+    {
+      "number": 93,
+      "domain": "vehicle",
+      "identity": {
+        "number": 93,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 21876
+      },
+      "event_oracle": {
+        "number": 93,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 44211,
+        "requests": 13,
+        "tool_calls": 10,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 93,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 37507,
+        "requests": 12,
+        "tool_calls": 9,
+        "reward_model_input_tokens": 24447829,
+        "reward_model_candidate_scores": 3590,
+        "reward_model_seconds": 105.04044655401594
+      }
+    },
+    {
+      "number": 96,
+      "domain": "vehicle",
+      "identity": {
+        "number": 96,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 18406
+      },
+      "event_oracle": {
+        "number": 96,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28639,
+        "requests": 9,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 96,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 28523,
+        "requests": 9,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 316775,
+        "reward_model_candidate_scores": 67,
+        "reward_model_seconds": 7.116750563014648
+      }
+    },
+    {
+      "number": 100,
+      "domain": "trading",
+      "identity": {
+        "number": 100,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 90238
+      },
+      "event_oracle": {
+        "number": 100,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 72798,
+        "requests": 7,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 100,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 73068,
+        "requests": 7,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 2557888,
+        "reward_model_candidate_scores": 68,
+        "reward_model_seconds": 74.23029408500224
+      }
+    },
+    {
+      "number": 108,
+      "domain": "trading",
+      "identity": {
+        "number": 108,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 236347
+      },
+      "event_oracle": {
+        "number": 108,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 75143,
+        "requests": 11,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 108,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 79083,
+        "requests": 11,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 7233251,
+        "reward_model_candidate_scores": 513,
+        "reward_model_seconds": 108.01056748400151
+      }
+    },
+    {
+      "number": 110,
+      "domain": "trading",
+      "identity": {
+        "number": 110,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 323691
+      },
+      "event_oracle": {
+        "number": 110,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 86606,
+        "requests": 14,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 110,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 93981,
+        "requests": 14,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 12558229,
+        "reward_model_candidate_scores": 1002,
+        "reward_model_seconds": 143.3361523019812
+      }
+    },
+    {
+      "number": 115,
+      "domain": "trading",
+      "identity": {
+        "number": 115,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 136946
+      },
+      "event_oracle": {
+        "number": 115,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 79846,
+        "requests": 9,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 115,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 80238,
+        "requests": 9,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 8274533,
+        "reward_model_candidate_scores": 217,
+        "reward_model_seconds": 182.70978757699777
+      }
+    },
+    {
+      "number": 119,
+      "domain": "trading",
+      "identity": {
+        "number": 119,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 199351
+      },
+      "event_oracle": {
+        "number": 119,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48516,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 119,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48415,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 3747663,
+        "reward_model_candidate_scores": 211,
+        "reward_model_seconds": 58.503016918024514
+      }
+    },
+    {
+      "number": 132,
+      "domain": "trading",
+      "identity": {
+        "number": 132,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 92152
+      },
+      "event_oracle": {
+        "number": 132,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 76691,
+        "requests": 7,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 132,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 53052,
+        "requests": 6,
+        "tool_calls": 4,
+        "reward_model_input_tokens": 1166964,
+        "reward_model_candidate_scores": 63,
+        "reward_model_seconds": 22.667577082993375
+      }
+    },
+    {
+      "number": 134,
+      "domain": "trading",
+      "identity": {
+        "number": 134,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 198093
+      },
+      "event_oracle": {
+        "number": 134,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 75639,
+        "requests": 10,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 134,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 75824,
+        "requests": 10,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 4031063,
+        "reward_model_candidate_scores": 265,
+        "reward_model_seconds": 51.75821790095506
+      }
+    },
+    {
+      "number": 139,
+      "domain": "trading",
+      "identity": {
+        "number": 139,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 18726
+      },
+      "event_oracle": {
+        "number": 139,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 21168,
+        "requests": 5,
+        "tool_calls": 3,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 139,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 21143,
+        "requests": 5,
+        "tool_calls": 3,
+        "reward_model_input_tokens": 84825,
+        "reward_model_candidate_scores": 30,
+        "reward_model_seconds": 2.0335369540043757
+      }
+    },
+    {
+      "number": 143,
+      "domain": "trading",
+      "identity": {
+        "number": 143,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 45568
+      },
+      "event_oracle": {
+        "number": 143,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 33281,
+        "requests": 12,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 143,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 33530,
+        "requests": 12,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 1138453,
+        "reward_model_candidate_scores": 418,
+        "reward_model_seconds": 13.564867991000938
+      }
+    },
+    {
+      "number": 146,
+      "domain": "trading",
+      "identity": {
+        "number": 146,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 134735
+      },
+      "event_oracle": {
+        "number": 146,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 66911,
+        "requests": 11,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 146,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 67149,
+        "requests": 11,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 4652373,
+        "reward_model_candidate_scores": 305,
+        "reward_model_seconds": 95.16868507000618
+      }
+    },
+    {
+      "number": 150,
+      "domain": "travel",
+      "identity": {
+        "number": 150,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 18963
+      },
+      "event_oracle": {
+        "number": 150,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 16986,
+        "requests": 7,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 150,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 17330,
+        "requests": 7,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 108034,
+        "reward_model_candidate_scores": 51,
+        "reward_model_seconds": 1.9738519430029555
+      }
+    },
+    {
+      "number": 158,
+      "domain": "travel",
+      "identity": {
+        "number": 158,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 27468
+      },
+      "event_oracle": {
+        "number": 158,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 24898,
+        "requests": 8,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 158,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 24723,
+        "requests": 8,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 367641,
+        "reward_model_candidate_scores": 109,
+        "reward_model_seconds": 5.771065852997708
+      }
+    },
+    {
+      "number": 160,
+      "domain": "travel",
+      "identity": {
+        "number": 160,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 32489
+      },
+      "event_oracle": {
+        "number": 160,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 24048,
+        "requests": 7,
+        "tool_calls": 4,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 160,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 26211,
+        "requests": 7,
+        "tool_calls": 4,
+        "reward_model_input_tokens": 300607,
+        "reward_model_candidate_scores": 100,
+        "reward_model_seconds": 4.365230079001776
+      }
+    },
+    {
+      "number": 165,
+      "domain": "travel",
+      "identity": {
+        "number": 165,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 53268
+      },
+      "event_oracle": {
+        "number": 165,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48402,
+        "requests": 13,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 165,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 48870,
+        "requests": 13,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 2001796,
+        "reward_model_candidate_scores": 498,
+        "reward_model_seconds": 19.628794625008595
+      }
+    },
+    {
+      "number": 169,
+      "domain": "travel",
+      "identity": {
+        "number": 169,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 33097
+      },
+      "event_oracle": {
+        "number": 169,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 29364,
+        "requests": 8,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 169,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 29327,
+        "requests": 8,
+        "tool_calls": 6,
+        "reward_model_input_tokens": 381104,
+        "reward_model_candidate_scores": 109,
+        "reward_model_seconds": 3.9855582009986392
+      }
+    },
+    {
+      "number": 182,
+      "domain": "travel",
+      "identity": {
+        "number": 182,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 11610
+      },
+      "event_oracle": {
+        "number": 182,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 10262,
+        "requests": 4,
+        "tool_calls": 2,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 182,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 10260,
+        "requests": 4,
+        "tool_calls": 2,
+        "reward_model_input_tokens": 30512,
+        "reward_model_candidate_scores": 18,
+        "reward_model_seconds": 0.831998551999277
+      }
+    },
+    {
+      "number": 184,
+      "domain": "travel",
+      "identity": {
+        "number": 184,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 65026
+      },
+      "event_oracle": {
+        "number": 184,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 45706,
+        "requests": 13,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 184,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 46393,
+        "requests": 13,
+        "tool_calls": 7,
+        "reward_model_input_tokens": 2670085,
+        "reward_model_candidate_scores": 706,
+        "reward_model_seconds": 26.140117888979148
+      }
+    },
+    {
+      "number": 189,
+      "domain": "travel",
+      "identity": {
+        "number": 189,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 42523
+      },
+      "event_oracle": {
+        "number": 189,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 43426,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 189,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 43567,
+        "requests": 11,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 1733854,
+        "reward_model_candidate_scores": 480,
+        "reward_model_seconds": 15.876171794010588
+      }
+    },
+    {
+      "number": 193,
+      "domain": "travel",
+      "identity": {
+        "number": 193,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 41217
+      },
+      "event_oracle": {
+        "number": 193,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 34390,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 193,
+        "status": "complete",
+        "passed": true,
+        "total_tokens": 34336,
+        "requests": 9,
+        "tool_calls": 5,
+        "reward_model_input_tokens": 923529,
+        "reward_model_candidate_scores": 277,
+        "reward_model_seconds": 9.79396097899371
+      }
+    },
+    {
+      "number": 196,
+      "domain": "travel",
+      "identity": {
+        "number": 196,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 62172
+      },
+      "event_oracle": {
+        "number": 196,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 55752,
+        "requests": 14,
+        "tool_calls": 9,
+        "reward_model_input_tokens": 0,
+        "reward_model_candidate_scores": 0,
+        "reward_model_seconds": 0.0
+      },
+      "event_graph_risk": {
+        "number": 196,
+        "status": "complete",
+        "passed": false,
+        "total_tokens": 48461,
+        "requests": 13,
+        "tool_calls": 8,
+        "reward_model_input_tokens": 2610724,
+        "reward_model_candidate_scores": 672,
+        "reward_model_seconds": 24.212114699988888
+      }
+    }
+  ],
+  "validation": {
+    "status": "not_included_in_this_frozen_test_publication",
+    "used_for_checkpoint_selection": false
+  },
+  "limitations": [
+    "Historical Identity permits parallel tools; new graph solver runs use single-tool calls.",
+    "Test families were previously used during teacher development; this is an exploratory comparison.",
+    "No Event threshold sweep or intervention at alternative gates is reported.",
+    "Local risk inference time and input tokens are separate from solver token totals."
+  ],
+  "provenance": {
+    "training_complete_sha256": "e055502ae5b7f302db10c7aa0d16be02aacd3bdbd9798402b6bdfbda8dc5791e",
+    "test_complete_sha256": "9115ed90a765762b9da3f03b4620e36e2acf9480c863e21ff2eb6e61bea6d48e",
+    "test_result_audit_sha256": "e76a3f523138c23ece1df16c3ec9eaeb9dff7777a5bef314f87e84945c1291eb",
+    "baseline_branch_commit": "5059146379e91ea48612b3d18d3e418a0ce94b77",
+    "checkpoint_weights_in_repository": false,
+    "full_solver_trajectories_in_repository": false
+  }
+}

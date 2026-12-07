@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Event risk model：38 道同题与完整 40 题
+
+新增 Event 模型测试为 **25/40、1,807,962 solver token**，相对历史 Identity 少 **35.76%**，通过数持平；沿用本分支的 38 道同题口径为 **25/38、1,707,940 token**。见 [Event 结果](doc/experiment/event_joint_results.zh-CN.md)与[三种图同题对比](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/event_state_evidence/README.zh-CN.md)。
+
 ## Evidence 和 State 的 38 道同题对比
 
 比较两种模型相对 Identity 的 solver token 用量和通过率，并查看 201 个编辑分数门槛下的图压缩率。 [Evidence 和 State 的 38 道同题对比](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/README.zh-CN.md)
