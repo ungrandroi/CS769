@@ -1,0 +1,16 @@
+{
+  "trajectories": 32,
+  "trajectories_with_split_batches": 18,
+  "source_requests": 344,
+  "source_multi_call_responses": 31,
+  "derived_records": 381,
+  "actual_tool_calls": 244,
+  "new_api_calls": 0,
+  "checks": [
+    "all response items preserved once in original order",
+    "all observations preserved and paired by call_id",
+    "at most one tool call per derived record",
+    "source boundary remapped without changing remaining calls",
+    "source files unchanged"
+  ]
+}

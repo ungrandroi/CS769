@@ -1,0 +1,21 @@
+{
+  "published_snapshot_date": "2026-12-07",
+  "selection_date": "2026-12-02",
+  "base_commit": "c50de4d70a004e7a4684d7a4d9817730ea132875",
+  "selected_trajectories": 336,
+  "excluded_historical_representatives": 9,
+  "all_selected_compaction_markers_verified": 336,
+  "manifest_files_verified": {
+    "trading": 92,
+    "travel_single_call": 34
+  },
+  "frozen_export_bytes_preserved": true,
+  "shared_source_indexes_match_main": true,
+  "generator_hashes_verified": true,
+  "boundary_and_split_tests_passed": 8,
+  "new_api_calls": 0,
+  "trading_source_release": "jiato-trading-data-20261201",
+  "later_corrected_release_incorporated": false,
+  "source_archives_distribution": "existing GitHub Release assets; linked with exact hashes",
+  "appworld_distribution": "unchanged encrypted bundle; plaintext excluded"
+}

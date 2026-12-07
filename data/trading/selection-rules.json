@@ -1,0 +1,18 @@
+{
+  "version": "trading-prefix-filter-v2",
+  "eligibility": {
+    "history_tokens_gt": 1200,
+    "actual_calls_min": 5,
+    "compaction_prefix_tokens_gt": 1000
+  },
+  "ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "repeat ascending"
+  ],
+  "compaction": "penultimate actual call request; if prefix <=1000 use last actual call request; if still <=1000 exclude",
+  "quota": null,
+  "official_success_required": false,
+  "repeat_order": "numeric ascending 1,2,3; original success-first reference_order is not used",
+  "parallel_batches": "retain real complete batch; no synthetic request or interior boundary"
+}

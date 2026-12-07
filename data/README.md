@@ -1,5 +1,11 @@
 # Selected long-history trajectories
 
+Start with the [combined selected inventory](current-selection/README.md): **336**
+representatives across filesystem, travel, vehicle, trading and AppWorld, under
+the revised compaction-prefix rule. The 125-record cohort below is the original
+historical publication. [Selection protocol](../docs/trajectory-selection.md).
+
+
 This cohort contains 15 BFCL and 10 AppWorld trajectories for each of five models, totaling 125. The [index](index.csv) gives the selected repeat, full tool-history length, actual call count, official score, termination, and compaction boundary. The [selection protocol](../docs/trajectory-selection.md) defines the thresholds and naming rules.
 
 The [verification receipt](verification.json) records the checks on all 125 exported files. The cohort uses 117 penultimate-call boundaries and 8 last-call fallbacks. Four fallback boundaries have at most 1,000 tool-history tokens. Six selected AppWorld trajectories stopped at the decision budget. These records satisfy the agreed eligibility rules and retain their termination labels.
@@ -35,3 +41,15 @@ states, original/corrected API data, earlier graph artifacts and checksums are
 retained. The pinned common tokenizer reproduces all 32 travel measurements.
 Original multi-call collection and complete request batches are preserved;
 there are no new model API calls or changes to the existing cohort/splits.
+
+## Trading selection and derived views
+
+The [Trading export](trading/SELECTED.md) adds 86 representatives from the
+2026-12-01 sanitized source release, including complete request/response records,
+compaction annotations and all-three-repeat measurements. This is a frozen
+historical selection; the contributor's later corrected release is linked there
+and is not silently substituted.
+
+[Mechanically split travel views](travel_single_call/README.md) retain all 32
+original travel records as a separate derived format. They are not fresh
+single-tool model runs and do not add entries to the combined inventory.

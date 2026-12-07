@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "candidate_runs": 600,
+  "eligible_repeats": 248,
+  "selected": 86,
+  "models": {
+    "claude": 17,
+    "gemini": 18,
+    "gpt51": 17,
+    "muse": 17,
+    "qwen": 17
+  },
+  "conditions": {
+    "long_context": 85,
+    "base": 1
+  },
+  "travel_counter_calibration": 32,
+  "all_requests_causal_prefix_verified": true,
+  "all_final_histories_match_actual_requests_and_responses": true,
+  "all_call_observation_pairs_verified": true,
+  "new_api_calls": 0
+}
