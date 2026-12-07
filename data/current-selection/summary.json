@@ -1,12 +1,14 @@
 {
-  "version": "selected-cohort-prefix-filter-v2",
-  "date": "2026-12-02",
+  "version": "selected-cohort-prefix-filter-v3",
+  "date": "2026-12-07",
   "rule": "Reject a trajectory if tool history at its saved last-call fallback boundary is <= 1000 tokens.",
-  "scope": "Filter existing filesystem/AppWorld/travel/vehicle representatives without reselection; trading representatives selected from three repeats under the new prefix rule. No quota backfill.",
+  "scope": "Filesystem/AppWorld/travel/vehicle retain original representative filtering. Each Trading source version selects from three repeats independently. Eligible corrected Trading takes precedence for an overlapping model/task/condition; historical-only eligible entries remain. No quota backfill.",
   "boundary": "Use original real request boundaries, including intact multi-call batches; no synthetic interior boundaries.",
-  "input_trajectories": 345,
-  "kept": 336,
+  "input_trajectories": 362,
+  "kept": 353,
   "excluded": 9,
+  "source_representatives": 429,
+  "superseded": 67,
   "by_model": {
     "gemini": {
       "appworld": 10,
@@ -24,7 +26,8 @@
     "haiku55": {
       "appworld": 10,
       "filesystem": 14,
-      "travel": 16
+      "travel": 16,
+      "trading": 17
     },
     "muse": {
       "appworld": 10,
@@ -48,7 +51,7 @@
     "filesystem": 71,
     "travel": 31,
     "vehicle": 98,
-    "trading": 86
+    "trading": 103
   },
   "derived_copies_counted": false,
   "execution_protocol_filter_applied": false,
@@ -68,6 +71,10 @@
     {
       "file": "data/trading/index.csv",
       "sha256": "b75257ce83f421a74e356bc773ae81a1160c2ccd53a4a0721e50c5b6cb602da3"
+    },
+    {
+      "file": "data/trading_corrected_v2/index.csv",
+      "sha256": "006520771b084a24d910dceb991194c71a42a8ec3b328a0c12997227421ec683"
     }
   ],
   "new_api_calls": 0

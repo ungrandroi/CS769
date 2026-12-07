@@ -1,0 +1,10 @@
+dataset,domain,model,task,repeat,history_tokens,actual_tool_calls,cp_history_tokens,cp_request_index,remaining_actual_calls,file,reason
+BFCL,filesystem,gemini,multi_turn_long_context_13,2,1660,6,979,6,1,data/BFCL/multi_turn/gemini/BFCL_13_long_context_gemini.json,last_call_prefix_le_1000
+BFCL,filesystem,gpt51,multi_turn_long_context_43,2,1610,7,952,9,1,data/BFCL/multi_turn/gpt51/BFCL_43_long_context_gpt51.json,last_call_prefix_le_1000
+BFCL,filesystem,haiku55,multi_turn_long_context_43,3,1671,7,954,9,1,data/BFCL/multi_turn/haiku55/BFCL_43_long_context_haiku55.json,last_call_prefix_le_1000
+BFCL,filesystem,qwen,multi_turn_long_context_7,3,1643,6,973,7,1,data/BFCL/multi_turn/qwen/BFCL_7_long_context_qwen.json,last_call_prefix_le_1000
+BFCL,travel,haiku55,multi_turn_base_187,2,1600,8,988,9,1,data/travel/BFCL/multi_turn/haiku55/BFCL_187_base_haiku55.json,last_call_prefix_le_1000
+BFCL,vehicle,gpt51,multi_turn_long_context_74,2,6282,10,487,8,3,data/vehicle/BFCL/multi_turn/gpt51/BFCL_74_long_context_gpt51.json,last_call_prefix_le_1000
+BFCL,vehicle,qwen,multi_turn_long_context_74,2,6353,11,558,9,3,data/vehicle/BFCL/multi_turn/qwen/BFCL_74_long_context_qwen.json,last_call_prefix_le_1000
+BFCL,vehicle,gemini,multi_turn_long_context_96,2,4301,7,376,5,1,data/vehicle/BFCL/multi_turn/gemini/BFCL_96_long_context_gemini.json,last_call_prefix_le_1000
+BFCL,vehicle,claude,multi_turn_long_context_74,1,6490,13,695,11,3,data/vehicle/BFCL/multi_turn/claude/BFCL_74_long_context_claude.json,last_call_prefix_le_1000

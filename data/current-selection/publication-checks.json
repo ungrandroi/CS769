@@ -1,21 +1,19 @@
 {
-  "published_snapshot_date": "2026-12-07",
-  "selection_date": "2026-12-02",
-  "base_commit": "c50de4d70a004e7a4684d7a4d9817730ea132875",
-  "selected_trajectories": 336,
-  "excluded_historical_representatives": 9,
-  "all_selected_compaction_markers_verified": 336,
-  "manifest_files_verified": {
-    "trading": 92,
-    "travel_single_call": 34
-  },
-  "frozen_export_bytes_preserved": true,
-  "shared_source_indexes_match_main": true,
-  "generator_hashes_verified": true,
-  "boundary_and_split_tests_passed": 8,
+  "publication_date": "2026-12-07",
+  "base_commit": "507d3a7b14db9b3f9f369a7d634d7f36130d49fb",
+  "selected_trajectories": 353,
+  "previous_selected": 336,
+  "corrected_selected": 84,
+  "replaced_model_task_conditions": 67,
+  "new_model_task_conditions": 17,
+  "old_only_trading_representatives_retained": 19,
+  "same_saved_response_sequence_overlaps": 42,
+  "different_selected_execution_overlaps": 25,
+  "corrected_source_release": "jiato-trading-corrected-v2-20261203",
+  "prior_336_snapshot_preserved": true,
+  "all_original_trajectory_bytes_preserved": true,
+  "corrected_independent_audit": "data/trading_corrected_v2/local-audit.json",
   "new_api_calls": 0,
-  "trading_source_release": "jiato-trading-data-20261201",
-  "later_corrected_release_incorporated": false,
-  "source_archives_distribution": "existing GitHub Release assets; linked with exact hashes",
-  "appworld_distribution": "unchanged encrypted bundle; plaintext excluded"
+  "source_archives_distribution": "verified existing Release assets; restoration instructions included",
+  "appworld_distribution": "unchanged encrypted bundle"
 }

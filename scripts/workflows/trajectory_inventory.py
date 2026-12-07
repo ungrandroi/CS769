@@ -8,11 +8,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
+def merge_representative(selected, key, row):
+    """Corrected eligible Trading replaces the old same-model/task representative."""
+    old = selected.get(key)
+    if old is not None:
+        if not (old['file'].startswith('data/trading/') and
+                row['file'].startswith('data/trading_corrected_v2/')):
+            raise ValueError(f'Unexpected duplicate selected trajectory: {key}')
+    selected[key] = row
+    return old
+
+
 def main():
-    kept, excluded, inputs = [], [], []
+    selected, excluded, inputs, superseded = {}, [], [], []
     seen = set()
+    source_representatives = 0
     for folder, domain in [('data', None), ('data/travel', 'travel'), ('data/vehicle', 'vehicle'),
-                           ('data/trading', 'trading')]:
+                           ('data/trading', 'trading'), ('data/trading_corrected_v2', 'trading')]:
         index = ROOT / folder / 'index.csv'
         inputs.append({'file': str(index.relative_to(ROOT)),
                        'sha256': hashlib.sha256(index.read_bytes()).hexdigest()})
@@ -22,9 +34,8 @@ def main():
                 model = original.get('model_key', original['model'])
                 task = original.get('task', original.get('task_id'))
                 key = (dataset.lower(), model, task)
-                if key in seen:
-                    raise ValueError(f'Duplicate selected trajectory: {key}')
                 seen.add(key)
+                source_representatives += 1
                 cp = int(original.get('cp_history_tokens', original.get('prefix_tool_history_tokens')))
                 fallback = (original.get('compaction_rule') == 'last_call_fallback'
                             or original.get('moved_to_last_call_request') == 'True')
@@ -40,7 +51,16 @@ def main():
                            remaining_actual_calls=int(original['remaining_actual_calls']), file=file,
                            reason='eligible' if cp > 1000 else 'last_call_prefix_le_1000')
                 assert row['history_tokens'] > 1200 and row['actual_tool_calls'] >= 5
-                (kept if cp > 1000 else excluded).append(row)
+                if cp > 1000:
+                    old = merge_representative(selected, key, row)
+                    if old:
+                        superseded.append(dict(dataset=dataset, domain=domain, model=model, task=task,
+                                               old_file=old['file'], current_file=row['file'],
+                                               old_repeat=old['repeat'], current_repeat=row['repeat'],
+                                               reason='eligible_corrected_source_version_preferred'))
+                else:
+                    excluded.append(row)
+    kept = list(selected.values())
     out = ROOT / 'data/current-selection'
     out.mkdir(parents=True, exist_ok=True)
     for name, rows in [('index.csv', kept), ('excluded.csv', excluded)]:
@@ -48,14 +68,21 @@ def main():
             writer = csv.DictWriter(stream, fieldnames=list(kept[0]), lineterminator='\n')
             writer.writeheader()
             writer.writerows(rows)
+    with (out / 'superseded.csv').open('w', newline='') as stream:
+        writer = csv.DictWriter(stream, fieldnames=['dataset','domain','model','task','old_file',
+                                                  'current_file','old_repeat','current_repeat','reason'],
+                                lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(superseded)
     models = defaultdict(Counter)
     for row in kept:
         models[row['model']][row['domain']] += 1
-    summary = dict(version='selected-cohort-prefix-filter-v2', date='2026-12-02',
+    summary = dict(version='selected-cohort-prefix-filter-v3', date='2026-12-07',
                    rule='Reject a trajectory if tool history at its saved last-call fallback boundary is <= 1000 tokens.',
-                   scope='Filter existing filesystem/AppWorld/travel/vehicle representatives without reselection; trading representatives selected from three repeats under the new prefix rule. No quota backfill.',
+                   scope='Filesystem/AppWorld/travel/vehicle retain original representative filtering. Each Trading source version selects from three repeats independently. Eligible corrected Trading takes precedence for an overlapping model/task/condition; historical-only eligible entries remain. No quota backfill.',
                    boundary='Use original real request boundaries, including intact multi-call batches; no synthetic interior boundaries.',
                    input_trajectories=len(seen), kept=len(kept), excluded=len(excluded),
+                   source_representatives=source_representatives, superseded=len(superseded),
                    by_model=dict(models), by_domain=dict(Counter(r['domain'] for r in kept)),
                    derived_copies_counted=False, execution_protocol_filter_applied=False,
                    source_indexes=inputs, new_api_calls=0)

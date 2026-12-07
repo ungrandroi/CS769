@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "candidate_runs": 600,
+  "family_model_groups": 200,
+  "eligible_repeats": 236,
+  "selected": 84,
+  "models": {
+    "gemini": 17,
+    "gpt51": 16,
+    "haiku55": 17,
+    "muse": 17,
+    "qwen": 17
+  },
+  "conditions": {
+    "long_context": 84
+  },
+  "source_origins": {
+    "compatible_historical_reuse": 367,
+    "corrected_rerun": 233
+  },
+  "official_successes_all_runs": 411,
+  "requests_verified": 6465,
+  "rejected_responses": 80,
+  "travel_counter_calibration": 32,
+  "all_causal_prefixes_and_final_histories_verified": true,
+  "all_actual_calls_single_tool": true,
+  "new_api_calls": 0
+}

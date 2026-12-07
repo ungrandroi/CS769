@@ -1,0 +1,19 @@
+{
+  "version": "corrected-trading-team-prefix-filter-v1",
+  "eligibility": {
+    "history_tokens_gt": 1200,
+    "actual_calls_min": 5,
+    "compaction_prefix_tokens_gt": 1000
+  },
+  "ranking": [
+    "tool_history_tokens descending",
+    "actual_tool_calls descending",
+    "repeat ascending"
+  ],
+  "compaction": "before penultimate actual call; if prefix <=1000 fallback before last actual call; reject if still <=1000",
+  "rejected_proposals_count_as_executed": false,
+  "rejection_feedback_retained_in_history": true,
+  "official_success_required": false,
+  "quota": null,
+  "source_rule_difference": "Do not use source 75-record quota or its stricter prefix >1200 selection."
+}

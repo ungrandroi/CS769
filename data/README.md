@@ -1,6 +1,6 @@
 # Selected long-history trajectories
 
-Start with the [combined selected inventory](current-selection/README.md): **336**
+Start with the [combined selected inventory](current-selection/README.md): **353**
 representatives across filesystem, travel, vehicle, trading and AppWorld, under
 the revised compaction-prefix rule. The 125-record cohort below is the original
 historical publication. [Selection protocol](../docs/trajectory-selection.md).
@@ -48,7 +48,7 @@ The [Trading export](trading/SELECTED.md) adds 86 representatives from the
 2026-12-01 sanitized source release, including complete request/response records,
 compaction annotations and all-three-repeat measurements. This is a frozen
 historical selection; the contributor's later corrected release is linked there
-and is not silently substituted.
+and is now separately selected in [corrected-v2](trading_corrected_v2/README.md). The combined index prefers eligible corrected representatives for overlapping model/task/conditions; all old files remain preserved.
 
 [Mechanically split travel views](travel_single_call/README.md) retain all 32
 original travel records as a separate derived format. They are not fresh

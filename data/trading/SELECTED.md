@@ -20,7 +20,7 @@ this document describes the new selection and export.
 
 Published on 2026-12-07 as the frozen selection prepared on 2026-12-02.
 The [later corrected collection](https://github.com/ungrandroi/CS769/tree/jiato/trajectory-data/data/trading/final_corrected_20261203)
-is a separate source version and has not been substituted or reselected here.
+is a separate source version, now independently selected in [corrected-v2](../trading_corrected_v2/README.md). These 86 historical files remain unchanged; use the combined index for active version selection.
 The original source archives remain available through [RESTORE.md](RESTORE.md).
 
 ## Selection
