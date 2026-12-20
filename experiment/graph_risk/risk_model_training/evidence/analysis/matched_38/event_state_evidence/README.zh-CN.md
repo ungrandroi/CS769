@@ -2,6 +2,8 @@
 
 # Event、State 与 Evidence 的同一批 38 题
 
+**新版结果**　[优化版 Evidence](../../../../../../../doc/experiment/evidence_joint_results.zh-CN.md) 在同一批 38 题上通过 26 题，使用 1,540,570 个 solver token。下方图表保留原版 Evidence 的 22/38 结果。
+
 Event 沿用已有 Evidence/State 分析的同一批 38 个题号，所有方法统一排除 10、82；Identity 是共同 token 基线。题目集合同时包含完成且通过、完成但失败的题。
 
 | Method | Passed | Pass rate | Solver tokens | Saved vs. Identity |

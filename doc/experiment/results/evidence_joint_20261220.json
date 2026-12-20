@@ -1,0 +1,1006 @@
+{
+  "schema": "evidence_joint_result_summary_v1",
+  "date": "2026-12-20",
+  "policy": "evidence_reduced_finish_v1",
+  "checkpoint_sha256": "444ccddd414b0f8ec9bf4681df05f346c50ce68fc965d4ad8b0f59c1f2838863",
+  "training": {
+    "optimizer_steps": 738,
+    "decisions_done": 5898,
+    "candidates_done": 52975,
+    "seconds": 11069.474104475928,
+    "checkpoint_selection": "fixed_final_epoch",
+    "validation_used": false,
+    "test_outcomes_used": false,
+    "solver_api_calls": 0
+  },
+  "model": {
+    "name": "Qwen2.5-1.5B",
+    "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "max_length": 131072,
+    "lora_rank": 8,
+    "lora_dropout": 0.05,
+    "learning_rate": 0.0001,
+    "epochs": 1,
+    "gradient_accumulation": 8,
+    "seed": 20261202,
+    "loss": "per_decision_balanced_binary_cross_entropy"
+  },
+  "protocol": {
+    "train": 120,
+    "validation": 40,
+    "test": 40,
+    "solver": "GPT-4.1",
+    "seed": 42,
+    "temperature": 0,
+    "parallel_tool_calls": false,
+    "evaluation_scope": "Exploratory. Teacher development used validation and test families."
+  },
+  "result_audit": {
+    "passed": true,
+    "solver_tokens": 3383438,
+    "api_requests": 855,
+    "unknown": 0,
+    "actual_usd": 4.884484,
+    "splits": {
+      "test": {
+        "candidates": 14902,
+        "requests": 415,
+        "model_tokens": 59704500
+      },
+      "validation": {
+        "candidates": 22055,
+        "requests": 440,
+        "model_tokens": 94261800
+      }
+    },
+    "checkpoint": "444ccddd414b0f8ec9bf4681df05f346c50ce68fc965d4ad8b0f59c1f2838863"
+  },
+  "preparation": {
+    "original_decisions": 11239,
+    "original_candidates": 436522,
+    "decisions": 5898,
+    "candidates": 52975,
+    "families": 120,
+    "data_sha256": "6a41427a70f59bfd33e4afdd4f1a78220ad76a042cf89f1dbe15ae3ff41b45c1",
+    "identical_historical_requests": 872
+  },
+  "test": {
+    "questions": 40,
+    "passed": 26,
+    "solver_tokens": 1660512,
+    "by_domain": {
+      "filesystem": {
+        "questions": 10,
+        "passed": 4,
+        "solver_tokens": 423483
+      },
+      "vehicle": {
+        "questions": 10,
+        "passed": 6,
+        "solver_tokens": 412355
+      },
+      "trading": {
+        "questions": 10,
+        "passed": 9,
+        "solver_tokens": 495472
+      },
+      "travel": {
+        "questions": 10,
+        "passed": 7,
+        "solver_tokens": 329202
+      }
+    },
+    "identity": {
+      "questions": 40,
+      "passed": 25,
+      "solver_tokens": 2814439
+    },
+    "evidence_oracle": {
+      "questions": 40,
+      "passed": 29,
+      "solver_tokens": 1650666
+    },
+    "outcomes": [
+      {
+        "question": 0,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 66798,
+        "requests": 14,
+        "candidate_scores": 417,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 62356
+      },
+      {
+        "question": 8,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 51019,
+        "requests": 9,
+        "candidate_scores": 199,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 42115
+      },
+      {
+        "question": 10,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 65117,
+        "requests": 20,
+        "candidate_scores": 2117,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 58306
+      },
+      {
+        "question": 15,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 49706,
+        "requests": 12,
+        "candidate_scores": 284,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 47916
+      },
+      {
+        "question": 19,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 28053,
+        "requests": 8,
+        "candidate_scores": 90,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 31977
+      },
+      {
+        "question": 32,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 29371,
+        "requests": 7,
+        "candidate_scores": 93,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 28336
+      },
+      {
+        "question": 34,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 49414,
+        "requests": 12,
+        "candidate_scores": 263,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 32674
+      },
+      {
+        "question": 39,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 41629,
+        "requests": 14,
+        "candidate_scores": 448,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 42094
+      },
+      {
+        "question": 43,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 36287,
+        "requests": 10,
+        "candidate_scores": 235,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 38355
+      },
+      {
+        "question": 46,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 6089,
+        "requests": 2,
+        "candidate_scores": 0,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 6090
+      },
+      {
+        "question": 50,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 7076,
+        "requests": 3,
+        "candidate_scores": 2,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 7076
+      },
+      {
+        "question": 58,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 61302,
+        "requests": 15,
+        "candidate_scores": 593,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 56678
+      },
+      {
+        "question": 60,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 35922,
+        "requests": 10,
+        "candidate_scores": 390,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 35638
+      },
+      {
+        "question": 65,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 60349,
+        "requests": 14,
+        "candidate_scores": 432,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 54237
+      },
+      {
+        "question": 69,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 52278,
+        "requests": 13,
+        "candidate_scores": 388,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 52732
+      },
+      {
+        "question": 82,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 54825,
+        "requests": 17,
+        "candidate_scores": 1038,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 62429
+      },
+      {
+        "question": 84,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 30894,
+        "requests": 10,
+        "candidate_scores": 167,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 31551
+      },
+      {
+        "question": 89,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 40618,
+        "requests": 14,
+        "candidate_scores": 665,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 40400
+      },
+      {
+        "question": 93,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 41470,
+        "requests": 12,
+        "candidate_scores": 204,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 39061
+      },
+      {
+        "question": 96,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 27621,
+        "requests": 9,
+        "candidate_scores": 135,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 27463
+      },
+      {
+        "question": 100,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 52826,
+        "requests": 7,
+        "candidate_scores": 105,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 52902
+      },
+      {
+        "question": 108,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 68756,
+        "requests": 12,
+        "candidate_scores": 646,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 88096
+      },
+      {
+        "question": 110,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 70690,
+        "requests": 14,
+        "candidate_scores": 961,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 65647
+      },
+      {
+        "question": 115,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 39098,
+        "requests": 9,
+        "candidate_scores": 232,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 58273
+      },
+      {
+        "question": 119,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 60780,
+        "requests": 9,
+        "candidate_scores": 261,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 47851
+      },
+      {
+        "question": 132,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 32602,
+        "requests": 6,
+        "candidate_scores": 63,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 32555
+      },
+      {
+        "question": 134,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 58395,
+        "requests": 11,
+        "candidate_scores": 408,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 55441
+      },
+      {
+        "question": 139,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 21363,
+        "requests": 5,
+        "candidate_scores": 24,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 22357
+      },
+      {
+        "question": 143,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 43465,
+        "requests": 15,
+        "candidate_scores": 930,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 32324
+      },
+      {
+        "question": 146,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 47497,
+        "requests": 11,
+        "candidate_scores": 337,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 46526
+      },
+      {
+        "question": 150,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 19055,
+        "requests": 7,
+        "candidate_scores": 102,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 17596
+      },
+      {
+        "question": 158,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 20986,
+        "requests": 7,
+        "candidate_scores": 114,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 24743
+      },
+      {
+        "question": 160,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 36093,
+        "requests": 10,
+        "candidate_scores": 297,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 33702
+      },
+      {
+        "question": 165,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 50992,
+        "requests": 13,
+        "candidate_scores": 513,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 53508
+      },
+      {
+        "question": 169,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 24967,
+        "requests": 6,
+        "candidate_scores": 58,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 27208
+      },
+      {
+        "question": 182,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 10494,
+        "requests": 4,
+        "candidate_scores": 32,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 10455
+      },
+      {
+        "question": 184,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 49092,
+        "requests": 13,
+        "candidate_scores": 655,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 51172
+      },
+      {
+        "question": 189,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 25533,
+        "requests": 7,
+        "candidate_scores": 115,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 39964
+      },
+      {
+        "question": 193,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 37843,
+        "requests": 10,
+        "candidate_scores": 270,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 39282
+      },
+      {
+        "question": 196,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 54147,
+        "requests": 14,
+        "candidate_scores": 619,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 53580
+      }
+    ]
+  },
+  "matched_38": {
+    "excluded": [
+      10,
+      82
+    ],
+    "previous": {
+      "questions": 38,
+      "passed": 22,
+      "solver_tokens": 1611599
+    },
+    "reduced": {
+      "questions": 38,
+      "passed": 26,
+      "solver_tokens": 1540570
+    },
+    "wins": [
+      15,
+      39,
+      65,
+      96,
+      193
+    ],
+    "losses": [
+      34
+    ],
+    "pass_delta_pp": 10.526315789473685,
+    "token_change_pct": -4.407361880964189,
+    "mcnemar_exact_two_sided": 0.21875,
+    "legacy_candidate_scores": 160137,
+    "current_candidate_scores": 11747
+  },
+  "matched_39": {
+    "excluded": [
+      10
+    ],
+    "previous": {
+      "questions": 39,
+      "passed": 22,
+      "solver_tokens": 1666778
+    },
+    "reduced": {
+      "questions": 39,
+      "passed": 26,
+      "solver_tokens": 1595395
+    },
+    "wins": [
+      15,
+      39,
+      65,
+      96,
+      193
+    ],
+    "losses": [
+      34
+    ],
+    "pass_delta_pp": 10.256410256410257,
+    "token_change_pct": -4.2826939160464095,
+    "mcnemar_exact_two_sided": 0.21875,
+    "legacy_candidate_scores": 187810,
+    "current_candidate_scores": 12785
+  },
+  "validation": {
+    "questions": 40,
+    "passed": 13,
+    "solver_tokens": 1722926,
+    "by_domain": {
+      "filesystem": {
+        "questions": 10,
+        "passed": 3,
+        "solver_tokens": 431323
+      },
+      "vehicle": {
+        "questions": 10,
+        "passed": 3,
+        "solver_tokens": 510087
+      },
+      "trading": {
+        "questions": 10,
+        "passed": 5,
+        "solver_tokens": 449559
+      },
+      "travel": {
+        "questions": 10,
+        "passed": 2,
+        "solver_tokens": 331957
+      }
+    },
+    "identity": {
+      "questions": 40,
+      "passed": 13,
+      "solver_tokens": 2892783
+    },
+    "evidence_oracle": {
+      "questions": 40,
+      "passed": 20,
+      "solver_tokens": 1865192
+    },
+    "outcomes": [
+      {
+        "question": 2,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 100703,
+        "requests": 23,
+        "candidate_scores": 2802,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 74242
+      },
+      {
+        "question": 4,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 33884,
+        "requests": 9,
+        "candidate_scores": 612,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 37449
+      },
+      {
+        "question": 9,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 32354,
+        "requests": 11,
+        "candidate_scores": 331,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 62982
+      },
+      {
+        "question": 21,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 28236,
+        "requests": 7,
+        "candidate_scores": 78,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 27242
+      },
+      {
+        "question": 30,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 27796,
+        "requests": 7,
+        "candidate_scores": 189,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 31100
+      },
+      {
+        "question": 35,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 62758,
+        "requests": 14,
+        "candidate_scores": 473,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 62029
+      },
+      {
+        "question": 37,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 23942,
+        "requests": 9,
+        "candidate_scores": 399,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 25989
+      },
+      {
+        "question": 42,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 54062,
+        "requests": 11,
+        "candidate_scores": 2243,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 45288
+      },
+      {
+        "question": 44,
+        "domain": "filesystem",
+        "passed": true,
+        "solver_tokens": 39930,
+        "requests": 10,
+        "candidate_scores": 155,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 43057
+      },
+      {
+        "question": 47,
+        "domain": "filesystem",
+        "passed": false,
+        "solver_tokens": 27658,
+        "requests": 7,
+        "candidate_scores": 55,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 28975
+      },
+      {
+        "question": 52,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 35727,
+        "requests": 9,
+        "candidate_scores": 234,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 55116
+      },
+      {
+        "question": 54,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 52440,
+        "requests": 13,
+        "candidate_scores": 455,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 52381
+      },
+      {
+        "question": 59,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 94731,
+        "requests": 21,
+        "candidate_scores": 1834,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 81940
+      },
+      {
+        "question": 71,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 45508,
+        "requests": 16,
+        "candidate_scores": 849,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 44587
+      },
+      {
+        "question": 80,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 68269,
+        "requests": 16,
+        "candidate_scores": 1061,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 68141
+      },
+      {
+        "question": 85,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 32451,
+        "requests": 11,
+        "candidate_scores": 256,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 32360
+      },
+      {
+        "question": 87,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 42168,
+        "requests": 14,
+        "candidate_scores": 443,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 41869
+      },
+      {
+        "question": 92,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 45334,
+        "requests": 13,
+        "candidate_scores": 543,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 50796
+      },
+      {
+        "question": 94,
+        "domain": "vehicle",
+        "passed": false,
+        "solver_tokens": 19478,
+        "requests": 7,
+        "candidate_scores": 106,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 24715
+      },
+      {
+        "question": 97,
+        "domain": "vehicle",
+        "passed": true,
+        "solver_tokens": 73981,
+        "requests": 20,
+        "candidate_scores": 1651,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 76510
+      },
+      {
+        "question": 102,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 32237,
+        "requests": 11,
+        "candidate_scores": 391,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 32048
+      },
+      {
+        "question": 104,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 39296,
+        "requests": 6,
+        "candidate_scores": 71,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 39208
+      },
+      {
+        "question": 109,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 74556,
+        "requests": 14,
+        "candidate_scores": 1129,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 125712
+      },
+      {
+        "question": 121,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 46922,
+        "requests": 9,
+        "candidate_scores": 283,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 54609
+      },
+      {
+        "question": 130,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 22949,
+        "requests": 10,
+        "candidate_scores": 306,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 21426
+      },
+      {
+        "question": 135,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 50140,
+        "requests": 11,
+        "candidate_scores": 407,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 54501
+      },
+      {
+        "question": 137,
+        "domain": "trading",
+        "passed": true,
+        "solver_tokens": 50642,
+        "requests": 10,
+        "candidate_scores": 308,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 60035
+      },
+      {
+        "question": 142,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 61566,
+        "requests": 11,
+        "candidate_scores": 410,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 45453
+      },
+      {
+        "question": 144,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 32741,
+        "requests": 4,
+        "candidate_scores": 22,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 55568
+      },
+      {
+        "question": 147,
+        "domain": "trading",
+        "passed": false,
+        "solver_tokens": 38510,
+        "requests": 6,
+        "candidate_scores": 74,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 38517
+      },
+      {
+        "question": 152,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 31036,
+        "requests": 8,
+        "candidate_scores": 142,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 30215
+      },
+      {
+        "question": 154,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 32886,
+        "requests": 10,
+        "candidate_scores": 341,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 56111
+      },
+      {
+        "question": 159,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 20280,
+        "requests": 7,
+        "candidate_scores": 119,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 21065
+      },
+      {
+        "question": 171,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 36378,
+        "requests": 10,
+        "candidate_scores": 300,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 38981
+      },
+      {
+        "question": 180,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 57837,
+        "requests": 15,
+        "candidate_scores": 924,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 69254
+      },
+      {
+        "question": 185,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 22628,
+        "requests": 7,
+        "candidate_scores": 134,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 22955
+      },
+      {
+        "question": 187,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 28014,
+        "requests": 8,
+        "candidate_scores": 174,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 34472
+      },
+      {
+        "question": 192,
+        "domain": "travel",
+        "passed": true,
+        "solver_tokens": 37067,
+        "requests": 13,
+        "candidate_scores": 622,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 30983
+      },
+      {
+        "question": 194,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 43156,
+        "requests": 15,
+        "candidate_scores": 1023,
+        "oracle_passed": true,
+        "oracle_solver_tokens": 44363
+      },
+      {
+        "question": 197,
+        "domain": "travel",
+        "passed": false,
+        "solver_tokens": 22675,
+        "requests": 7,
+        "candidate_scores": 106,
+        "oracle_passed": false,
+        "oracle_solver_tokens": 22948
+      }
+    ]
+  }
+}

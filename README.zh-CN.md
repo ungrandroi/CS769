@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## 优化版 Evidence 的四领域联合评测
+
+[优化版 Evidence](doc/experiment/evidence_joint_results.zh-CN.md) 在固定 38 题上从 **22 题提升至 26 题**，解题模型的 token 用量下降 4.41%。完整测试通过 **26/40**，验证通过 **13/40**。
+
 ## Event risk model：38 道同题与完整 40 题
 
 新增 Event 模型测试为 **25/40、1,807,962 solver token**，相对历史 Identity 少 **35.76%**，通过数持平；沿用本分支的 38 道同题口径为 **25/38、1,707,940 token**。见 [Event 结果](doc/experiment/event_joint_results.zh-CN.md)与[三种图同题对比](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/event_state_evidence/README.zh-CN.md)。

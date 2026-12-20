@@ -2,6 +2,8 @@
 
 # Event, State and Evidence on the same 38 questions
 
+**New results.** [Reduced Evidence](../../../../../../../doc/experiment/evidence_joint_results.md) passed 26 of these 38 questions with 1,540,570 solver tokens. The figures below retain the original Evidence result of 22/38.
+
 Event uses exactly the same 38 question IDs as the existing Evidence/State analysis, excluding 10 and 82 uniformly. Identity is the shared token baseline; the cohort includes both passed and failed completed questions.
 
 | Method | Passed | Pass rate | Solver tokens | Saved vs. Identity |

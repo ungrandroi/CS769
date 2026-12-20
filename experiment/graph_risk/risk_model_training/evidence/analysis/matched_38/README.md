@@ -2,6 +2,8 @@
 
 # Evidence and State on 38 matched questions
 
+**New results.** [Reduced Evidence](../../../../../../doc/experiment/evidence_joint_results.md) passed 26 of these 38 questions with 1,540,570 solver tokens. The figures below retain the original Evidence result of 22/38.
+
 Each method is evaluated on the same 38 completed questions from four domains. The State run completed all 40. Questions 10 and 82 are excluded from the paired analysis.
 
 | Figure | What it measures |

@@ -2,6 +2,8 @@
 
 # Evidence 和 State 的 38 道同题对比
 
+**新版结果**　[优化版 Evidence](../../../../../../doc/experiment/evidence_joint_results.zh-CN.md) 在同一批 38 题上通过 26 题，使用 1,540,570 个 solver token。下方图表保留原版 Evidence 的 22/38 结果。
+
 两种模型在四个领域比较同一批 38 道完成的题。State 跑完了 40 题，同题分析去掉了第 10 题和第 82 题。
 
 | 图 | 怎么读 |

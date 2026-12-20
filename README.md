@@ -2,6 +2,10 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+## Reduced Evidence across four domains
+
+[Reduced Evidence](doc/experiment/evidence_joint_results.md) improved from **22 to 26 passes** on the same 38 questions while using 4.41% fewer solver tokens. It passed **26/40** on the full test set and **13/40** on validation.
+
 ## Event risk model: matched 38 and full 40 tests
 
 The new Event run passes **25/40** tests with **1,807,962 solver tokens** (35.76% fewer than historical Identity, with the same pass count). On the same 38 completed questions used by this branch, it passes **25/38** with **1,707,940 tokens**. See the [Event results](doc/experiment/event_joint_results.md) and [three-graph comparison](experiment/graph_risk/risk_model_training/evidence/analysis/matched_38/event_state_evidence/README.md).
