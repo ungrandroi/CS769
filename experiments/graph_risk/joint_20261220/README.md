@@ -10,9 +10,11 @@ Each graph has its own model trained jointly across filesystem, vehicle, trading
 | State | 27/40 | 67.5% | 1,911,515 | 32.08% |
 | Event | 25/40 | 62.5% | 1,807,962 | 35.76% |
 | Evidence, reduced | 26/40 | 65.0% | 1,660,512 | 41.00% |
-| State oracle | 30/40 | 75.0% | 1,903,138 | |
-| Event oracle | 28/40 | 70.0% | 1,846,363 | |
-| Evidence oracle | 29/40 | 72.5% | 1,650,666 | |
+| State Restricted Oracle | 30/40 | 75.0% | 1,903,138 | 32.38% |
+| Event Restricted Oracle | 28/40 | 70.0% | 1,846,363 | 34.40% |
+| Evidence Restricted Oracle | 29/40 | 72.5% | 1,650,666 | 41.35% |
+
+Each Restricted Oracle is the teacher that supplied training labels for the corresponding risk model. It chooses among the graph’s allowed edits. The table reports its results on the same 40 questions.
 
 Each domain contributes ten test questions. GPT-4.1 ran once per question at temperature 0 and seed 42. Graph policies allowed one tool call at a time. Historical Identity allowed parallel calls. Totals include failures and exclude local candidate scoring. Teacher development used validation and test families, so these results are exploratory. The Identity comparison also includes the change in tool policy.
 
