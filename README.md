@@ -2,6 +2,19 @@
 
 This project studies graph memory for tool-using agents in the Berkeley Function Calling Leaderboard (BFCL), using a locally hosted **Qwen3.8-27B-Q8_0** model. The completed studies cover 13 filesystem-only task families and 37 additional families combining filesystem tools with Twitter, messaging, ticketing, or mathematics tools. These are simulated APIs, not a real Bash shell. Four conditions per family give 200 task-condition instances; repeated seeds are repetitions, not additional task families.
 
+## AppWorld phase 1 on 80 shared tasks
+
+The three frozen BFCL risk models and the same full-history Identity baseline each ran on 40 Normal and 40 Challenge tasks. Actual online tokens include input and output on all attempts. Savings are relative to Identity.
+
+| Method | Normal | Challenge | Passed | Pass rate | Actual online tokens | Savings vs. Identity |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Identity | 20/40 | 17/40 | 37/80 | 46.25% | 6,876,091 | — |
+| State | 19/40 | 15/40 | 34/80 | 42.50% | 6,231,466 | 9.37% |
+| Event | 20/40 | 17/40 | 37/80 | 46.25% | 6,675,402 | 2.92% |
+| Evidence V2 | 22/40 | 11/40 | 33/80 | 41.25% | 6,716,821 | 2.32% |
+
+[Study, task bundle and per-task results](experiments/graph_risk/appworld_phase1_80/README.md) · [中文报告](experiments/graph_risk/appworld_phase1_80/README.zh-CN.md)
+
 ## Frozen conversion baseline
 
 Graph conversion optimization is frozen as of 2026-11-20. The final Qwen/Muse validation completed all 880 continuations. [Fixed variants, paired metrics and limitations](experiments/bfcl_identity/readout_optimization_v1/final/README.md) define the baseline for subsequent lossy graph editing. Event with and without a compact state index remain explicit variants; no universal capability or efficiency improvement is claimed.

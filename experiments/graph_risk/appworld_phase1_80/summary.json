@@ -1,0 +1,152 @@
+{
+  "all": {
+    "identity": {
+      "tasks": 80,
+      "passed": 37,
+      "online_tokens": 6876091,
+      "input_tokens": 6749984,
+      "output_tokens": 126107,
+      "requests": 1387,
+      "reused_requests": 0,
+      "fixed_tokens": 6876091,
+      "scored_candidates": 0,
+      "new_cost_usd": 11.9846
+    },
+    "state": {
+      "tasks": 80,
+      "passed": 34,
+      "online_tokens": 6231466,
+      "input_tokens": 6081196,
+      "output_tokens": 150270,
+      "requests": 1519,
+      "reused_requests": 160,
+      "fixed_tokens": 5639569,
+      "scored_candidates": 91365,
+      "new_cost_usd": 10.648312
+    },
+    "event": {
+      "tasks": 80,
+      "passed": 37,
+      "online_tokens": 6675402,
+      "input_tokens": 6510299,
+      "output_tokens": 165103,
+      "requests": 1577,
+      "reused_requests": 80,
+      "fixed_tokens": 5717683,
+      "scored_candidates": 215147,
+      "new_cost_usd": 12.909938
+    },
+    "evidence": {
+      "tasks": 80,
+      "passed": 33,
+      "online_tokens": 6716821,
+      "input_tokens": 6569382,
+      "output_tokens": 147439,
+      "requests": 1486,
+      "reused_requests": 160,
+      "fixed_tokens": 5691117,
+      "scored_candidates": 111671,
+      "new_cost_usd": 12.730612
+    }
+  },
+  "test_normal": {
+    "identity": {
+      "tasks": 40,
+      "passed": 20,
+      "online_tokens": 2658168,
+      "input_tokens": 2599213,
+      "output_tokens": 58955,
+      "requests": 630,
+      "reused_requests": 0,
+      "fixed_tokens": 2658168,
+      "scored_candidates": 0,
+      "new_cost_usd": 4.739058
+    },
+    "state": {
+      "tasks": 40,
+      "passed": 19,
+      "online_tokens": 2723705,
+      "input_tokens": 2652552,
+      "output_tokens": 71153,
+      "requests": 730,
+      "reused_requests": 80,
+      "fixed_tokens": 2162955,
+      "scored_candidates": 43756,
+      "new_cost_usd": 4.677436
+    },
+    "event": {
+      "tasks": 40,
+      "passed": 20,
+      "online_tokens": 2539666,
+      "input_tokens": 2467755,
+      "output_tokens": 71911,
+      "requests": 699,
+      "reused_requests": 40,
+      "fixed_tokens": 2223928,
+      "scored_candidates": 47840,
+      "new_cost_usd": 5.089554
+    },
+    "evidence": {
+      "tasks": 40,
+      "passed": 22,
+      "online_tokens": 2565208,
+      "input_tokens": 2496040,
+      "output_tokens": 69168,
+      "requests": 673,
+      "reused_requests": 80,
+      "fixed_tokens": 2198766,
+      "scored_candidates": 34199,
+      "new_cost_usd": 4.9877
+    }
+  },
+  "test_challenge": {
+    "identity": {
+      "tasks": 40,
+      "passed": 17,
+      "online_tokens": 4217923,
+      "input_tokens": 4150771,
+      "output_tokens": 67152,
+      "requests": 757,
+      "reused_requests": 0,
+      "fixed_tokens": 4217923,
+      "scored_candidates": 0,
+      "new_cost_usd": 7.245542
+    },
+    "state": {
+      "tasks": 40,
+      "passed": 15,
+      "online_tokens": 3507761,
+      "input_tokens": 3428644,
+      "output_tokens": 79117,
+      "requests": 789,
+      "reused_requests": 80,
+      "fixed_tokens": 3476614,
+      "scored_candidates": 47609,
+      "new_cost_usd": 5.970876
+    },
+    "event": {
+      "tasks": 40,
+      "passed": 17,
+      "online_tokens": 4135736,
+      "input_tokens": 4042544,
+      "output_tokens": 93192,
+      "requests": 878,
+      "reused_requests": 40,
+      "fixed_tokens": 3493755,
+      "scored_candidates": 167307,
+      "new_cost_usd": 7.820384
+    },
+    "evidence": {
+      "tasks": 40,
+      "passed": 11,
+      "online_tokens": 4151613,
+      "input_tokens": 4073342,
+      "output_tokens": 78271,
+      "requests": 813,
+      "reused_requests": 80,
+      "fixed_tokens": 3492351,
+      "scored_candidates": 77472,
+      "new_cost_usd": 7.742912
+    }
+  }
+}
