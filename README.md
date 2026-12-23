@@ -2,6 +2,19 @@
 
 This project studies graph memory for tool-using agents in the Berkeley Function Calling Leaderboard (BFCL), using a locally hosted **Qwen3.8-27B-Q8_0** model. The completed studies cover 13 filesystem-only task families and 37 additional families combining filesystem tools with Twitter, messaging, ticketing, or mathematics tools. These are simulated APIs, not a real Bash shell. Four conditions per family give 200 task-condition instances; repeated seeds are repetitions, not additional task families.
 
+## AppWorld State transfer
+
+With the frozen BFCL State risk model and a revised Python history view, the solver passed three more tasks than full-history Identity and used 1,491,988 fewer tokens on the same 80 tasks reviewed in phase 1. This is a paired retest.
+
+| Split | Method | Passed | Pass rate | Online tokens | Savings vs. Identity |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Train | Identity | 30/50 | 60.00% | 3,315,829 | — |
+| Train | State v1 + Risk | 30/50 | 60.00% | 2,811,137 | 15.22% |
+| Test | Identity | 37/80 | 46.25% | 6,876,091 | — |
+| Test | State v1 + Risk | 40/80 | 50.00% | 5,384,103 | 21.70% |
+
+[State workflow, Graph Only comparison and verification](experiments/graph_risk/appworld_state_v1/README.md) · [中文报告](experiments/graph_risk/appworld_state_v1/README.zh-CN.md)
+
 ## AppWorld phase 1 on 80 shared tasks
 
 The three frozen BFCL risk models and the same full-history Identity baseline each ran on 40 Normal and 40 Challenge tasks. Actual online tokens include input and output on all attempts. Savings are relative to Identity.
