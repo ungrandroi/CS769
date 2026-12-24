@@ -2,6 +2,54 @@
 
 This project studies graph memory for tool-using agents in the Berkeley Function Calling Leaderboard (BFCL), using a locally hosted **Qwen3.8-27B-Q8_0** model. The completed studies cover 13 filesystem-only task families and 37 additional families combining filesystem tools with Twitter, messaging, ticketing, or mathematics tools. These are simulated APIs, not a real Bash shell. Four conditions per family give 200 task-condition instances; repeated seeds are repetitions, not additional task families.
 
+## AppWorld transfer · final results on 80 tasks
+
+**All risk models were trained on BFCL and kept frozen. Graph representations were adapted primarily on the AppWorld Train split.**
+
+**State** passed three more tasks than full-history Identity and saved **21.70%** of online solver tokens. Savings in each column use the corresponding Identity total.
+
+| Method | Normal pass | Tokens saved | Challenge pass | Tokens saved | Overall pass | Tokens saved |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Identity | 50.00% (20/40) | — | 42.50% (17/40) | — | 46.25% (37/80) | — |
+| State + Risk | 52.50% (21/40) | 26.91% | 47.50% (19/40) | 18.41% | 50.00% (40/80) | 21.70% |
+| Event + Risk + P0 | 50.00% (20/40) | 12.59% | 45.00% (18/40) | 7.67% | 47.50% (38/80) | 9.57% |
+| Evidence + Risk + P0 | 55.00% (22/40) | 6.56% | 30.00% (12/40) | 18.31% | 42.50% (34/80) | 13.77% |
+
+[Transfer procedure, experiments and verification](experiments/graph_risk/appworld_transfer_80/README.md) · [中文报告](experiments/graph_risk/appworld_transfer_80/README.zh-CN.md)
+
+## AppWorld history
+
+<details>
+<summary>Earlier results from the State transfer study and phase 1</summary>
+
+### State transfer
+
+With the frozen BFCL State risk model and a revised Python history view, the solver passed three more tasks than full-history Identity and used 1,491,988 fewer tokens on the same 80 tasks reviewed in phase 1. This is a paired retest.
+
+| Split | Method | Passed | Pass rate | Online tokens | Savings vs. Identity |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Train | Identity | 30/50 | 60.00% | 3,315,829 | — |
+| Train | State v1 + Risk | 30/50 | 60.00% | 2,811,137 | 15.22% |
+| Test | Identity | 37/80 | 46.25% | 6,876,091 | — |
+| Test | State v1 + Risk | 40/80 | 50.00% | 5,384,103 | 21.70% |
+
+[State workflow, Graph Only comparison and verification](experiments/graph_risk/appworld_state_v1/README.md) · [中文报告](experiments/graph_risk/appworld_state_v1/README.zh-CN.md)
+
+### Phase 1 on 80 shared tasks
+
+The three frozen BFCL risk models and the same full-history Identity baseline each ran on 40 Normal and 40 Challenge tasks. Actual online tokens include input and output on all attempts. Savings are relative to Identity.
+
+| Method | Normal | Challenge | Passed | Pass rate | Actual online tokens | Savings vs. Identity |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Identity | 20/40 | 17/40 | 37/80 | 46.25% | 6,876,091 | — |
+| State | 19/40 | 15/40 | 34/80 | 42.50% | 6,231,466 | 9.37% |
+| Event | 20/40 | 17/40 | 37/80 | 46.25% | 6,675,402 | 2.92% |
+| Evidence V2 | 22/40 | 11/40 | 33/80 | 41.25% | 6,716,821 | 2.32% |
+
+[Study, task bundle and per-task results](experiments/graph_risk/appworld_phase1_80/README.md) · [中文报告](experiments/graph_risk/appworld_phase1_80/README.zh-CN.md)
+
+</details>
+
 ## Frozen conversion baseline
 
 Graph conversion optimization is frozen as of 2026-11-20. The final Qwen/Muse validation completed all 880 continuations. [Fixed variants, paired metrics and limitations](experiments/bfcl_identity/readout_optimization_v1/final/README.md) define the baseline for subsequent lossy graph editing. Event with and without a compact state index remain explicit variants; no universal capability or efficiency improvement is claimed.

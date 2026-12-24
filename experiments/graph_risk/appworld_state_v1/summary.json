@@ -1,0 +1,215 @@
+{
+  "train": {
+    "tasks": 50,
+    "totals": {
+      "identity": {
+        "passed": 30,
+        "requests": 766,
+        "input_tokens": 3250030,
+        "output_tokens": 65799,
+        "online_tokens": 3315829,
+        "pass_pct": 60.0
+      },
+      "state_original_risk": {
+        "passed": 30,
+        "requests": 834,
+        "input_tokens": 2711879,
+        "output_tokens": 82271,
+        "online_tokens": 2794150,
+        "pass_pct": 60.0,
+        "savings_pct": 15.73
+      },
+      "state_v1_only": {
+        "passed": 29,
+        "requests": 805,
+        "input_tokens": 2735209,
+        "output_tokens": 82285,
+        "online_tokens": 2817494,
+        "pass_pct": 58.0,
+        "savings_pct": 15.03
+      },
+      "state_v1_risk": {
+        "passed": 30,
+        "requests": 815,
+        "input_tokens": 2732794,
+        "output_tokens": 78343,
+        "online_tokens": 2811137,
+        "pass_pct": 60.0,
+        "savings_pct": 15.22
+      }
+    },
+    "v1_risk_vs": {
+      "identity": {
+        "gained": 6,
+        "lost": 6,
+        "both_pass": 24,
+        "both_fail": 14,
+        "both_pass_reference_tokens": 1595261,
+        "both_pass_v1_risk_tokens": 1176892
+      },
+      "state_original_risk": {
+        "gained": 6,
+        "lost": 6,
+        "both_pass": 24,
+        "both_fail": 14,
+        "both_pass_reference_tokens": 1283293,
+        "both_pass_v1_risk_tokens": 1140978
+      },
+      "state_v1_only": {
+        "gained": 8,
+        "lost": 7,
+        "both_pass": 22,
+        "both_fail": 13,
+        "both_pass_reference_tokens": 1130771,
+        "both_pass_v1_risk_tokens": 1018492
+      }
+    }
+  },
+  "test_normal": {
+    "tasks": 40,
+    "totals": {
+      "identity": {
+        "passed": 20,
+        "requests": 630,
+        "input_tokens": 2599213,
+        "output_tokens": 58955,
+        "online_tokens": 2658168,
+        "pass_pct": 50.0
+      },
+      "state_original_risk": {
+        "passed": 19,
+        "requests": 730,
+        "input_tokens": 2652552,
+        "output_tokens": 71153,
+        "online_tokens": 2723705,
+        "pass_pct": 47.5,
+        "savings_pct": -2.47
+      },
+      "state_v1_risk": {
+        "passed": 21,
+        "requests": 631,
+        "input_tokens": 1880314,
+        "output_tokens": 62543,
+        "online_tokens": 1942857,
+        "pass_pct": 52.5,
+        "savings_pct": 26.91
+      }
+    },
+    "v1_risk_vs": {
+      "identity": {
+        "gained": 4,
+        "lost": 3,
+        "both_pass": 17,
+        "both_fail": 16,
+        "both_pass_reference_tokens": 809186,
+        "both_pass_v1_risk_tokens": 724385
+      },
+      "state_original_risk": {
+        "gained": 4,
+        "lost": 2,
+        "both_pass": 17,
+        "both_fail": 17,
+        "both_pass_reference_tokens": 791166,
+        "both_pass_v1_risk_tokens": 721109
+      }
+    }
+  },
+  "test_challenge": {
+    "tasks": 40,
+    "totals": {
+      "identity": {
+        "passed": 17,
+        "requests": 757,
+        "input_tokens": 4150771,
+        "output_tokens": 67152,
+        "online_tokens": 4217923,
+        "pass_pct": 42.5
+      },
+      "state_original_risk": {
+        "passed": 15,
+        "requests": 789,
+        "input_tokens": 3428644,
+        "output_tokens": 79117,
+        "online_tokens": 3507761,
+        "pass_pct": 37.5,
+        "savings_pct": 16.84
+      },
+      "state_v1_risk": {
+        "passed": 19,
+        "requests": 806,
+        "input_tokens": 3356457,
+        "output_tokens": 84789,
+        "online_tokens": 3441246,
+        "pass_pct": 47.5,
+        "savings_pct": 18.41
+      }
+    },
+    "v1_risk_vs": {
+      "identity": {
+        "gained": 4,
+        "lost": 2,
+        "both_pass": 15,
+        "both_fail": 19,
+        "both_pass_reference_tokens": 1626937,
+        "both_pass_v1_risk_tokens": 1103467
+      },
+      "state_original_risk": {
+        "gained": 10,
+        "lost": 6,
+        "both_pass": 9,
+        "both_fail": 15,
+        "both_pass_reference_tokens": 645759,
+        "both_pass_v1_risk_tokens": 599687
+      }
+    }
+  },
+  "test_80": {
+    "tasks": 80,
+    "totals": {
+      "identity": {
+        "passed": 37,
+        "requests": 1387,
+        "input_tokens": 6749984,
+        "output_tokens": 126107,
+        "online_tokens": 6876091,
+        "pass_pct": 46.25
+      },
+      "state_original_risk": {
+        "passed": 34,
+        "requests": 1519,
+        "input_tokens": 6081196,
+        "output_tokens": 150270,
+        "online_tokens": 6231466,
+        "pass_pct": 42.5,
+        "savings_pct": 9.37
+      },
+      "state_v1_risk": {
+        "passed": 40,
+        "requests": 1437,
+        "input_tokens": 5236771,
+        "output_tokens": 147332,
+        "online_tokens": 5384103,
+        "pass_pct": 50.0,
+        "savings_pct": 21.7
+      }
+    },
+    "v1_risk_vs": {
+      "identity": {
+        "gained": 8,
+        "lost": 5,
+        "both_pass": 32,
+        "both_fail": 35,
+        "both_pass_reference_tokens": 2436123,
+        "both_pass_v1_risk_tokens": 1827852
+      },
+      "state_original_risk": {
+        "gained": 14,
+        "lost": 8,
+        "both_pass": 26,
+        "both_fail": 32,
+        "both_pass_reference_tokens": 1436925,
+        "both_pass_v1_risk_tokens": 1320796
+      }
+    }
+  }
+}

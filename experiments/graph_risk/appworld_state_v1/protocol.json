@@ -1,0 +1,31 @@
+{
+  "solver": {
+    "model": "gpt-4.1-2025-04-14",
+    "seed": 42,
+    "max_requests": 45,
+    "max_tokens": 4096,
+    "temperature": 0
+  },
+  "scoring": "AppWorld official task success",
+  "runs_per_method_per_task": 1,
+  "baseline": "identity",
+  "first_state_request": 3,
+  "latest_exchange": "verbatim",
+  "frozen_state_epoch": 1,
+  "checkpoint_sha256": "31582a4f65e43abd87b36ecdfed369bbdecd6f3be6f858af53d8257684e19b0e",
+  "appworld_finetuning": false,
+  "dev_evaluated_for_v1": false,
+  "test_previously_reviewed": true,
+  "phase1_commit": "3478b5ef29670ebc094730b20db2cdfedf0a0bc8",
+  "operations": {
+    "version": "source_graph_operations_v1",
+    "delete_interaction": false,
+    "delete_assistant_statement": true,
+    "project_result_field": true,
+    "stop": true,
+    "max_edits_per_request": 128,
+    "protect_dependencies": true
+  },
+  "python_memory": "observed_repl",
+  "state_view": "repl_state_v1"
+}
