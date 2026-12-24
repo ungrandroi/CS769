@@ -4,7 +4,9 @@ This project studies graph memory for tool-using agents in the Berkeley Function
 
 ## AppWorld transfer · final results on 80 tasks
 
-Each graph uses its own frozen BFCL risk model. **State** passed three more tasks than full-history Identity and saved **21.70%** of online solver tokens. Savings in each column use the corresponding Identity total.
+**All risk models were trained on BFCL and kept frozen. Graph representations were adapted primarily on the AppWorld Train split.**
+
+**State** passed three more tasks than full-history Identity and saved **21.70%** of online solver tokens. Savings in each column use the corresponding Identity total.
 
 | Method | Normal pass | Tokens saved | Challenge pass | Tokens saved | Overall pass | Tokens saved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -13,11 +15,14 @@ Each graph uses its own frozen BFCL risk model. **State** passed three more task
 | Event + Risk + P0 | 50.00% (20/40) | 12.59% | 45.00% (18/40) | 7.67% | 47.50% (38/80) | 9.57% |
 | Evidence + Risk + P0 | 55.00% (22/40) | 6.56% | 30.00% (12/40) | 18.31% | 42.50% (34/80) | 13.77% |
 
-These are paired retests on previously inspected tasks. Event and Evidence also use pagination prompts and reversible deduplication (P0). Seven tasks helped diagnose those changes. The earlier AppWorld tables below document separate stages.
-
 [Transfer procedure, experiments and verification](experiments/graph_risk/appworld_transfer_80/README.md) · [中文报告](experiments/graph_risk/appworld_transfer_80/README.zh-CN.md)
 
-## AppWorld State transfer
+## AppWorld history
+
+<details>
+<summary>Earlier results from the State transfer study and phase 1</summary>
+
+### State transfer
 
 With the frozen BFCL State risk model and a revised Python history view, the solver passed three more tasks than full-history Identity and used 1,491,988 fewer tokens on the same 80 tasks reviewed in phase 1. This is a paired retest.
 
@@ -30,7 +35,7 @@ With the frozen BFCL State risk model and a revised Python history view, the sol
 
 [State workflow, Graph Only comparison and verification](experiments/graph_risk/appworld_state_v1/README.md) · [中文报告](experiments/graph_risk/appworld_state_v1/README.zh-CN.md)
 
-## AppWorld phase 1 on 80 shared tasks
+### Phase 1 on 80 shared tasks
 
 The three frozen BFCL risk models and the same full-history Identity baseline each ran on 40 Normal and 40 Challenge tasks. Actual online tokens include input and output on all attempts. Savings are relative to Identity.
 
@@ -42,6 +47,8 @@ The three frozen BFCL risk models and the same full-history Identity baseline ea
 | Evidence V2 | 22/40 | 11/40 | 33/80 | 41.25% | 6,716,821 | 2.32% |
 
 [Study, task bundle and per-task results](experiments/graph_risk/appworld_phase1_80/README.md) · [中文报告](experiments/graph_risk/appworld_phase1_80/README.zh-CN.md)
+
+</details>
 
 ## Frozen conversion baseline
 

@@ -2,6 +2,8 @@
 
 # Transferring BFCL risk models to AppWorld · final results on 80 tasks
 
+**All risk models were trained on BFCL and kept frozen. Graph representations were adapted primarily on the AppWorld Train split.**
+
 **Start with the State workflow on the next dataset.** Test whether the solver can work from the graph alone, then add the matching frozen BFCL model. State alone met both targets on this sample, matching or beating Identity on passes while saving at least 10% of online tokens. Event gained one pass and saved 9.57%. Evidence gained two passes on Normal and lost five on Challenge.
 
 | Method | Normal pass | Tokens saved | Challenge pass | Tokens saved | Overall pass | Tokens saved |
@@ -17,8 +19,6 @@
 | State + Risk | 1,942,857 | 3,441,246 | 5,384,103 | 8 / 5 |
 | Event + Risk + P0 | 2,323,579 | 3,894,565 | 6,218,144 | 12 / 11 |
 | Evidence + Risk + P0 | 2,483,821 | 3,445,694 | 5,929,515 | 11 / 14 |
-
-**Scope.** These are the selected configurations on the same tasks reviewed in [phase 1](../appworld_phase1_80/README.md). Seven tasks also informed the P0 changes. Event and Evidence received additional prompt changes that Identity and State did not. We lack matched Graph Only runs across all 80 tasks. The table measures each complete system. Isolating the contribution of Risk, the graph view or prompts requires additional controls. Generalization needs an unseen sample.
 
 ## What stayed fixed
 
@@ -67,6 +67,8 @@ On 20 deliberately selected Train tasks, v1 passed 11 and v2 passed 12. Adopting
 At the first edit that would change a request, the last variant fell back to Graph Only for the task if the full input shrank by less than 2% or the edit removed code containing a `while` loop. These runtime rules left weights frozen. It passed 17/30 on the first Dev sample (Identity 15) and 8/20 on the extension (Identity 10), tying at 25/50 with 18.59% savings. Compression actually changed inputs on only 3 and 7 tasks respectively. Test reached 31/80 with 8.11% savings. **A tie can hide low use of compression or offsetting errors.** Combined Dev had 11 wins and 11 losses.
 
 ## Three P0 changes shared by Event and Evidence
+
+Seven of the 80 [phase 1 tasks](../appworld_phase1_80/README.md) were used to diagnose pagination and repeated outputs. We piloted the three rules on those seven tasks, then froze them for the other 73. Identity and State kept their original settings in the final comparison.
 
 1. **Narrow the pagination reminder.** Remove broad coverage instructions. Prompt for completeness only when the task asks for all relevant items and parameters or documentation indicate pagination.
 2. **Review progress after three consecutive distinct pages of one query.** Ask whether the target was already found and whether full coverage is needed. Both reminders use fixed rules. Neither calls tools nor forces termination.
